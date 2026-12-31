@@ -2,11 +2,15 @@
 
 A retro digital watch face for the **Garmin Instinct 3 Solar** (45 mm and 50 mm), written in Monkey C.
 
-*[Versiunea în română](README.ro.md)*
+## Screenshots
 
-![Retro Grid in four configurations](docs/preview.png)
+| 3 columns | 3 rows, dark, icons | 2 rows with weather |
+|:---:|:---:|:---:|
+| ![Light theme with steps, heart rate and battery in three columns](docs/screenshots/three-columns.png) | ![Dark theme with steps, heart rate and weekly run distance in three rows](docs/screenshots/dark-rows-icons.png) | ![Weather and remaining daylight in two rows](docs/screenshots/two-rows-weather.png) |
+| **1 large value, dark** | **2 columns, bold digits** | **Health fields, 12-hour** |
+| ![Dark theme with a large step count and weather in the round window](docs/screenshots/large-value.png) | ![5K prediction and recovery time in two columns](docs/screenshots/two-columns-bold.png) | ![Sleep score, resting heart rate and respiration with icons](docs/screenshots/health-icons.png) |
 
-*Rendered previews with sample data.*
+*Rendered from the watch face code with sample data.*
 
 ## Features
 
