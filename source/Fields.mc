@@ -24,6 +24,7 @@ module Fields {
     // interogate la fiecare redesenare. mCache: id -> [camp, momentul expirarii]
     var mCache = {};
     var mSaving = false;
+    var mShort = false;
 
     function clearCache() {
         mCache = {};
@@ -124,6 +125,19 @@ module Fields {
         return v == null ? NA : v.toNumber().toString();
     }
 
+    // Numere mari: 12480 sau, daca e ales asa, 12.4k (mereu rotunjit in jos).
+    // In fonturile noastre, semnul | arata ca un k mic.
+    function amount(v) {
+        if (v == null || !mShort || v < 1000) {
+            return text(v);
+        }
+        var n = v.toNumber();
+        if (n >= 100000) {
+            return (n / 1000).toString() + "|";
+        }
+        return (n / 1000).toString() + "." + ((n / 100) % 10).toString() + "|";
+    }
+
     function ratio(a, b) {
         if (a == null || b == null || b <= 0) {
             return null;
@@ -198,7 +212,7 @@ module Fields {
     function activity(id, ro) {
         var a = ActivityMonitor.getInfo();
         if (id == 6) {
-            return [ro ? "PASI" : "STEPS", text(a.steps), "", "s", ratio(a.steps, a.stepGoal)];
+            return [ro ? "PASI" : "STEPS", amount(a.steps), "", "s", ratio(a.steps, a.stepGoal)];
         } else if (id == 7) {
             var pct = null;
             if (a.steps != null && a.stepGoal != null && a.stepGoal > 0) {
@@ -211,7 +225,7 @@ module Fields {
             var d = a.distance == null ? null : a.distance / (miles ? 160934.0 : 100000.0);
             return ["DIST", d == null ? NA : d.format("%.1f"), miles ? "MI" : "KM", "d", null];
         } else if (id == 9) {
-            return ["KCAL", text(a.calories), "", "c", null];
+            return ["KCAL", amount(a.calories), "", "c", null];
         } else if (id == 10) {
             return [ro ? "ETAJE" : "FLOOR", text(a.floorsClimbed), "", "f",
                     ratio(a.floorsClimbed, a.floorsClimbedGoal)];
@@ -282,7 +296,7 @@ module Fields {
         if (alt != null && feet) {
             alt = alt * 3.28084;
         }
-        return ["ALT", text(alt), feet ? "FT" : "M", "a", null];
+        return ["ALT", amount(alt), feet ? "FT" : "M", "a", null];
     }
 
     function temperature() {

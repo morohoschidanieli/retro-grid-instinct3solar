@@ -45,7 +45,7 @@ module Settings {
         %tmp.34 = aputv %tmp.33 10 %tmp.32;
         putv self :RING_FIELDS %tmp.34;
 [ "/Users/daniel-morohoschi/Developer/-instinct-3-solar-RetroGrid/source/Settings.mc" 34 10 ]
-        %tmp.35 = newa 22;
+        %tmp.35 = newa 23;
         %tmp.36 = "Top1";
         %tmp.37 = dup %tmp.35;
         %tmp.38 = aputv %tmp.37 0 %tmp.36;
@@ -106,13 +106,16 @@ module Settings {
         %tmp.93 = "Details";
         %tmp.94 = dup %tmp.92;
         %tmp.95 = aputv %tmp.94 19 %tmp.93;
-        %tmp.96 = "Labels";
+        %tmp.96 = "Short";
         %tmp.97 = dup %tmp.95;
         %tmp.98 = aputv %tmp.97 20 %tmp.96;
-        %tmp.99 = "Lang";
+        %tmp.99 = "Labels";
         %tmp.100 = dup %tmp.98;
         %tmp.101 = aputv %tmp.100 21 %tmp.99;
-        putv self :KEYS %tmp.101;
+        %tmp.102 = "Lang";
+        %tmp.103 = dup %tmp.101;
+        %tmp.104 = aputv %tmp.103 22 %tmp.102;
+        putv self :KEYS %tmp.104;
     }
     [ @file = "/Users/daniel-morohoschi/Developer/-instinct-3-solar-RetroGrid/source/Settings.mc"; @line = 9; @symbol_functiondef = [get,9,13,16]; @symbol_param<0> = [key,9,17,20]; @symbol_param<1> = [fallback,9,22,30]; ]
     function get(key, fallback) {
@@ -255,7 +258,7 @@ _Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Settings_m
     function titles() {
 _Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Settings_mc_42_22_51_4_start:
 [ "/Users/daniel-morohoschi/Developer/-instinct-3-solar-RetroGrid/source/Settings.mc" 43 8 ]
-        %tmp.1 = newa 22;
+        %tmp.1 = newa 23;
         symbol [ Rez %tmp.3 44 12 15 ];
         %tmp.3 = getv ? :Rez;
         symbol [ Strings %tmp.4 44 16 23 ];
@@ -420,26 +423,34 @@ _Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Settings_m
         %tmp.123 = getv ? :Rez;
         symbol [ Strings %tmp.124 49 16 23 ];
         %tmp.124 = getv %tmp.123 :Strings;
-        symbol [ Labels %tmp.125 49 24 30 ];
-        %tmp.125 = getv %tmp.124 :Labels;
+        symbol [ Short %tmp.125 49 24 29 ];
+        %tmp.125 = getv %tmp.124 :Short;
         %tmp.126 = dup %tmp.121;
         %tmp.127 = aputv %tmp.126 20 %tmp.125;
-        symbol [ Rez %tmp.129 49 32 35 ];
+        symbol [ Rez %tmp.129 49 31 34 ];
         %tmp.129 = getv ? :Rez;
-        symbol [ Strings %tmp.130 49 36 43 ];
+        symbol [ Strings %tmp.130 49 35 42 ];
         %tmp.130 = getv %tmp.129 :Strings;
-        symbol [ Lang %tmp.131 49 44 48 ];
-        %tmp.131 = getv %tmp.130 :Lang;
+        symbol [ Labels %tmp.131 49 43 49 ];
+        %tmp.131 = getv %tmp.130 :Labels;
         %tmp.132 = dup %tmp.127;
         %tmp.133 = aputv %tmp.132 21 %tmp.131;
-        ret %tmp.133;
+        symbol [ Rez %tmp.135 49 51 54 ];
+        %tmp.135 = getv ? :Rez;
+        symbol [ Strings %tmp.136 49 55 62 ];
+        %tmp.136 = getv %tmp.135 :Strings;
+        symbol [ Lang %tmp.137 49 63 67 ];
+        %tmp.137 = getv %tmp.136 :Lang;
+        %tmp.138 = dup %tmp.133;
+        %tmp.139 = aputv %tmp.138 22 %tmp.137;
+        ret %tmp.139;
 _Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Settings_mc_42_22_51_4_stop:
     }
     [ @file = "/Users/daniel-morohoschi/Developer/-instinct-3-solar-RetroGrid/source/Settings.mc"; @line = 53; @symbol_functiondef = [groups,53,13,19]; ]
     function groups() {
 _Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Settings_mc_53_22_55_4_start:
 [ "/Users/daniel-morohoschi/Developer/-instinct-3-solar-RetroGrid/source/Settings.mc" 54 8 ]
-        %tmp.1 = newa 22;
+        %tmp.1 = newa 23;
         %tmp.2 = 0;
         %tmp.3 = dup %tmp.1;
         %tmp.4 = aputv %tmp.3 0 %tmp.2;
@@ -500,13 +511,16 @@ _Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Settings_m
         %tmp.59 = 4;
         %tmp.60 = dup %tmp.58;
         %tmp.61 = aputv %tmp.60 19 %tmp.59;
-        %tmp.62 = 12;
+        %tmp.62 = 4;
         %tmp.63 = dup %tmp.61;
         %tmp.64 = aputv %tmp.63 20 %tmp.62;
-        %tmp.65 = 8;
+        %tmp.65 = 12;
         %tmp.66 = dup %tmp.64;
         %tmp.67 = aputv %tmp.66 21 %tmp.65;
-        ret %tmp.67;
+        %tmp.68 = 8;
+        %tmp.69 = dup %tmp.67;
+        %tmp.70 = aputv %tmp.69 22 %tmp.68;
+        ret %tmp.70;
 _Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Settings_mc_53_22_55_4_stop:
     }
     [ @file = "/Users/daniel-morohoschi/Developer/-instinct-3-solar-RetroGrid/source/Settings.mc"; @line = 57; @symbol_functiondef = [optionCount,57,13,24]; @symbol_param<0> = [group,57,25,30]; ]

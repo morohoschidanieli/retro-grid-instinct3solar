@@ -307,7 +307,7 @@ module Extra {
             if (a.steps != null && a.stepGoal != null) {
                 left = a.stepGoal > a.steps ? a.stepGoal - a.steps : 0;
             }
-            return [ro ? "RAMAS" : "TO GO", Fields.text(left), "", "s",
+            return [ro ? "RAMAS" : "TO GO", Fields.amount(left), "", "s",
                     Fields.ratio(a.steps, a.stepGoal)];
         } else if (id == 55) {
             var up = a.metersClimbed;
@@ -315,7 +315,7 @@ module Extra {
             if (up != null && feet) {
                 up = up * 3.28084;
             }
-            return [ro ? "URCAT" : "CLIMB", Fields.text(up), feet ? "FT" : "M", "a", null];
+            return [ro ? "URCAT" : "CLIMB", Fields.amount(up), feet ? "FT" : "M", "a", null];
         } else if (id == 56) {
             return [ro ? "COBOR" : "DOWN", Fields.text(a.floorsDescended), "", "_", null];
         } else if (id == 57) {

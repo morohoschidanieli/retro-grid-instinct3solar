@@ -35,7 +35,7 @@ module Icons {
             Rez.Drawables.I73, Rez.Drawables.I74, Rez.Drawables.I75, Rez.Drawables.I109,
             Rez.Drawables.I64, "09", Rez.Drawables.I77, Rez.Drawables.I78,
             Rez.Drawables.I79, Rez.Drawables.I80, Rez.Drawables.I81, Rez.Drawables.I82,
-            Rez.Drawables.I83, Rez.Drawables.I84
+            "1.2k", Rez.Drawables.I83, Rez.Drawables.I84
         ][i];
     }
 

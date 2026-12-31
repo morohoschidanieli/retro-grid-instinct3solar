@@ -1803,6 +1803,27 @@
     "configMax" : null,
     "configMaxLength" : null
   }, {
+    "key" : "Short",
+    "valueType" : "number",
+    "defaultValue" : 0,
+    "configTitle" : "Short",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "No",
+      "value" : 0
+    }, {
+      "display" : "Yes",
+      "value" : 1
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
     "key" : "Labels",
     "valueType" : "number",
     "defaultValue" : 0,
@@ -1940,6 +1961,7 @@
       "E0" : "Nu",
       "E1" : "Baterie sub 20%",
       "E2" : "Mereu",
+      "Short" : "Numere scurte (1.2k)",
       "Circle" : "Cerc",
       "F0" : "Nimic",
       "F1" : "Ziua",
@@ -2094,6 +2116,7 @@
       "E0" : "Off",
       "E1" : "Below 20% battery",
       "E2" : "Always",
+      "Short" : "Short numbers (1.2k)",
       "Circle" : "Round window",
       "F0" : "None",
       "F1" : "Weekday",

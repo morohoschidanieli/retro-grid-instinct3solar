@@ -192,6 +192,7 @@ module Rez {
         (:initialized) var E0 as ResourceId;
         (:initialized) var E1 as ResourceId;
         (:initialized) var E2 as ResourceId;
+        (:initialized) var Short as ResourceId;
         (:initialized) var Circle as ResourceId;
         (:initialized) var F0 as ResourceId;
         (:initialized) var F1 as ResourceId;

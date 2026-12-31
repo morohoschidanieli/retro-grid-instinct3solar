@@ -476,7 +476,7 @@ _Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_MenuIcon_m
     function setting(i) {
 _Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_MenuIcon_mc_31_24_40_4_start:
 [ "/Users/daniel-morohoschi/Developer/-instinct-3-solar-RetroGrid/source/MenuIcon.mc" 32 8 ]
-        %tmp.1 = newa 22;
+        %tmp.1 = newa 23;
         symbol [ Rez %tmp.3 33 12 15 ];
         %tmp.3 = getv ? :Rez;
         symbol [ Drawables %tmp.4 33 16 25 ];
@@ -632,26 +632,29 @@ _Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_MenuIcon_m
         %tmp.116 = getv %tmp.115 :I82;
         %tmp.117 = dup %tmp.112;
         %tmp.118 = aputv %tmp.117 19 %tmp.116;
-        symbol [ Rez %tmp.120 38 12 15 ];
-        %tmp.120 = getv ? :Rez;
-        symbol [ Drawables %tmp.121 38 16 25 ];
-        %tmp.121 = getv %tmp.120 :Drawables;
-        symbol [ I83 %tmp.122 38 26 29 ];
-        %tmp.122 = getv %tmp.121 :I83;
-        %tmp.123 = dup %tmp.118;
-        %tmp.124 = aputv %tmp.123 20 %tmp.122;
-        symbol [ Rez %tmp.126 38 31 34 ];
-        %tmp.126 = getv ? :Rez;
-        symbol [ Drawables %tmp.127 38 35 44 ];
-        %tmp.127 = getv %tmp.126 :Drawables;
-        symbol [ I84 %tmp.128 38 45 48 ];
-        %tmp.128 = getv %tmp.127 :I84;
-        %tmp.129 = dup %tmp.124;
-        %tmp.130 = aputv %tmp.129 21 %tmp.128;
-        %tmp.131 = lgetv %i;
-        symbol [ i %tmp.131 39 10 11 ];
-        %tmp.132 = agetv %tmp.130 %tmp.131;
-        ret %tmp.132;
+        %tmp.119 = "1.2k";
+        %tmp.120 = dup %tmp.118;
+        %tmp.121 = aputv %tmp.120 20 %tmp.119;
+        symbol [ Rez %tmp.123 38 20 23 ];
+        %tmp.123 = getv ? :Rez;
+        symbol [ Drawables %tmp.124 38 24 33 ];
+        %tmp.124 = getv %tmp.123 :Drawables;
+        symbol [ I83 %tmp.125 38 34 37 ];
+        %tmp.125 = getv %tmp.124 :I83;
+        %tmp.126 = dup %tmp.121;
+        %tmp.127 = aputv %tmp.126 21 %tmp.125;
+        symbol [ Rez %tmp.129 38 39 42 ];
+        %tmp.129 = getv ? :Rez;
+        symbol [ Drawables %tmp.130 38 43 52 ];
+        %tmp.130 = getv %tmp.129 :Drawables;
+        symbol [ I84 %tmp.131 38 53 56 ];
+        %tmp.131 = getv %tmp.130 :I84;
+        %tmp.132 = dup %tmp.127;
+        %tmp.133 = aputv %tmp.132 22 %tmp.131;
+        %tmp.134 = lgetv %i;
+        symbol [ i %tmp.134 39 10 11 ];
+        %tmp.135 = agetv %tmp.133 %tmp.134;
+        ret %tmp.135;
 _Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_MenuIcon_mc_31_24_40_4_stop:
     }
     [ @file = "/Users/daniel-morohoschi/Developer/-instinct-3-solar-RetroGrid/source/MenuIcon.mc"; @line = 42; @symbol_functiondef = [category,42,13,21]; @symbol_param<0> = [i,42,22,23]; ]

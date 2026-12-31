@@ -36,7 +36,7 @@ module Settings {
             "Layout", "Cell1", "Cell2", "Cell3", "Seconds",
             "Eco", "Hours", "Zone", "Zero", "Theme",
             "CircleTheme", "Thick", "Ghost", "Lines", "Details",
-            "Labels", "Lang"
+            "Short", "Labels", "Lang"
     ];
 
     function titles() {
@@ -46,12 +46,12 @@ module Settings {
             Rez.Strings.Cell3, Rez.Strings.Seconds, Rez.Strings.Eco, Rez.Strings.Hours,
             Rez.Strings.Zone, Rez.Strings.Zero, Rez.Strings.Theme, Rez.Strings.CircleTheme,
             Rez.Strings.Thick, Rez.Strings.Ghost, Rez.Strings.Lines, Rez.Strings.Details,
-            Rez.Strings.Labels, Rez.Strings.Lang
+            Rez.Strings.Short, Rez.Strings.Labels, Rez.Strings.Lang
         ];
     }
 
     function groups() {
-        return [0, 0, 0, 0, 1, 9, 0, 0, 0, 2, 10, 3, 11, 4, 5, 6, 7, 4, 4, 4, 12, 8];
+        return [0, 0, 0, 0, 1, 9, 0, 0, 0, 2, 10, 3, 11, 4, 5, 6, 7, 4, 4, 4, 4, 12, 8];
     }
 
     function optionCount(group) {

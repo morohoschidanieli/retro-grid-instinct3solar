@@ -3545,10 +3545,10 @@ _Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_3
         %tmp.35 = aputv %tmp.34 0 %tmp.33;
         symbol [ Fields %tmp.37 310 44 50 ];
         %tmp.37 = getv ? :Fields;
-        symbol [ text %tmp.38 310 51 55 ];
-        %tmp.38 = getv function %tmp.37 :text;
+        symbol [ amount %tmp.38 310 51 57 ];
+        %tmp.38 = getv function %tmp.37 :amount;
         %tmp.39 = lgetv %left.2;
-        symbol [ left %tmp.39 310 56 60 ];
+        symbol [ left %tmp.39 310 58 62 ];
         %tmp.40 = invoke %tmp.37 %tmp.38(%tmp.39);
         %tmp.41 = dup %tmp.35;
         %tmp.42 = aputv %tmp.41 1 %tmp.40;
@@ -3661,26 +3661,26 @@ _Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_3
         %tmp.86 = aputv %tmp.85 0 %tmp.84;
         symbol [ Fields %tmp.88 318 44 50 ];
         %tmp.88 = getv ? :Fields;
-        symbol [ text %tmp.89 318 51 55 ];
-        %tmp.89 = getv function %tmp.88 :text;
+        symbol [ amount %tmp.89 318 51 57 ];
+        %tmp.89 = getv function %tmp.88 :amount;
         %tmp.90 = lgetv %up.3;
-        symbol [ up %tmp.90 318 56 58 ];
+        symbol [ up %tmp.90 318 58 60 ];
         %tmp.91 = invoke %tmp.88 %tmp.89(%tmp.90);
         %tmp.92 = dup %tmp.86;
         %tmp.93 = aputv %tmp.92 1 %tmp.91;
-_Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_318_61_318_75_begin:
+_Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_318_63_318_77_begin:
         %tmp.94 = lgetv %feet.4;
-        symbol [ feet %tmp.94 318 61 65 ];
-        bf %tmp.94 @_Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_318_61_318_75_else_false;
-_Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_318_61_318_75_true:
+        symbol [ feet %tmp.94 318 63 67 ];
+        bf %tmp.94 @_Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_318_63_318_77_else_false;
+_Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_318_63_318_77_true:
         %tmp.95 = "FT";
         push %tmp.95;
-        goto @_Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_318_61_318_75_end;
-_Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_318_61_318_75_else_false:
+        goto @_Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_318_63_318_77_end;
+_Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_318_63_318_77_else_false:
         %tmp.96 = "M";
         push %tmp.96;
-_Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_318_61_318_75_end:
-        %tmp.97 = phi [%tmp.94 @_Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_318_61_318_75_begin] [%tmp.95 @_Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_318_61_318_75_true] [%tmp.96 @_Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_318_61_318_75_else_false] [%tmp.97 @_Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_318_61_318_75_end];
+_Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_318_63_318_77_end:
+        %tmp.97 = phi [%tmp.94 @_Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_318_63_318_77_begin] [%tmp.95 @_Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_318_63_318_77_true] [%tmp.96 @_Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_318_63_318_77_else_false] [%tmp.97 @_Users_daniel_morohoschi_Developer__instinct_3_solar_RetroGrid_source_Extra_mc_318_63_318_77_end];
         %tmp.98 = dup %tmp.93;
         %tmp.99 = aputv %tmp.98 2 %tmp.97;
         %tmp.100 = "a";

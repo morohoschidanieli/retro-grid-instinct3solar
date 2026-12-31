@@ -20,6 +20,7 @@
         <property id="Ghost" type="number">1</property>
         <property id="Lines" type="number">1</property>
         <property id="Details" type="number">1</property>
+        <property id="Short" type="number">0</property>
         <property id="Labels" type="number">0</property>
         <property id="Lang" type="number">0</property>
     </properties>
@@ -600,6 +601,12 @@
             </settingConfig>
         </setting>
         <setting propertyKey="@Properties.Details" title="@Strings.Details">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.No</listEntry>
+                <listEntry value="1">@Strings.Yes</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Short" title="@Strings.Short">
             <settingConfig type="list">
                 <listEntry value="0">@Strings.No</listEntry>
                 <listEntry value="1">@Strings.Yes</listEntry>

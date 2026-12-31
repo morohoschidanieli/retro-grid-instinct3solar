@@ -30,6 +30,7 @@
         <string id="Ghost">Unlit segments</string>
         <string id="Lines">Divider lines</string>
         <string id="Details">Units and bars</string>
+        <string id="Short">Short numbers (1.2k)</string>
         <string id="Labels">Labels</string>
         <string id="Lang">Watch face language</string>
         <string id="No">Off</string>

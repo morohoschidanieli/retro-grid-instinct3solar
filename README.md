@@ -70,6 +70,7 @@ On the watch, open the watch face list, select Retro Grid, then choose **Customi
 | Unlit segments | On, off |
 | Divider lines | On, off |
 | Units and bars | On, off |
+| Short numbers | On, off: 12480 becomes 12.4k, rounded down (steps, calories, steps to goal, altitude, ascent) |
 | Labels | Text, icons |
 | Watch face language | Same as watch, English, Romanian |
 

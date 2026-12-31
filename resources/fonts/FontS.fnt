@@ -1,7 +1,7 @@
 info face="FontS" size=10 bold=0 italic=0 charset="" unicode=1 stretchH=100 smooth=0 aa=1 padding=0,0,0,0 spacing=1,1 outline=0
 common lineHeight=12 base=10 scaleW=256 scaleH=13 pages=1 packed=0 alphaChnl=0 redChnl=0 greenChnl=0 blueChnl=0
 page id=0 file="FontS.png"
-chars count=44
+chars count=45
 char id=32 x=195 y=0 width=0 height=0 xoffset=0 yoffset=0 xadvance=2 page=0 chnl=15
 char id=37 x=204 y=0 width=6 height=8 xoffset=1 yoffset=2 xadvance=7 page=0 chnl=15
 char id=43 x=220 y=0 width=4 height=5 xoffset=1 yoffset=4 xadvance=5 page=0 chnl=15
@@ -45,4 +45,5 @@ char id=87 x=170 y=0 width=7 height=8 xoffset=1 yoffset=2 xadvance=9 page=0 chnl
 char id=88 x=178 y=0 width=5 height=8 xoffset=1 yoffset=2 xadvance=6 page=0 chnl=15
 char id=89 x=184 y=0 width=5 height=8 xoffset=1 yoffset=2 xadvance=6 page=0 chnl=15
 char id=90 x=190 y=0 width=4 height=8 xoffset=1 yoffset=2 xadvance=5 page=0 chnl=15
+char id=124 x=225 y=0 width=4 height=8 xoffset=1 yoffset=2 xadvance=5 page=0 chnl=15
 char id=176 x=211 y=0 width=3 height=4 xoffset=1 yoffset=0 xadvance=4 page=0 chnl=15
