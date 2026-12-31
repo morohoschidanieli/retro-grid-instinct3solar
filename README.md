@@ -15,9 +15,10 @@ A retro digital watch face for the **Garmin Instinct 3 Solar** (45 mm and 50 mm)
 - **61 data fields** to choose from in every slot
 - **5 bottom layouts:** 3 columns, 2 columns, 3 rows, 2 rows, or 1 large value
 - **Progress ring** around the round window with 10 possible sources
-- **Text or icon labels**, light or dark theme, Romanian or English on the dial
+- **Text or icon labels**, light or dark theme
 - **Battery saving:** sensor and weather readings are cached, and seconds can be hidden while the watch is idle
 - **On-watch settings**, no phone needed
+- **English and Romanian**, following the watch language, with English as the fallback
 
 ## Data fields
 
@@ -47,30 +48,28 @@ You need [VS Code](https://code.visualstudio.com), Garmin's **Monkey C** extensi
 
 On the watch, open the watch face list, select Retro Grid, then choose **Customize**. In the simulator, use **Settings > Trigger App Settings**.
 
-The settings menu is currently in Romanian:
-
-| Menu entry | What it sets |
+| Setting | Options |
 |---|---|
-| Sus, randul 1 / 2 / 3 | The three lines at the top |
-| Cerc | Content of the round window |
-| Inel cerc | Source of the progress ring |
-| Aranjare jos | Bottom layout |
-| Jos, camp 1 / 2 / 3 | The bottom slots |
-| Secunde | Seconds: always, on wrist raise, never |
-| Economie baterie | Battery saving: off, below 20%, always |
-| Format ora | Hour format: same as watch, 24 h, 12 h |
-| Fus pentru Ora 2 | Offset of the second time zone (no automatic daylight saving) |
-| Zero la ora | Leading zero on the hour |
-| Tema | Theme: light, dark |
-| Culoare cerc | Round window: inverted, same as screen |
-| Grosime cifre | Digit weight: thin, normal, bold |
-| Segmente stinse | Dotted unlit segments |
-| Linii despartitoare | Divider lines |
-| Detalii sub valori | Units and progress bars |
-| Etichete | Labels: text, icons |
-| Limba pe ecran | Dial language: Romanian, English |
+| Top line 1 / 2 / 3 | Any data field |
+| Round window | Any data field |
+| Progress ring | None, battery, steps, Body Battery, intensity minutes, floors, stress, solar intensity, chance of rain, sleep score, daylight left |
+| Bottom layout | 3 columns, 2 columns, 3 rows, 2 rows, 1 large value |
+| Bottom field 1 / 2 / 3 | Any data field |
+| Seconds | Always, on wrist raise, never |
+| Battery saver | Off, below 20% battery, always |
+| Hour format | Same as watch, 24-hour, 12-hour |
+| Second time zone | UTC-12 to UTC+14 (no automatic daylight saving) |
+| Leading zero | On, off |
+| Theme | Light, dark |
+| Round window color | Inverted, same as screen |
+| Digit weight | Thin, normal, bold |
+| Unlit segments | On, off |
+| Divider lines | On, off |
+| Units and bars | On, off |
+| Labels | Text, icons |
+| Watch face language | Same as watch, English, Romanian |
 
-For the longest battery life, set **Secunde** to *La ridicarea mainii* and **Segmente stinse** to *Nu*.
+For the longest battery life, set **Seconds** to *On wrist raise* and turn **Unlit segments** off.
 
 ## Permissions
 
@@ -91,7 +90,8 @@ source/
   Fields.mc           core data fields and caching
   Extra.mc            weather, health and training fields
   Settings.mc         on-watch settings menu
-resources/            bitmap fonts, icons, strings, default settings
+resources/            bitmap fonts, icons, English strings, default settings
+resources-ron/        Romanian strings
 ```
 
 ## Credits

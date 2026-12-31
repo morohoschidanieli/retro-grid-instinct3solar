@@ -25,28 +25,30 @@ Direct pe ceas: în lista de watch faces, selectează Retro Grid și deschide op
 
 Setările din aplicația Connect IQ de pe telefon sunt și ele pregătite, dar apar de obicei doar dacă fața e instalată prin magazinul Connect IQ (se poate și ca beta privată).
 
+Meniul urmează limba ceasului: română sau engleză. Pentru alte limbi apare în engleză.
+
 | Setare | Opțiuni |
 |---|---|
-| Sus, rândurile 1-3 | oricare din cele 62 de opțiuni |
-| Cerc | oricare din cele 62 de opțiuni |
-| Aranjare jos | 3 coloane, 2 coloane, 3 rânduri, 2 rânduri, 1 rând mare |
-| Jos, câmpurile 1-3 | oricare din cele 62 de opțiuni (la 2 sau 1 se folosesc doar primele) |
-| Inel cerc | fără, baterie, pași, Body Battery, minute intense, etaje, stres, intensitate solară, șansa de ploaie, scor somn, lumina rămasă |
+| Rândul de sus 1 / 2 / 3 | orice câmp |
+| Cerc | orice câmp |
+| Inel de progres | Fără, Baterie, Pași, Body Battery, Minute intense (săptămână), Etaje urcate, Stres, Intensitate solară, Șansă de ploaie, Scor somn, Lumină rămasă |
+| Aranjare jos | 3 coloane, 2 coloane, 3 rânduri, 2 rânduri, 1 valoare mare |
+| Câmpul de jos 1 / 2 / 3 | orice câmp |
 | Secunde | mereu, la ridicarea mâinii, niciodată |
 | Economie baterie | nu, baterie sub 20%, mereu |
-| Fus pentru Ora 2 | UTC-12 ... UTC+14 (fără trecere automată la ora de vară) |
-| Format oră | ca pe ceas, 24 ore, 12 ore |
-| Zero la oră | da, nu |
+| Format oră | ca pe ceas, 24 de ore, 12 ore |
+| Al doilea fus orar | UTC-12 ... UTC+14 (fără trecere automată la ora de vară) |
+| Zero la oră (09:30) | da, nu |
 | Temă | deschisă, închisă |
 | Culoare cerc | inversă, ca ecranul |
 | Grosime cifre | subțiri, normale, groase |
 | Segmente stinse | da, nu |
 | Linii despărțitoare | da, nu |
-| Detalii sub valori | da, nu |
-| Etichete | text, iconițe |
-| Limba pe ecran | română, engleză |
+| Unități și bare | da, nu |
+| Etichete | Text, Iconițe |
+| Limba feței de ceas | Ca pe ceas, English, Română |
 
-Opțiuni, cu numele din meniu: Nimic, Ziua, Data, Ziua + data, Saptamana, Puls, Pasi, Pasi % din tinta, Distanta, Calorii, Etaje, Minute intense, Baterie %, Baterie zile, Intensitate solara, Notificari, Alarme, Altitudine, Temperatura, Rasarit / apus, Body Battery, Stres, Faza lunii, Telefon conectat, Vreme + min/max, Minima / maxima, Temperatura resimtita, Sansa de ploaie, Umiditate, Vant, Indice UV, Nori %, Punct de roua, Vremea maine, Vremea peste 3 ore, Rasarit, Apus, Lumina ramasa, Presiune, Oxigen SpO2, Respiratie, Puls in repaus, VO2max alergare, VO2max bicicleta, Timp recuperare, Status antrenament, Alergare / saptamana, Bicicleta / saptamana, Predictie 5K, Predictie 10K, Predictie semimaraton, Predictie maraton, Scor somn, Eveniment calendar, Pasi ramasi, Metri urcati, Etaje coborate, Minute intense azi, Bara de miscare, Ora 2 (alt fus), Ziua din an, Temperatura ceas.
+Câmpuri: Nimic; Ziua; Data; Ziua + data; Săptămâna; Puls; Pași; Pași, % din țintă; Distanță; Calorii; Etaje urcate; Minute intense (săptămână); Baterie %; Baterie, zile; Intensitate solară; Notificări; Alarme; Altitudine; Temperatură; Următorul răsărit / apus; Body Battery; Stres; Faza lunii; Conexiune telefon; Vreme + min/max; Minima / maxima azi; Temperatură resimțită; Șansă de ploaie; Umiditate; Vânt; Indice UV; Nori; Punct de rouă; Vremea mâine; Vremea peste 3 ore; Răsărit; Apus; Lumină rămasă; Presiune; Oxigen (SpO2); Respirație; Puls în repaus; VO2 max alergare; VO2 max bicicletă; Timp de recuperare; Status antrenament; Alergare pe săptămână; Bicicletă pe săptămână; Predicție 5K; Predicție 10K; Predicție semimaraton; Predicție maraton; Scor somn; Următorul eveniment; Pași rămași; Urcare azi; Etaje coborâte; Minute intense (azi); Bara de mișcare; Al doilea fus orar; Ziua din an; Temperatura ceasului.
 
 ## Bine de știut
 
@@ -54,4 +56,4 @@ Opțiuni, cu numele din meniu: Nimic, Ziua, Data, Ziua + data, Saptamana, Puls, 
 - Predicțiile de cursă, statusul de antrenament, scorul de somn și VO2max apar doar dacă ceasul le-a calculat deja.
 - Dacă secundele permanente consumă prea mult, ceasul le oprește singur în repaus.
 - Valorile implicite se schimbă în `resources/settings/settings.xml`, în secțiunea `properties`.
-- Cel mai economic: Secunde pe „La ridicarea mainii” și Segmente stinse pe „Nu”.
+- Cel mai economic: Secunde pe „La ridicarea mâinii” și Segmente stinse pe „Nu”.

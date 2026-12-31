@@ -16,6 +16,16 @@ module Settings {
         return v == null ? fallback : v.toNumber();
     }
 
+    // Limba textelor de pe cadran: 0 = ca pe ceas, 1 = engleza, 2 = romana.
+    // DialLang vine din resurse, deci urmeaza aceeasi limba ca meniul.
+    function isRomanian() {
+        var choice = get("Lang", 0);
+        if (choice == 0) {
+            return WatchUi.loadResource(Rez.Strings.DialLang).equals("ro");
+        }
+        return choice == 2;
+    }
+
     // [cheie, titlu, grup de optiuni]
     function all() {
         return [
@@ -98,7 +108,7 @@ module Settings {
                 Rez.Strings.Z24, Rez.Strings.Z25, Rez.Strings.Z26
             ];
         }
-        return [Rez.Strings.L0, Rez.Strings.L1];
+        return [Rez.Strings.L0, Rez.Strings.L1, Rez.Strings.L2];
     }
 
     function optionName(group, value) {

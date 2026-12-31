@@ -77,7 +77,7 @@ class RetroGridView extends WatchUi.WatchFace {
         mGhost = Settings.get("Ghost", 1) == 1;
         mLines = Settings.get("Lines", 1) == 1;
         mDetails = Settings.get("Details", 1) == 1;
-        mRo = Settings.get("Lang", 0) == 0;
+        mRo = Settings.isRomanian();
         mIcons = Settings.get("Labels", 0) == 1;
         mPartialOk = true;
         mCheckedAt = -1;
