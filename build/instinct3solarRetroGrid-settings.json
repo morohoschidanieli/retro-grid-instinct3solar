@@ -1,0 +1,2134 @@
+{
+  "settings" : [ {
+    "key" : "Top1",
+    "valueType" : "number",
+    "defaultValue" : 1,
+    "configTitle" : "Top1",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "F0",
+      "value" : 0
+    }, {
+      "display" : "F1",
+      "value" : 1
+    }, {
+      "display" : "F2",
+      "value" : 2
+    }, {
+      "display" : "F3",
+      "value" : 3
+    }, {
+      "display" : "F4",
+      "value" : 4
+    }, {
+      "display" : "F5",
+      "value" : 5
+    }, {
+      "display" : "F6",
+      "value" : 6
+    }, {
+      "display" : "F7",
+      "value" : 7
+    }, {
+      "display" : "F8",
+      "value" : 8
+    }, {
+      "display" : "F9",
+      "value" : 9
+    }, {
+      "display" : "F10",
+      "value" : 10
+    }, {
+      "display" : "F11",
+      "value" : 11
+    }, {
+      "display" : "F12",
+      "value" : 12
+    }, {
+      "display" : "F13",
+      "value" : 13
+    }, {
+      "display" : "F14",
+      "value" : 14
+    }, {
+      "display" : "F15",
+      "value" : 15
+    }, {
+      "display" : "F16",
+      "value" : 16
+    }, {
+      "display" : "F17",
+      "value" : 17
+    }, {
+      "display" : "F18",
+      "value" : 18
+    }, {
+      "display" : "F19",
+      "value" : 19
+    }, {
+      "display" : "F20",
+      "value" : 20
+    }, {
+      "display" : "F21",
+      "value" : 21
+    }, {
+      "display" : "F22",
+      "value" : 22
+    }, {
+      "display" : "F23",
+      "value" : 23
+    }, {
+      "display" : "F24",
+      "value" : 24
+    }, {
+      "display" : "F25",
+      "value" : 25
+    }, {
+      "display" : "F26",
+      "value" : 26
+    }, {
+      "display" : "F27",
+      "value" : 27
+    }, {
+      "display" : "F28",
+      "value" : 28
+    }, {
+      "display" : "F29",
+      "value" : 29
+    }, {
+      "display" : "F30",
+      "value" : 30
+    }, {
+      "display" : "F31",
+      "value" : 31
+    }, {
+      "display" : "F32",
+      "value" : 32
+    }, {
+      "display" : "F33",
+      "value" : 33
+    }, {
+      "display" : "F34",
+      "value" : 34
+    }, {
+      "display" : "F35",
+      "value" : 35
+    }, {
+      "display" : "F36",
+      "value" : 36
+    }, {
+      "display" : "F37",
+      "value" : 37
+    }, {
+      "display" : "F38",
+      "value" : 38
+    }, {
+      "display" : "F39",
+      "value" : 39
+    }, {
+      "display" : "F40",
+      "value" : 40
+    }, {
+      "display" : "F41",
+      "value" : 41
+    }, {
+      "display" : "F42",
+      "value" : 42
+    }, {
+      "display" : "F43",
+      "value" : 43
+    }, {
+      "display" : "F44",
+      "value" : 44
+    }, {
+      "display" : "F45",
+      "value" : 45
+    }, {
+      "display" : "F46",
+      "value" : 46
+    }, {
+      "display" : "F47",
+      "value" : 47
+    }, {
+      "display" : "F48",
+      "value" : 48
+    }, {
+      "display" : "F49",
+      "value" : 49
+    }, {
+      "display" : "F50",
+      "value" : 50
+    }, {
+      "display" : "F51",
+      "value" : 51
+    }, {
+      "display" : "F52",
+      "value" : 52
+    }, {
+      "display" : "F53",
+      "value" : 53
+    }, {
+      "display" : "F54",
+      "value" : 54
+    }, {
+      "display" : "F55",
+      "value" : 55
+    }, {
+      "display" : "F56",
+      "value" : 56
+    }, {
+      "display" : "F57",
+      "value" : 57
+    }, {
+      "display" : "F58",
+      "value" : 58
+    }, {
+      "display" : "F59",
+      "value" : 59
+    }, {
+      "display" : "F60",
+      "value" : 60
+    }, {
+      "display" : "F61",
+      "value" : 61
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "Top2",
+    "valueType" : "number",
+    "defaultValue" : 2,
+    "configTitle" : "Top2",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "F0",
+      "value" : 0
+    }, {
+      "display" : "F1",
+      "value" : 1
+    }, {
+      "display" : "F2",
+      "value" : 2
+    }, {
+      "display" : "F3",
+      "value" : 3
+    }, {
+      "display" : "F4",
+      "value" : 4
+    }, {
+      "display" : "F5",
+      "value" : 5
+    }, {
+      "display" : "F6",
+      "value" : 6
+    }, {
+      "display" : "F7",
+      "value" : 7
+    }, {
+      "display" : "F8",
+      "value" : 8
+    }, {
+      "display" : "F9",
+      "value" : 9
+    }, {
+      "display" : "F10",
+      "value" : 10
+    }, {
+      "display" : "F11",
+      "value" : 11
+    }, {
+      "display" : "F12",
+      "value" : 12
+    }, {
+      "display" : "F13",
+      "value" : 13
+    }, {
+      "display" : "F14",
+      "value" : 14
+    }, {
+      "display" : "F15",
+      "value" : 15
+    }, {
+      "display" : "F16",
+      "value" : 16
+    }, {
+      "display" : "F17",
+      "value" : 17
+    }, {
+      "display" : "F18",
+      "value" : 18
+    }, {
+      "display" : "F19",
+      "value" : 19
+    }, {
+      "display" : "F20",
+      "value" : 20
+    }, {
+      "display" : "F21",
+      "value" : 21
+    }, {
+      "display" : "F22",
+      "value" : 22
+    }, {
+      "display" : "F23",
+      "value" : 23
+    }, {
+      "display" : "F24",
+      "value" : 24
+    }, {
+      "display" : "F25",
+      "value" : 25
+    }, {
+      "display" : "F26",
+      "value" : 26
+    }, {
+      "display" : "F27",
+      "value" : 27
+    }, {
+      "display" : "F28",
+      "value" : 28
+    }, {
+      "display" : "F29",
+      "value" : 29
+    }, {
+      "display" : "F30",
+      "value" : 30
+    }, {
+      "display" : "F31",
+      "value" : 31
+    }, {
+      "display" : "F32",
+      "value" : 32
+    }, {
+      "display" : "F33",
+      "value" : 33
+    }, {
+      "display" : "F34",
+      "value" : 34
+    }, {
+      "display" : "F35",
+      "value" : 35
+    }, {
+      "display" : "F36",
+      "value" : 36
+    }, {
+      "display" : "F37",
+      "value" : 37
+    }, {
+      "display" : "F38",
+      "value" : 38
+    }, {
+      "display" : "F39",
+      "value" : 39
+    }, {
+      "display" : "F40",
+      "value" : 40
+    }, {
+      "display" : "F41",
+      "value" : 41
+    }, {
+      "display" : "F42",
+      "value" : 42
+    }, {
+      "display" : "F43",
+      "value" : 43
+    }, {
+      "display" : "F44",
+      "value" : 44
+    }, {
+      "display" : "F45",
+      "value" : 45
+    }, {
+      "display" : "F46",
+      "value" : 46
+    }, {
+      "display" : "F47",
+      "value" : 47
+    }, {
+      "display" : "F48",
+      "value" : 48
+    }, {
+      "display" : "F49",
+      "value" : 49
+    }, {
+      "display" : "F50",
+      "value" : 50
+    }, {
+      "display" : "F51",
+      "value" : 51
+    }, {
+      "display" : "F52",
+      "value" : 52
+    }, {
+      "display" : "F53",
+      "value" : 53
+    }, {
+      "display" : "F54",
+      "value" : 54
+    }, {
+      "display" : "F55",
+      "value" : 55
+    }, {
+      "display" : "F56",
+      "value" : 56
+    }, {
+      "display" : "F57",
+      "value" : 57
+    }, {
+      "display" : "F58",
+      "value" : 58
+    }, {
+      "display" : "F59",
+      "value" : 59
+    }, {
+      "display" : "F60",
+      "value" : 60
+    }, {
+      "display" : "F61",
+      "value" : 61
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "Top3",
+    "valueType" : "number",
+    "defaultValue" : 15,
+    "configTitle" : "Top3",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "F0",
+      "value" : 0
+    }, {
+      "display" : "F1",
+      "value" : 1
+    }, {
+      "display" : "F2",
+      "value" : 2
+    }, {
+      "display" : "F3",
+      "value" : 3
+    }, {
+      "display" : "F4",
+      "value" : 4
+    }, {
+      "display" : "F5",
+      "value" : 5
+    }, {
+      "display" : "F6",
+      "value" : 6
+    }, {
+      "display" : "F7",
+      "value" : 7
+    }, {
+      "display" : "F8",
+      "value" : 8
+    }, {
+      "display" : "F9",
+      "value" : 9
+    }, {
+      "display" : "F10",
+      "value" : 10
+    }, {
+      "display" : "F11",
+      "value" : 11
+    }, {
+      "display" : "F12",
+      "value" : 12
+    }, {
+      "display" : "F13",
+      "value" : 13
+    }, {
+      "display" : "F14",
+      "value" : 14
+    }, {
+      "display" : "F15",
+      "value" : 15
+    }, {
+      "display" : "F16",
+      "value" : 16
+    }, {
+      "display" : "F17",
+      "value" : 17
+    }, {
+      "display" : "F18",
+      "value" : 18
+    }, {
+      "display" : "F19",
+      "value" : 19
+    }, {
+      "display" : "F20",
+      "value" : 20
+    }, {
+      "display" : "F21",
+      "value" : 21
+    }, {
+      "display" : "F22",
+      "value" : 22
+    }, {
+      "display" : "F23",
+      "value" : 23
+    }, {
+      "display" : "F24",
+      "value" : 24
+    }, {
+      "display" : "F25",
+      "value" : 25
+    }, {
+      "display" : "F26",
+      "value" : 26
+    }, {
+      "display" : "F27",
+      "value" : 27
+    }, {
+      "display" : "F28",
+      "value" : 28
+    }, {
+      "display" : "F29",
+      "value" : 29
+    }, {
+      "display" : "F30",
+      "value" : 30
+    }, {
+      "display" : "F31",
+      "value" : 31
+    }, {
+      "display" : "F32",
+      "value" : 32
+    }, {
+      "display" : "F33",
+      "value" : 33
+    }, {
+      "display" : "F34",
+      "value" : 34
+    }, {
+      "display" : "F35",
+      "value" : 35
+    }, {
+      "display" : "F36",
+      "value" : 36
+    }, {
+      "display" : "F37",
+      "value" : 37
+    }, {
+      "display" : "F38",
+      "value" : 38
+    }, {
+      "display" : "F39",
+      "value" : 39
+    }, {
+      "display" : "F40",
+      "value" : 40
+    }, {
+      "display" : "F41",
+      "value" : 41
+    }, {
+      "display" : "F42",
+      "value" : 42
+    }, {
+      "display" : "F43",
+      "value" : 43
+    }, {
+      "display" : "F44",
+      "value" : 44
+    }, {
+      "display" : "F45",
+      "value" : 45
+    }, {
+      "display" : "F46",
+      "value" : 46
+    }, {
+      "display" : "F47",
+      "value" : 47
+    }, {
+      "display" : "F48",
+      "value" : 48
+    }, {
+      "display" : "F49",
+      "value" : 49
+    }, {
+      "display" : "F50",
+      "value" : 50
+    }, {
+      "display" : "F51",
+      "value" : 51
+    }, {
+      "display" : "F52",
+      "value" : 52
+    }, {
+      "display" : "F53",
+      "value" : 53
+    }, {
+      "display" : "F54",
+      "value" : 54
+    }, {
+      "display" : "F55",
+      "value" : 55
+    }, {
+      "display" : "F56",
+      "value" : 56
+    }, {
+      "display" : "F57",
+      "value" : 57
+    }, {
+      "display" : "F58",
+      "value" : 58
+    }, {
+      "display" : "F59",
+      "value" : 59
+    }, {
+      "display" : "F60",
+      "value" : 60
+    }, {
+      "display" : "F61",
+      "value" : 61
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "Circle",
+    "valueType" : "number",
+    "defaultValue" : 22,
+    "configTitle" : "Circle",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "F0",
+      "value" : 0
+    }, {
+      "display" : "F1",
+      "value" : 1
+    }, {
+      "display" : "F2",
+      "value" : 2
+    }, {
+      "display" : "F3",
+      "value" : 3
+    }, {
+      "display" : "F4",
+      "value" : 4
+    }, {
+      "display" : "F5",
+      "value" : 5
+    }, {
+      "display" : "F6",
+      "value" : 6
+    }, {
+      "display" : "F7",
+      "value" : 7
+    }, {
+      "display" : "F8",
+      "value" : 8
+    }, {
+      "display" : "F9",
+      "value" : 9
+    }, {
+      "display" : "F10",
+      "value" : 10
+    }, {
+      "display" : "F11",
+      "value" : 11
+    }, {
+      "display" : "F12",
+      "value" : 12
+    }, {
+      "display" : "F13",
+      "value" : 13
+    }, {
+      "display" : "F14",
+      "value" : 14
+    }, {
+      "display" : "F15",
+      "value" : 15
+    }, {
+      "display" : "F16",
+      "value" : 16
+    }, {
+      "display" : "F17",
+      "value" : 17
+    }, {
+      "display" : "F18",
+      "value" : 18
+    }, {
+      "display" : "F19",
+      "value" : 19
+    }, {
+      "display" : "F20",
+      "value" : 20
+    }, {
+      "display" : "F21",
+      "value" : 21
+    }, {
+      "display" : "F22",
+      "value" : 22
+    }, {
+      "display" : "F23",
+      "value" : 23
+    }, {
+      "display" : "F24",
+      "value" : 24
+    }, {
+      "display" : "F25",
+      "value" : 25
+    }, {
+      "display" : "F26",
+      "value" : 26
+    }, {
+      "display" : "F27",
+      "value" : 27
+    }, {
+      "display" : "F28",
+      "value" : 28
+    }, {
+      "display" : "F29",
+      "value" : 29
+    }, {
+      "display" : "F30",
+      "value" : 30
+    }, {
+      "display" : "F31",
+      "value" : 31
+    }, {
+      "display" : "F32",
+      "value" : 32
+    }, {
+      "display" : "F33",
+      "value" : 33
+    }, {
+      "display" : "F34",
+      "value" : 34
+    }, {
+      "display" : "F35",
+      "value" : 35
+    }, {
+      "display" : "F36",
+      "value" : 36
+    }, {
+      "display" : "F37",
+      "value" : 37
+    }, {
+      "display" : "F38",
+      "value" : 38
+    }, {
+      "display" : "F39",
+      "value" : 39
+    }, {
+      "display" : "F40",
+      "value" : 40
+    }, {
+      "display" : "F41",
+      "value" : 41
+    }, {
+      "display" : "F42",
+      "value" : 42
+    }, {
+      "display" : "F43",
+      "value" : 43
+    }, {
+      "display" : "F44",
+      "value" : 44
+    }, {
+      "display" : "F45",
+      "value" : 45
+    }, {
+      "display" : "F46",
+      "value" : 46
+    }, {
+      "display" : "F47",
+      "value" : 47
+    }, {
+      "display" : "F48",
+      "value" : 48
+    }, {
+      "display" : "F49",
+      "value" : 49
+    }, {
+      "display" : "F50",
+      "value" : 50
+    }, {
+      "display" : "F51",
+      "value" : 51
+    }, {
+      "display" : "F52",
+      "value" : 52
+    }, {
+      "display" : "F53",
+      "value" : 53
+    }, {
+      "display" : "F54",
+      "value" : 54
+    }, {
+      "display" : "F55",
+      "value" : 55
+    }, {
+      "display" : "F56",
+      "value" : 56
+    }, {
+      "display" : "F57",
+      "value" : 57
+    }, {
+      "display" : "F58",
+      "value" : 58
+    }, {
+      "display" : "F59",
+      "value" : 59
+    }, {
+      "display" : "F60",
+      "value" : 60
+    }, {
+      "display" : "F61",
+      "value" : 61
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "Ring",
+    "valueType" : "number",
+    "defaultValue" : 1,
+    "configTitle" : "Ring",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "R0",
+      "value" : 0
+    }, {
+      "display" : "R1",
+      "value" : 1
+    }, {
+      "display" : "R2",
+      "value" : 2
+    }, {
+      "display" : "R3",
+      "value" : 3
+    }, {
+      "display" : "R4",
+      "value" : 4
+    }, {
+      "display" : "R5",
+      "value" : 5
+    }, {
+      "display" : "R6",
+      "value" : 6
+    }, {
+      "display" : "R7",
+      "value" : 7
+    }, {
+      "display" : "R8",
+      "value" : 8
+    }, {
+      "display" : "R9",
+      "value" : 9
+    }, {
+      "display" : "R10",
+      "value" : 10
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "Layout",
+    "valueType" : "number",
+    "defaultValue" : 0,
+    "configTitle" : "Layout",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "A0",
+      "value" : 0
+    }, {
+      "display" : "A1",
+      "value" : 1
+    }, {
+      "display" : "A2",
+      "value" : 2
+    }, {
+      "display" : "A3",
+      "value" : 3
+    }, {
+      "display" : "A4",
+      "value" : 4
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "Cell1",
+    "valueType" : "number",
+    "defaultValue" : 6,
+    "configTitle" : "Cell1",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "F0",
+      "value" : 0
+    }, {
+      "display" : "F1",
+      "value" : 1
+    }, {
+      "display" : "F2",
+      "value" : 2
+    }, {
+      "display" : "F3",
+      "value" : 3
+    }, {
+      "display" : "F4",
+      "value" : 4
+    }, {
+      "display" : "F5",
+      "value" : 5
+    }, {
+      "display" : "F6",
+      "value" : 6
+    }, {
+      "display" : "F7",
+      "value" : 7
+    }, {
+      "display" : "F8",
+      "value" : 8
+    }, {
+      "display" : "F9",
+      "value" : 9
+    }, {
+      "display" : "F10",
+      "value" : 10
+    }, {
+      "display" : "F11",
+      "value" : 11
+    }, {
+      "display" : "F12",
+      "value" : 12
+    }, {
+      "display" : "F13",
+      "value" : 13
+    }, {
+      "display" : "F14",
+      "value" : 14
+    }, {
+      "display" : "F15",
+      "value" : 15
+    }, {
+      "display" : "F16",
+      "value" : 16
+    }, {
+      "display" : "F17",
+      "value" : 17
+    }, {
+      "display" : "F18",
+      "value" : 18
+    }, {
+      "display" : "F19",
+      "value" : 19
+    }, {
+      "display" : "F20",
+      "value" : 20
+    }, {
+      "display" : "F21",
+      "value" : 21
+    }, {
+      "display" : "F22",
+      "value" : 22
+    }, {
+      "display" : "F23",
+      "value" : 23
+    }, {
+      "display" : "F24",
+      "value" : 24
+    }, {
+      "display" : "F25",
+      "value" : 25
+    }, {
+      "display" : "F26",
+      "value" : 26
+    }, {
+      "display" : "F27",
+      "value" : 27
+    }, {
+      "display" : "F28",
+      "value" : 28
+    }, {
+      "display" : "F29",
+      "value" : 29
+    }, {
+      "display" : "F30",
+      "value" : 30
+    }, {
+      "display" : "F31",
+      "value" : 31
+    }, {
+      "display" : "F32",
+      "value" : 32
+    }, {
+      "display" : "F33",
+      "value" : 33
+    }, {
+      "display" : "F34",
+      "value" : 34
+    }, {
+      "display" : "F35",
+      "value" : 35
+    }, {
+      "display" : "F36",
+      "value" : 36
+    }, {
+      "display" : "F37",
+      "value" : 37
+    }, {
+      "display" : "F38",
+      "value" : 38
+    }, {
+      "display" : "F39",
+      "value" : 39
+    }, {
+      "display" : "F40",
+      "value" : 40
+    }, {
+      "display" : "F41",
+      "value" : 41
+    }, {
+      "display" : "F42",
+      "value" : 42
+    }, {
+      "display" : "F43",
+      "value" : 43
+    }, {
+      "display" : "F44",
+      "value" : 44
+    }, {
+      "display" : "F45",
+      "value" : 45
+    }, {
+      "display" : "F46",
+      "value" : 46
+    }, {
+      "display" : "F47",
+      "value" : 47
+    }, {
+      "display" : "F48",
+      "value" : 48
+    }, {
+      "display" : "F49",
+      "value" : 49
+    }, {
+      "display" : "F50",
+      "value" : 50
+    }, {
+      "display" : "F51",
+      "value" : 51
+    }, {
+      "display" : "F52",
+      "value" : 52
+    }, {
+      "display" : "F53",
+      "value" : 53
+    }, {
+      "display" : "F54",
+      "value" : 54
+    }, {
+      "display" : "F55",
+      "value" : 55
+    }, {
+      "display" : "F56",
+      "value" : 56
+    }, {
+      "display" : "F57",
+      "value" : 57
+    }, {
+      "display" : "F58",
+      "value" : 58
+    }, {
+      "display" : "F59",
+      "value" : 59
+    }, {
+      "display" : "F60",
+      "value" : 60
+    }, {
+      "display" : "F61",
+      "value" : 61
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "Cell2",
+    "valueType" : "number",
+    "defaultValue" : 5,
+    "configTitle" : "Cell2",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "F0",
+      "value" : 0
+    }, {
+      "display" : "F1",
+      "value" : 1
+    }, {
+      "display" : "F2",
+      "value" : 2
+    }, {
+      "display" : "F3",
+      "value" : 3
+    }, {
+      "display" : "F4",
+      "value" : 4
+    }, {
+      "display" : "F5",
+      "value" : 5
+    }, {
+      "display" : "F6",
+      "value" : 6
+    }, {
+      "display" : "F7",
+      "value" : 7
+    }, {
+      "display" : "F8",
+      "value" : 8
+    }, {
+      "display" : "F9",
+      "value" : 9
+    }, {
+      "display" : "F10",
+      "value" : 10
+    }, {
+      "display" : "F11",
+      "value" : 11
+    }, {
+      "display" : "F12",
+      "value" : 12
+    }, {
+      "display" : "F13",
+      "value" : 13
+    }, {
+      "display" : "F14",
+      "value" : 14
+    }, {
+      "display" : "F15",
+      "value" : 15
+    }, {
+      "display" : "F16",
+      "value" : 16
+    }, {
+      "display" : "F17",
+      "value" : 17
+    }, {
+      "display" : "F18",
+      "value" : 18
+    }, {
+      "display" : "F19",
+      "value" : 19
+    }, {
+      "display" : "F20",
+      "value" : 20
+    }, {
+      "display" : "F21",
+      "value" : 21
+    }, {
+      "display" : "F22",
+      "value" : 22
+    }, {
+      "display" : "F23",
+      "value" : 23
+    }, {
+      "display" : "F24",
+      "value" : 24
+    }, {
+      "display" : "F25",
+      "value" : 25
+    }, {
+      "display" : "F26",
+      "value" : 26
+    }, {
+      "display" : "F27",
+      "value" : 27
+    }, {
+      "display" : "F28",
+      "value" : 28
+    }, {
+      "display" : "F29",
+      "value" : 29
+    }, {
+      "display" : "F30",
+      "value" : 30
+    }, {
+      "display" : "F31",
+      "value" : 31
+    }, {
+      "display" : "F32",
+      "value" : 32
+    }, {
+      "display" : "F33",
+      "value" : 33
+    }, {
+      "display" : "F34",
+      "value" : 34
+    }, {
+      "display" : "F35",
+      "value" : 35
+    }, {
+      "display" : "F36",
+      "value" : 36
+    }, {
+      "display" : "F37",
+      "value" : 37
+    }, {
+      "display" : "F38",
+      "value" : 38
+    }, {
+      "display" : "F39",
+      "value" : 39
+    }, {
+      "display" : "F40",
+      "value" : 40
+    }, {
+      "display" : "F41",
+      "value" : 41
+    }, {
+      "display" : "F42",
+      "value" : 42
+    }, {
+      "display" : "F43",
+      "value" : 43
+    }, {
+      "display" : "F44",
+      "value" : 44
+    }, {
+      "display" : "F45",
+      "value" : 45
+    }, {
+      "display" : "F46",
+      "value" : 46
+    }, {
+      "display" : "F47",
+      "value" : 47
+    }, {
+      "display" : "F48",
+      "value" : 48
+    }, {
+      "display" : "F49",
+      "value" : 49
+    }, {
+      "display" : "F50",
+      "value" : 50
+    }, {
+      "display" : "F51",
+      "value" : 51
+    }, {
+      "display" : "F52",
+      "value" : 52
+    }, {
+      "display" : "F53",
+      "value" : 53
+    }, {
+      "display" : "F54",
+      "value" : 54
+    }, {
+      "display" : "F55",
+      "value" : 55
+    }, {
+      "display" : "F56",
+      "value" : 56
+    }, {
+      "display" : "F57",
+      "value" : 57
+    }, {
+      "display" : "F58",
+      "value" : 58
+    }, {
+      "display" : "F59",
+      "value" : 59
+    }, {
+      "display" : "F60",
+      "value" : 60
+    }, {
+      "display" : "F61",
+      "value" : 61
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "Cell3",
+    "valueType" : "number",
+    "defaultValue" : 12,
+    "configTitle" : "Cell3",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "F0",
+      "value" : 0
+    }, {
+      "display" : "F1",
+      "value" : 1
+    }, {
+      "display" : "F2",
+      "value" : 2
+    }, {
+      "display" : "F3",
+      "value" : 3
+    }, {
+      "display" : "F4",
+      "value" : 4
+    }, {
+      "display" : "F5",
+      "value" : 5
+    }, {
+      "display" : "F6",
+      "value" : 6
+    }, {
+      "display" : "F7",
+      "value" : 7
+    }, {
+      "display" : "F8",
+      "value" : 8
+    }, {
+      "display" : "F9",
+      "value" : 9
+    }, {
+      "display" : "F10",
+      "value" : 10
+    }, {
+      "display" : "F11",
+      "value" : 11
+    }, {
+      "display" : "F12",
+      "value" : 12
+    }, {
+      "display" : "F13",
+      "value" : 13
+    }, {
+      "display" : "F14",
+      "value" : 14
+    }, {
+      "display" : "F15",
+      "value" : 15
+    }, {
+      "display" : "F16",
+      "value" : 16
+    }, {
+      "display" : "F17",
+      "value" : 17
+    }, {
+      "display" : "F18",
+      "value" : 18
+    }, {
+      "display" : "F19",
+      "value" : 19
+    }, {
+      "display" : "F20",
+      "value" : 20
+    }, {
+      "display" : "F21",
+      "value" : 21
+    }, {
+      "display" : "F22",
+      "value" : 22
+    }, {
+      "display" : "F23",
+      "value" : 23
+    }, {
+      "display" : "F24",
+      "value" : 24
+    }, {
+      "display" : "F25",
+      "value" : 25
+    }, {
+      "display" : "F26",
+      "value" : 26
+    }, {
+      "display" : "F27",
+      "value" : 27
+    }, {
+      "display" : "F28",
+      "value" : 28
+    }, {
+      "display" : "F29",
+      "value" : 29
+    }, {
+      "display" : "F30",
+      "value" : 30
+    }, {
+      "display" : "F31",
+      "value" : 31
+    }, {
+      "display" : "F32",
+      "value" : 32
+    }, {
+      "display" : "F33",
+      "value" : 33
+    }, {
+      "display" : "F34",
+      "value" : 34
+    }, {
+      "display" : "F35",
+      "value" : 35
+    }, {
+      "display" : "F36",
+      "value" : 36
+    }, {
+      "display" : "F37",
+      "value" : 37
+    }, {
+      "display" : "F38",
+      "value" : 38
+    }, {
+      "display" : "F39",
+      "value" : 39
+    }, {
+      "display" : "F40",
+      "value" : 40
+    }, {
+      "display" : "F41",
+      "value" : 41
+    }, {
+      "display" : "F42",
+      "value" : 42
+    }, {
+      "display" : "F43",
+      "value" : 43
+    }, {
+      "display" : "F44",
+      "value" : 44
+    }, {
+      "display" : "F45",
+      "value" : 45
+    }, {
+      "display" : "F46",
+      "value" : 46
+    }, {
+      "display" : "F47",
+      "value" : 47
+    }, {
+      "display" : "F48",
+      "value" : 48
+    }, {
+      "display" : "F49",
+      "value" : 49
+    }, {
+      "display" : "F50",
+      "value" : 50
+    }, {
+      "display" : "F51",
+      "value" : 51
+    }, {
+      "display" : "F52",
+      "value" : 52
+    }, {
+      "display" : "F53",
+      "value" : 53
+    }, {
+      "display" : "F54",
+      "value" : 54
+    }, {
+      "display" : "F55",
+      "value" : 55
+    }, {
+      "display" : "F56",
+      "value" : 56
+    }, {
+      "display" : "F57",
+      "value" : 57
+    }, {
+      "display" : "F58",
+      "value" : 58
+    }, {
+      "display" : "F59",
+      "value" : 59
+    }, {
+      "display" : "F60",
+      "value" : 60
+    }, {
+      "display" : "F61",
+      "value" : 61
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "Seconds",
+    "valueType" : "number",
+    "defaultValue" : 0,
+    "configTitle" : "Seconds",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "S0",
+      "value" : 0
+    }, {
+      "display" : "S1",
+      "value" : 1
+    }, {
+      "display" : "S2",
+      "value" : 2
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "Eco",
+    "valueType" : "number",
+    "defaultValue" : 1,
+    "configTitle" : "Eco",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "E0",
+      "value" : 0
+    }, {
+      "display" : "E1",
+      "value" : 1
+    }, {
+      "display" : "E2",
+      "value" : 2
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "Hours",
+    "valueType" : "number",
+    "defaultValue" : 0,
+    "configTitle" : "Hours",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "H0",
+      "value" : 0
+    }, {
+      "display" : "H1",
+      "value" : 1
+    }, {
+      "display" : "H2",
+      "value" : 2
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "Zone",
+    "valueType" : "number",
+    "defaultValue" : 12,
+    "configTitle" : "Zone",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "Z0",
+      "value" : 0
+    }, {
+      "display" : "Z1",
+      "value" : 1
+    }, {
+      "display" : "Z2",
+      "value" : 2
+    }, {
+      "display" : "Z3",
+      "value" : 3
+    }, {
+      "display" : "Z4",
+      "value" : 4
+    }, {
+      "display" : "Z5",
+      "value" : 5
+    }, {
+      "display" : "Z6",
+      "value" : 6
+    }, {
+      "display" : "Z7",
+      "value" : 7
+    }, {
+      "display" : "Z8",
+      "value" : 8
+    }, {
+      "display" : "Z9",
+      "value" : 9
+    }, {
+      "display" : "Z10",
+      "value" : 10
+    }, {
+      "display" : "Z11",
+      "value" : 11
+    }, {
+      "display" : "Z12",
+      "value" : 12
+    }, {
+      "display" : "Z13",
+      "value" : 13
+    }, {
+      "display" : "Z14",
+      "value" : 14
+    }, {
+      "display" : "Z15",
+      "value" : 15
+    }, {
+      "display" : "Z16",
+      "value" : 16
+    }, {
+      "display" : "Z17",
+      "value" : 17
+    }, {
+      "display" : "Z18",
+      "value" : 18
+    }, {
+      "display" : "Z19",
+      "value" : 19
+    }, {
+      "display" : "Z20",
+      "value" : 20
+    }, {
+      "display" : "Z21",
+      "value" : 21
+    }, {
+      "display" : "Z22",
+      "value" : 22
+    }, {
+      "display" : "Z23",
+      "value" : 23
+    }, {
+      "display" : "Z24",
+      "value" : 24
+    }, {
+      "display" : "Z25",
+      "value" : 25
+    }, {
+      "display" : "Z26",
+      "value" : 26
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "Zero",
+    "valueType" : "number",
+    "defaultValue" : 1,
+    "configTitle" : "Zero",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "No",
+      "value" : 0
+    }, {
+      "display" : "Yes",
+      "value" : 1
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "Theme",
+    "valueType" : "number",
+    "defaultValue" : 0,
+    "configTitle" : "Theme",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "T0",
+      "value" : 0
+    }, {
+      "display" : "T1",
+      "value" : 1
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "CircleTheme",
+    "valueType" : "number",
+    "defaultValue" : 0,
+    "configTitle" : "CircleTheme",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "C0",
+      "value" : 0
+    }, {
+      "display" : "C1",
+      "value" : 1
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "Thick",
+    "valueType" : "number",
+    "defaultValue" : 1,
+    "configTitle" : "Thick",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "K0",
+      "value" : 0
+    }, {
+      "display" : "K1",
+      "value" : 1
+    }, {
+      "display" : "K2",
+      "value" : 2
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "Ghost",
+    "valueType" : "number",
+    "defaultValue" : 1,
+    "configTitle" : "Ghost",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "No",
+      "value" : 0
+    }, {
+      "display" : "Yes",
+      "value" : 1
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "Lines",
+    "valueType" : "number",
+    "defaultValue" : 1,
+    "configTitle" : "Lines",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "No",
+      "value" : 0
+    }, {
+      "display" : "Yes",
+      "value" : 1
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "Details",
+    "valueType" : "number",
+    "defaultValue" : 1,
+    "configTitle" : "Details",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "No",
+      "value" : 0
+    }, {
+      "display" : "Yes",
+      "value" : 1
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "Labels",
+    "valueType" : "number",
+    "defaultValue" : 0,
+    "configTitle" : "Labels",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "I0",
+      "value" : 0
+    }, {
+      "display" : "I1",
+      "value" : 1
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  }, {
+    "key" : "Lang",
+    "valueType" : "number",
+    "defaultValue" : 0,
+    "configTitle" : "Lang",
+    "configPrompt" : null,
+    "configType" : "list",
+    "configError" : null,
+    "configHelpUrl" : null,
+    "configReadonly" : false,
+    "configRequired" : false,
+    "configOptions" : [ {
+      "display" : "L0",
+      "value" : 0
+    }, {
+      "display" : "L1",
+      "value" : 1
+    }, {
+      "display" : "L2",
+      "value" : 2
+    } ],
+    "configMin" : null,
+    "configMax" : null,
+    "configMaxLength" : null
+  } ],
+  "supportsLiveValidation" : false,
+  "languages" : {
+    "ron" : {
+      "F21" : "Stres",
+      "F20" : "Body Battery",
+      "F23" : "Conexiune telefon",
+      "F22" : "Faza lunii",
+      "I0" : "Text",
+      "F25" : "Minima / maxima azi",
+      "I1" : "Iconițe",
+      "F24" : "Vreme + min/max",
+      "F27" : "Șansă de ploaie",
+      "F26" : "Temperatură resimțită",
+      "F29" : "Vânt",
+      "F28" : "Umiditate",
+      "A0" : "3 coloane",
+      "A1" : "2 coloane",
+      "A2" : "3 rânduri",
+      "A3" : "2 rânduri",
+      "A4" : "1 valoare mare",
+      "R0" : "Fără",
+      "R1" : "Baterie",
+      "R2" : "Pași",
+      "R3" : "Body Battery",
+      "F30" : "Indice UV",
+      "R4" : "Minute intense (săptămână)",
+      "R5" : "Etaje urcate",
+      "F32" : "Punct de rouă",
+      "R6" : "Stres",
+      "F31" : "Nori",
+      "R7" : "Intensitate solară",
+      "F34" : "Vremea peste 3 ore",
+      "R8" : "Șansă de ploaie",
+      "F33" : "Vremea mâine",
+      "R9" : "Scor somn",
+      "F36" : "Apus",
+      "F35" : "Răsărit",
+      "Labels" : "Etichete",
+      "Lang" : "Limba feței de ceas",
+      "F38" : "Presiune",
+      "F37" : "Lumină rămasă",
+      "F39" : "Oxigen (SpO2)",
+      "Cell3" : "Câmpul de jos 3",
+      "Cell2" : "Câmpul de jos 2",
+      "Cell1" : "Câmpul de jos 1",
+      "Details" : "Unități și bare",
+      "S0" : "Mereu",
+      "S1" : "La ridicarea mâinii",
+      "S2" : "Niciodată",
+      "F41" : "Puls în repaus",
+      "F40" : "Respirație",
+      "DialLang" : "ro",
+      "F43" : "VO2 max bicicletă",
+      "F42" : "VO2 max alergare",
+      "K0" : "Subțiri",
+      "F45" : "Status antrenament",
+      "K1" : "Normale",
+      "F44" : "Timp de recuperare",
+      "K2" : "Groase",
+      "F47" : "Bicicletă pe săptămână",
+      "F46" : "Alergare pe săptămână",
+      "F49" : "Predicție 10K",
+      "F48" : "Predicție 5K",
+      "C0" : "Inversă",
+      "C1" : "Ca ecranul",
+      "T0" : "Deschisă",
+      "T1" : "Închisă",
+      "F50" : "Predicție semimaraton",
+      "F52" : "Scor somn",
+      "F51" : "Predicție maraton",
+      "F54" : "Pași rămași",
+      "L0" : "Ca pe ceas",
+      "F53" : "Următorul eveniment",
+      "L1" : "English",
+      "F56" : "Etaje coborâte",
+      "L2" : "Română",
+      "F55" : "Urcare azi",
+      "F58" : "Bara de mișcare",
+      "F57" : "Minute intense (azi)",
+      "CircleTheme" : "Culoare cerc",
+      "F59" : "Al doilea fus orar",
+      "Eco" : "Economie baterie",
+      "Layout" : "Aranjare jos",
+      "Ring" : "Inel de progres",
+      "Ghost" : "Segmente stinse",
+      "Theme" : "Temă",
+      "F61" : "Temperatura ceasului",
+      "F60" : "Ziua din an",
+      "E0" : "Nu",
+      "E1" : "Baterie sub 20%",
+      "E2" : "Mereu",
+      "Circle" : "Cerc",
+      "F0" : "Nimic",
+      "F1" : "Ziua",
+      "F2" : "Data",
+      "Thick" : "Grosime cifre",
+      "F3" : "Ziua + data",
+      "F4" : "Săptămâna",
+      "F5" : "Puls",
+      "F6" : "Pași",
+      "F7" : "Pași, % din țintă",
+      "F8" : "Distanță",
+      "F9" : "Calorii",
+      "Top3" : "Rândul de sus 3",
+      "Top2" : "Rândul de sus 2",
+      "Top1" : "Rândul de sus 1",
+      "Lines" : "Linii despărțitoare",
+      "Hours" : "Format oră",
+      "Yes" : "Da",
+      "No" : "Nu",
+      "Zero" : "Zero la oră (09:30)",
+      "F10" : "Etaje urcate",
+      "Zone" : "Al doilea fus orar",
+      "F12" : "Baterie %",
+      "F11" : "Minute intense (săptămână)",
+      "F14" : "Intensitate solară",
+      "H0" : "Ca pe ceas",
+      "F13" : "Baterie, zile",
+      "H1" : "24 de ore",
+      "F16" : "Alarme",
+      "H2" : "12 ore",
+      "F15" : "Notificări",
+      "F18" : "Temperatură",
+      "F17" : "Altitudine",
+      "F19" : "Următorul răsărit / apus",
+      "R10" : "Lumină rămasă",
+      "Seconds" : "Secunde"
+    },
+    "valyrian" : {
+      "Z18" : "UTC+6",
+      "Z17" : "UTC+5",
+      "Z19" : "UTC+7",
+      "F21" : "Stress",
+      "F20" : "Body Battery",
+      "F23" : "Phone connection",
+      "F22" : "Moon phase",
+      "I0" : "Text",
+      "F25" : "Low / high today",
+      "I1" : "Icons",
+      "F24" : "Weather + low/high",
+      "F27" : "Chance of rain",
+      "F26" : "Feels like",
+      "F29" : "Wind",
+      "F28" : "Humidity",
+      "A0" : "3 columns",
+      "A1" : "2 columns",
+      "A2" : "3 rows",
+      "A3" : "2 rows",
+      "A4" : "1 large value",
+      "Z0" : "UTC-12",
+      "Z1" : "UTC-11",
+      "Z2" : "UTC-10",
+      "Z21" : "UTC+9",
+      "Z3" : "UTC-9",
+      "Z20" : "UTC+8",
+      "Z4" : "UTC-8",
+      "Z23" : "UTC+11",
+      "Z5" : "UTC-7",
+      "Z22" : "UTC+10",
+      "Z6" : "UTC-6",
+      "Z25" : "UTC+13",
+      "Z7" : "UTC-5",
+      "Z24" : "UTC+12",
+      "R0" : "None",
+      "Z8" : "UTC-4",
+      "R1" : "Battery",
+      "Z9" : "UTC-3",
+      "Z26" : "UTC+14",
+      "R2" : "Steps",
+      "R3" : "Body Battery",
+      "F30" : "UV index",
+      "R4" : "Intensity minutes (week)",
+      "R5" : "Floors climbed",
+      "F32" : "Dew point",
+      "R6" : "Stress",
+      "F31" : "Cloud cover",
+      "R7" : "Solar intensity",
+      "F34" : "Weather in 3 hours",
+      "R8" : "Chance of rain",
+      "F33" : "Weather tomorrow",
+      "R9" : "Sleep score",
+      "F36" : "Sunset",
+      "F35" : "Sunrise",
+      "Labels" : "Labels",
+      "Lang" : "Watch face language",
+      "F38" : "Pressure",
+      "F37" : "Daylight left",
+      "F39" : "Pulse Ox",
+      "Cell3" : "Bottom field 3",
+      "Cell2" : "Bottom field 2",
+      "Cell1" : "Bottom field 1",
+      "Details" : "Units and bars",
+      "S0" : "Always",
+      "S1" : "On wrist raise",
+      "S2" : "Never",
+      "F41" : "Resting heart rate",
+      "F40" : "Respiration",
+      "DialLang" : "en",
+      "F43" : "VO2 max cycling",
+      "F42" : "VO2 max running",
+      "K0" : "Thin",
+      "F45" : "Training status",
+      "K1" : "Normal",
+      "F44" : "Recovery time",
+      "K2" : "Bold",
+      "F47" : "Weekly bike distance",
+      "F46" : "Weekly run distance",
+      "F49" : "10K prediction",
+      "F48" : "5K prediction",
+      "C0" : "Inverted",
+      "C1" : "Same as screen",
+      "T0" : "Light",
+      "T1" : "Dark",
+      "F50" : "Half marathon prediction",
+      "F52" : "Sleep score",
+      "F51" : "Marathon prediction",
+      "F54" : "Steps to goal",
+      "L0" : "Same as watch",
+      "F53" : "Next calendar event",
+      "L1" : "English",
+      "F56" : "Floors descended",
+      "L2" : "Română",
+      "F55" : "Ascent today",
+      "F58" : "Move bar",
+      "F57" : "Intensity minutes (today)",
+      "CircleTheme" : "Round window color",
+      "F59" : "Second time zone",
+      "Eco" : "Battery saver",
+      "Layout" : "Bottom layout",
+      "Ring" : "Progress ring",
+      "Ghost" : "Unlit segments",
+      "Theme" : "Theme",
+      "F61" : "Watch temperature",
+      "F60" : "Day of year",
+      "E0" : "Off",
+      "E1" : "Below 20% battery",
+      "E2" : "Always",
+      "Circle" : "Round window",
+      "F0" : "None",
+      "F1" : "Weekday",
+      "F2" : "Date",
+      "Thick" : "Digit weight",
+      "F3" : "Weekday + day",
+      "F4" : "Week number",
+      "F5" : "Heart rate",
+      "F6" : "Steps",
+      "F7" : "Steps, % of goal",
+      "F8" : "Distance",
+      "F9" : "Calories",
+      "Top3" : "Top line 3",
+      "Top2" : "Top line 2",
+      "Top1" : "Top line 1",
+      "Lines" : "Divider lines",
+      "Hours" : "Hour format",
+      "Yes" : "On",
+      "AppName" : "Retro Grid",
+      "No" : "Off",
+      "Zero" : "Leading zero (09:30)",
+      "F10" : "Floors climbed",
+      "Zone" : "Second time zone",
+      "F12" : "Battery %",
+      "F11" : "Intensity minutes (week)",
+      "F14" : "Solar intensity",
+      "H0" : "Same as watch",
+      "F13" : "Battery days",
+      "H1" : "24-hour",
+      "F16" : "Alarms",
+      "H2" : "12-hour",
+      "F15" : "Notifications",
+      "F18" : "Temperature",
+      "F17" : "Altitude",
+      "F19" : "Next sunrise / sunset",
+      "R10" : "Daylight left",
+      "Z10" : "UTC-2",
+      "Seconds" : "Seconds",
+      "Z12" : "UTC",
+      "Z11" : "UTC-1",
+      "Z14" : "UTC+2",
+      "Z13" : "UTC+1",
+      "Z16" : "UTC+4",
+      "Z15" : "UTC+3"
+    }
+  }
+}
