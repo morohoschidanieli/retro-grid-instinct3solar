@@ -29,32 +29,65 @@ module Settings {
     // Campurile din spatele surselor pentru inel (vezi Fields.mc)
     const RING_FIELDS = [0, 12, 6, 20, 11, 10, 21, 14, 27, 52, 37];
 
-    // [cheie, titlu, grup de optiuni, iconita]
-    function all() {
+    // Listele de mai jos au aceeasi ordine. Titlurile si optiunile sunt functii,
+    // nu constante, ca sa ocupe memorie doar cat timp sunt folosite.
+    const KEYS = [
+            "Top1", "Top2", "Top3", "Circle", "Ring",
+            "Layout", "Cell1", "Cell2", "Cell3", "Seconds",
+            "Eco", "Hours", "Zone", "Zero", "Theme",
+            "CircleTheme", "Thick", "Ghost", "Lines", "Details",
+            "Labels", "Lang"
+    ];
+
+    function titles() {
         return [
-            ["Top1", Rez.Strings.Top1, 0, "A"],
-            ["Top2", Rez.Strings.Top2, 0, "B"],
-            ["Top3", Rez.Strings.Top3, 0, "C"],
-            ["Circle", Rez.Strings.Circle, 0, "D"],
-            ["Ring", Rez.Strings.Ring, 1, "E"],
-            ["Layout", Rez.Strings.Layout, 9, "0"],
-            ["Cell1", Rez.Strings.Cell1, 0, "G"],
-            ["Cell2", Rez.Strings.Cell2, 0, "H"],
-            ["Cell3", Rez.Strings.Cell3, 0, "I"],
-            ["Seconds", Rez.Strings.Seconds, 2, "J"],
-            ["Eco", Rez.Strings.Eco, 10, "K"],
-            ["Hours", Rez.Strings.Hours, 3, "m"],
-            ["Zone", Rez.Strings.Zone, 11, "@"],
-            ["Zero", Rez.Strings.Zero, 4, "09"],
-            ["Theme", Rez.Strings.Theme, 5, "M"],
-            ["CircleTheme", Rez.Strings.CircleTheme, 6, "N"],
-            ["Thick", Rez.Strings.Thick, 7, "O"],
-            ["Ghost", Rez.Strings.Ghost, 4, "P"],
-            ["Lines", Rez.Strings.Lines, 4, "Q"],
-            ["Details", Rez.Strings.Details, 4, "R"],
-            ["Labels", Rez.Strings.Labels, 12, "S"],
-            ["Lang", Rez.Strings.Lang, 8, "T"]
+            Rez.Strings.Top1, Rez.Strings.Top2, Rez.Strings.Top3, Rez.Strings.Circle,
+            Rez.Strings.Ring, Rez.Strings.Layout, Rez.Strings.Cell1, Rez.Strings.Cell2,
+            Rez.Strings.Cell3, Rez.Strings.Seconds, Rez.Strings.Eco, Rez.Strings.Hours,
+            Rez.Strings.Zone, Rez.Strings.Zero, Rez.Strings.Theme, Rez.Strings.CircleTheme,
+            Rez.Strings.Thick, Rez.Strings.Ghost, Rez.Strings.Lines, Rez.Strings.Details,
+            Rez.Strings.Labels, Rez.Strings.Lang
         ];
+    }
+
+    function groups() {
+        return [0, 0, 0, 0, 1, 9, 0, 0, 0, 2, 10, 3, 11, 4, 5, 6, 7, 4, 4, 4, 12, 8];
+    }
+
+    function optionCount(group) {
+        return [62, 11, 3, 3, 2, 2, 2, 3, 3, 5, 3, 27, 2][group];
+    }
+
+    // ---- Categorii de campuri ----
+
+    const CATEGORIES = 7;
+
+    function categoryNames() {
+        return [
+            Rez.Strings.G1, Rez.Strings.G2, Rez.Strings.G3, Rez.Strings.G4,
+            Rez.Strings.G5, Rez.Strings.G6, Rez.Strings.G7
+        ];
+    }
+
+    function categoryFields(category) {
+        return [
+            [1, 2, 3, 4, 60, 59, 53],
+            [6, 7, 54, 8, 9, 10, 56, 55, 57, 11, 58],
+            [5, 41, 20, 21, 39, 40, 52],
+            [45, 44, 42, 43, 46, 47, 48, 49, 50, 51],
+            [24, 18, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34],
+            [19, 35, 36, 37, 22],
+            [12, 13, 14, 15, 16, 23, 17, 38, 61]
+        ][category - 1];
+    }
+
+    function categoryOf(field) {
+        for (var c = 1; c <= CATEGORIES; c++) {
+            if (categoryFields(c).indexOf(field) >= 0) {
+                return c;
+            }
+        }
+        return 0;
     }
 
     function options(group) {
@@ -100,82 +133,18 @@ module Settings {
             return [Rez.Strings.E0, Rez.Strings.E1, Rez.Strings.E2];
         } else if (group == 12) {
             return [Rez.Strings.I0, Rez.Strings.I1];
-        } else if (group == 11) {
-            return [
-                Rez.Strings.Z0, Rez.Strings.Z1, Rez.Strings.Z2, Rez.Strings.Z3,
-                Rez.Strings.Z4, Rez.Strings.Z5, Rez.Strings.Z6, Rez.Strings.Z7,
-                Rez.Strings.Z8, Rez.Strings.Z9, Rez.Strings.Z10, Rez.Strings.Z11,
-                Rez.Strings.Z12, Rez.Strings.Z13, Rez.Strings.Z14, Rez.Strings.Z15,
-                Rez.Strings.Z16, Rez.Strings.Z17, Rez.Strings.Z18, Rez.Strings.Z19,
-                Rez.Strings.Z20, Rez.Strings.Z21, Rez.Strings.Z22, Rez.Strings.Z23,
-                Rez.Strings.Z24, Rez.Strings.Z25, Rez.Strings.Z26
-            ];
         }
         return [Rez.Strings.L0, Rez.Strings.L1, Rez.Strings.L2];
     }
 
     function optionName(group, value) {
-        var opts = options(group);
-        if (value < 0 || value >= opts.size()) {
+        if (value < 0 || value >= optionCount(group)) {
             value = 0;
         }
-        return WatchUi.loadResource(opts[value]);
-    }
-
-    function buildMain() {
-        var menu = new WatchUi.Menu2({:title => Rez.Strings.AppName});
-        var list = all();
-        for (var i = 0; i < list.size(); i++) {
-            var s = list[i];
-            menu.addItem(new WatchUi.MenuItem(
-                WatchUi.loadResource(s[1]), optionName(s[2], get(s[0], 0)), i,
-                {:icon => new MenuIcon(s[3])}));
+        if (group == 11) {
+            var offset = value - 12;
+            return offset == 0 ? "UTC" : (offset > 0 ? "UTC+" : "UTC") + offset.toString();
         }
-        return menu;
-    }
-}
-
-class SettingsMainDelegate extends WatchUi.Menu2InputDelegate {
-    function initialize() {
-        Menu2InputDelegate.initialize();
-    }
-
-    function onSelect(item) {
-        var s = Settings.all()[item.getId()];
-        var current = Settings.get(s[0], 0);
-        var opts = Settings.options(s[2]);
-        var menu = new WatchUi.Menu2({:title => s[1], :focus => current});
-        for (var i = 0; i < opts.size(); i++) {
-            menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(opts[i]), null, i,
-                {:icon => new MenuIcon(Icons.option(s[2], i, s[3]))}));
-        }
-        WatchUi.pushView(menu, new SettingsOptionDelegate(s, item), WatchUi.SLIDE_LEFT);
-    }
-
-    function onBack() {
-        WatchUi.popView(WatchUi.SLIDE_RIGHT);
-    }
-}
-
-class SettingsOptionDelegate extends WatchUi.Menu2InputDelegate {
-    var mSetting;
-    var mParent;
-
-    function initialize(setting, parent) {
-        Menu2InputDelegate.initialize();
-        mSetting = setting;
-        mParent = parent;
-    }
-
-    function onSelect(item) {
-        var value = item.getId();
-        Application.Properties.setValue(mSetting[0], value);
-        mParent.setSubLabel(Settings.optionName(mSetting[2], value));
-        Application.getApp().refresh();
-        WatchUi.popView(WatchUi.SLIDE_RIGHT);
-    }
-
-    function onBack() {
-        WatchUi.popView(WatchUi.SLIDE_RIGHT);
+        return WatchUi.loadResource(options(group)[value]);
     }
 }

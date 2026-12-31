@@ -1,5 +1,402 @@
 <resources>
     <drawables>
         <bitmap id="LauncherIcon" filename="launcher_icon.png"/>
+        <!-- Settings icons: opaque black and white, 40 x 40 -->
+        <bitmap id="I35" filename="menu/i35.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I36" filename="menu/i36.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I38" filename="menu/i38.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I41" filename="menu/i41.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I48" filename="menu/i48.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I49" filename="menu/i49.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I50" filename="menu/i50.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I51" filename="menu/i51.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I52" filename="menu/i52.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I61" filename="menu/i61.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I62" filename="menu/i62.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I64" filename="menu/i64.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I65" filename="menu/i65.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I66" filename="menu/i66.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I67" filename="menu/i67.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I68" filename="menu/i68.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I69" filename="menu/i69.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I71" filename="menu/i71.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I72" filename="menu/i72.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I73" filename="menu/i73.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I74" filename="menu/i74.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I75" filename="menu/i75.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I77" filename="menu/i77.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I78" filename="menu/i78.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I79" filename="menu/i79.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I80" filename="menu/i80.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I81" filename="menu/i81.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I82" filename="menu/i82.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I83" filename="menu/i83.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I84" filename="menu/i84.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I85" filename="menu/i85.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I86" filename="menu/i86.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I87" filename="menu/i87.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I88" filename="menu/i88.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I89" filename="menu/i89.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I90" filename="menu/i90.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I95" filename="menu/i95.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I97" filename="menu/i97.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I98" filename="menu/i98.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I99" filename="menu/i99.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I100" filename="menu/i100.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I101" filename="menu/i101.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I102" filename="menu/i102.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I103" filename="menu/i103.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I104" filename="menu/i104.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I105" filename="menu/i105.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I106" filename="menu/i106.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I107" filename="menu/i107.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I108" filename="menu/i108.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I109" filename="menu/i109.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I110" filename="menu/i110.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I111" filename="menu/i111.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I112" filename="menu/i112.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I113" filename="menu/i113.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I114" filename="menu/i114.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I115" filename="menu/i115.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I116" filename="menu/i116.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I117" filename="menu/i117.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I118" filename="menu/i118.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I119" filename="menu/i119.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I120" filename="menu/i120.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I121" filename="menu/i121.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I122" filename="menu/i122.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I123" filename="menu/i123.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I125" filename="menu/i125.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
+        <bitmap id="I126" filename="menu/i126.png" dithering="none">
+            <palette disableTransparency="true">
+                <color>000000</color>
+                <color>FFFFFF</color>
+            </palette>
+        </bitmap>
     </drawables>
 </resources>

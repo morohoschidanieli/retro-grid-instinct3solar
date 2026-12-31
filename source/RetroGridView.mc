@@ -85,11 +85,32 @@ class RetroGridView extends WatchUi.WatchFace {
         Fields.clearCache();
     }
 
-    function onLayout(dc) {
-        mFontS = WatchUi.loadResource(Rez.Fonts.FontS);
-        mFontM = WatchUi.loadResource(Rez.Fonts.FontM);
-        mFontL = WatchUi.loadResource(Rez.Fonts.FontL);
-        mFontX = WatchUi.loadResource(Rez.Fonts.FontX);
+    function loadFonts() {
+        if (mFontS == null) {
+            mFontS = WatchUi.loadResource(Rez.Fonts.FontS);
+            mFontM = WatchUi.loadResource(Rez.Fonts.FontM);
+            mFontL = WatchUi.loadResource(Rez.Fonts.FontL);
+        }
+        // Fontul mare e folosit doar de aranjarea cu o singura valoare
+        if (mLayout == 4) {
+            if (mFontX == null) {
+                mFontX = WatchUi.loadResource(Rez.Fonts.FontX);
+            }
+        } else {
+            mFontX = null;
+        }
+    }
+
+    // Elibereaza memoria cat timp sunt deschise setarile
+    function unload() {
+        mFontS = null;
+        mFontM = null;
+        mFontL = null;
+        mFontX = null;
+        mMoonKey = -1;
+        mMoonFrom = [];
+        mMoonTo = [];
+        Fields.clearCache();
     }
 
     function onExitSleep() {
@@ -110,6 +131,7 @@ class RetroGridView extends WatchUi.WatchFace {
     // ---- Desenare completa ----
 
     function onUpdate(dc) {
+        loadFonts();
         checkSystem();
         dc.clearClip();
         dc.setColor(mFg, mBg);

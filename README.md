@@ -50,7 +50,7 @@ You need [VS Code](https://code.visualstudio.com), Garmin's **Monkey C** extensi
 
 ## Settings
 
-On the watch, open the watch face list, select Retro Grid, then choose **Customize**. In the simulator, use **Settings > Trigger App Settings**.
+On the watch, open the watch face list, select Retro Grid, then choose **Customize**. In the simulator, use **Settings > Trigger App Settings**. Move with **UP** and **DOWN**, choose with **GPS**, go back with **BACK**. Data fields are grouped by category, and a line marks the option in use.
 
 | Setting | Options |
 |---|---|
@@ -93,8 +93,9 @@ source/
   RetroGridView.mc    layout and drawing
   Fields.mc           core data fields and caching
   Extra.mc            weather, health and training fields
-  Settings.mc         on-watch settings menu
-  MenuIcon.mc         menu icons for the round window
+  Settings.mc         setting names, options and field categories
+  SettingsView.mc     on-watch settings screen
+  MenuIcon.mc         settings icons for the round window
 resources/            bitmap fonts, icons, English strings, default settings
 resources-ron/        Romanian strings
 ```

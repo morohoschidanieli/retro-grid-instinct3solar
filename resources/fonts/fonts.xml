@@ -4,6 +4,5 @@
         <font id="FontM" filename="FontM.fnt" antialias="false"/>
         <font id="FontL" filename="FontL.fnt" antialias="false"/>
         <font id="FontX" filename="FontX.fnt" antialias="false"/>
-        <font id="FontI" filename="FontI.fnt" antialias="false"/>
     </fonts>
 </resources>

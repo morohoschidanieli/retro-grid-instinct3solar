@@ -1,6 +1,14 @@
 <resources>
     <strings>
         <string id="DialLang">ro</string>
+        <string id="SettingsTitle">Setări</string>
+        <string id="G1">Data și ora</string>
+        <string id="G2">Activitate</string>
+        <string id="G3">Sănătate</string>
+        <string id="G4">Antrenament</string>
+        <string id="G5">Vreme</string>
+        <string id="G6">Soare și lună</string>
+        <string id="G7">Ceas</string>
         <string id="Top1">Rândul de sus 1</string>
         <string id="Top2">Rândul de sus 2</string>
         <string id="Top3">Rândul de sus 3</string>

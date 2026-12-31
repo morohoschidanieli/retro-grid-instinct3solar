@@ -16,7 +16,12 @@ class RetroGridApp extends Application.AppBase {
 
     // Meniul de setari de pe ceas (Personalizare la alegerea fetei)
     function getSettingsView() as [Views] or [Views, InputDelegates] or Null {
-        return [Settings.buildMain(), new SettingsMainDelegate()];
+        // Fata de ceas nu se vede cat timp suntem in setari: eliberam memoria ei
+        if (mView != null) {
+            mView.unload();
+        }
+        var view = new SettingsView();
+        return [view, new SettingsDelegate(view)];
     }
 
     // Setari schimbate din aplicatia Connect IQ de pe telefon

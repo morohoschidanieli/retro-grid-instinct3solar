@@ -2,6 +2,14 @@
     <strings>
         <string id="AppName">Retro Grid</string>
         <string id="DialLang">en</string>
+        <string id="SettingsTitle">Settings</string>
+        <string id="G1">Date and time</string>
+        <string id="G2">Activity</string>
+        <string id="G3">Health</string>
+        <string id="G4">Training</string>
+        <string id="G5">Weather</string>
+        <string id="G6">Sun and moon</string>
+        <string id="G7">Watch</string>
         <string id="Top1">Top line 1</string>
         <string id="Top2">Top line 2</string>
         <string id="Top3">Top line 3</string>
