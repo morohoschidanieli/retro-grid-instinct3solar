@@ -1,0 +1,768 @@
+[ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Graphics,1,14,22]; ]
+import Toybox.Graphics;
+[ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc"; @line = 2; @symbol_importdef<0> = [Toybox,2,7,13]; @symbol_importdef<1> = [Lang,2,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc"; @line = 3; @symbol_importdef<0> = [Toybox,3,7,13]; @symbol_importdef<1> = [WatchUi,3,14,21]; ]
+import Toybox.WatchUi;
+[ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc"; @line = 7; @symbol_classdef = [MenuIcon,7,6,14]; @symbol_extends<0> = [WatchUi,7,23,30]; @symbol_extends<1> = [Drawable,7,31,39]; ]
+class MenuIcon extends WatchUi.Drawable {
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc"; @line = 7; ]
+    <init> {
+    }
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc"; @line = 7; ]
+    static
+    <init> {
+    }
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc"; @line = 8; @position = 8; @symbol_vardef = [mSpec,8,8,13]; ]
+    var mSpec;
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc"; @line = 10; @symbol_functiondef = [initialize,10,13,23]; @symbol_param<0> = [spec,10,24,28]; ]
+    function initialize(spec) as Void {
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_10_30_13_4_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 11 8 ]
+        symbol [ Drawable %tmp.2 11 8 16 ];
+        %tmp.2 = getv ? :Drawable;
+        symbol [ initialize %tmp.3 11 17 27 ];
+        %tmp.3 = getv function %tmp.2 :initialize;
+        %tmp.4 = newd 2;
+        %tmp.6 = const :width;
+        symbol [ width %tmp.6 11 30 35 const ];
+        %tmp.7 = 62;
+        %tmp.8 = dup %tmp.4;
+        %tmp.9 = aputv %tmp.8 %tmp.6 %tmp.7;
+        %tmp.11 = const :height;
+        symbol [ height %tmp.11 11 44 50 const ];
+        %tmp.12 = 62;
+        %tmp.13 = dup %tmp.9;
+        %tmp.14 = aputv %tmp.13 %tmp.11 %tmp.12;
+        invoke %tmp.2 %tmp.3(%tmp.14);
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 12 8 ]
+        %tmp.15 = lgetv %spec;
+        symbol [ spec %tmp.15 12 16 20 ];
+        symbol [ mSpec ? 12 8 13 ];
+        putv self :mSpec %tmp.15;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_10_30_13_4_stop:
+    }
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc"; @line = 15; @symbol_functiondef = [draw,15,13,17]; @symbol_param<0> = [dc,15,18,20]; ]
+    function draw(dc) {
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_15_22_24_4_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 17 8 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_17_8_19_8_if_stmt:
+        %tmp.1 = lgetv %dc;
+        symbol [ dc %tmp.1 17 12 14 ];
+        symbol [ getHeight %tmp.2 17 15 24 ];
+        %tmp.2 = getv function %tmp.1 :getHeight;
+        %tmp.3 = invoke %tmp.1 %tmp.2();
+        %tmp.4 = 40;
+        %tmp.5 = lt %tmp.3 %tmp.4;
+        bf %tmp.5 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_17_8_19_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_17_8_19_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_17_33_19_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 18 12 ]
+        ret ?;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_17_33_19_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_17_8_19_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_17_8_19_8_if_end:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 20 8 ]
+        %tmp.6 = lgetv %dc;
+        symbol [ dc %tmp.6 20 8 10 ];
+        symbol [ setColor %tmp.7 20 11 19 ];
+        %tmp.7 = getv function %tmp.6 :setColor;
+        symbol [ Graphics %tmp.8 20 20 28 ];
+        %tmp.8 = getm $.Toybox.Graphics;
+        symbol [ COLOR_WHITE %tmp.9 20 29 40 ];
+        %tmp.9 = getv %tmp.8 :COLOR_WHITE;
+        symbol [ Graphics %tmp.10 20 42 50 ];
+        %tmp.10 = getm $.Toybox.Graphics;
+        symbol [ COLOR_BLACK %tmp.11 20 51 62 ];
+        %tmp.11 = getv %tmp.10 :COLOR_BLACK;
+        invoke %tmp.6 %tmp.7(%tmp.9, %tmp.11);
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 21 8 ]
+        %tmp.12 = lgetv %dc;
+        symbol [ dc %tmp.12 21 8 10 ];
+        symbol [ clear %tmp.13 21 11 16 ];
+        %tmp.13 = getv function %tmp.12 :clear;
+        invoke %tmp.12 %tmp.13();
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 22 8 ]
+        %tmp.14 = lgetv %dc;
+        symbol [ dc %tmp.14 22 8 10 ];
+        symbol [ drawText %tmp.15 22 11 19 ];
+        %tmp.15 = getv function %tmp.14 :drawText;
+        %tmp.16 = lgetv %dc;
+        symbol [ dc %tmp.16 22 20 22 ];
+        symbol [ getWidth %tmp.17 22 23 31 ];
+        %tmp.17 = getv function %tmp.16 :getWidth;
+        %tmp.18 = invoke %tmp.16 %tmp.17();
+        %tmp.19 = 2;
+        %tmp.20 = div %tmp.18 %tmp.19;
+        %tmp.21 = lgetv %dc;
+        symbol [ dc %tmp.21 22 39 41 ];
+        symbol [ getHeight %tmp.22 22 42 51 ];
+        %tmp.22 = getv function %tmp.21 :getHeight;
+        %tmp.23 = invoke %tmp.21 %tmp.22();
+        %tmp.24 = 2;
+        %tmp.25 = div %tmp.23 %tmp.24;
+        symbol [ Icons %tmp.27 22 59 64 ];
+        %tmp.27 = getv ? :Icons;
+        symbol [ font %tmp.28 22 65 69 ];
+        %tmp.28 = getv function %tmp.27 :font;
+        symbol [ mSpec %tmp.30 22 70 75 ];
+        %tmp.30 = getv ? :mSpec;
+        symbol [ length %tmp.31 22 76 82 ];
+        %tmp.31 = getv function %tmp.30 :length;
+        %tmp.32 = invoke %tmp.30 %tmp.31();
+        %tmp.33 = 1;
+        %tmp.34 = gt %tmp.32 %tmp.33;
+        %tmp.35 = invoke %tmp.27 %tmp.28(%tmp.34);
+        symbol [ mSpec %tmp.37 22 91 96 ];
+        %tmp.37 = getv ? :mSpec;
+        symbol [ Graphics %tmp.38 23 12 20 ];
+        %tmp.38 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_CENTER %tmp.39 23 21 40 ];
+        %tmp.39 = getv %tmp.38 :TEXT_JUSTIFY_CENTER;
+        symbol [ Graphics %tmp.40 23 43 51 ];
+        %tmp.40 = getm $.Toybox.Graphics;
+        symbol [ TEXT_JUSTIFY_VCENTER %tmp.41 23 52 72 ];
+        %tmp.41 = getv %tmp.40 :TEXT_JUSTIFY_VCENTER;
+        %tmp.42 = bitor %tmp.39 %tmp.41;
+        invoke %tmp.14 %tmp.15(%tmp.20, %tmp.25, %tmp.35, %tmp.37, %tmp.42);
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_15_22_24_4_stop:
+    }
+}
+[ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc"; @line = 27; @symbol_moduledef = [Icons,27,7,12]; ]
+module Icons {
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc"; @line = 27; ]
+    <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 46 10 ]
+        %tmp.43 = newa 62;
+        %tmp.44 = "Z";
+        %tmp.45 = dup %tmp.43;
+        %tmp.46 = aputv %tmp.45 0 %tmp.44;
+        %tmp.47 = "k";
+        %tmp.48 = dup %tmp.46;
+        %tmp.49 = aputv %tmp.48 1 %tmp.47;
+        %tmp.50 = "k";
+        %tmp.51 = dup %tmp.49;
+        %tmp.52 = aputv %tmp.51 2 %tmp.50;
+        %tmp.53 = "k";
+        %tmp.54 = dup %tmp.52;
+        %tmp.55 = aputv %tmp.54 3 %tmp.53;
+        %tmp.56 = "k";
+        %tmp.57 = dup %tmp.55;
+        %tmp.58 = aputv %tmp.57 4 %tmp.56;
+        %tmp.59 = "h";
+        %tmp.60 = dup %tmp.58;
+        %tmp.61 = aputv %tmp.60 5 %tmp.59;
+        %tmp.62 = "s";
+        %tmp.63 = dup %tmp.61;
+        %tmp.64 = aputv %tmp.63 6 %tmp.62;
+        %tmp.65 = "s";
+        %tmp.66 = dup %tmp.64;
+        %tmp.67 = aputv %tmp.66 7 %tmp.65;
+        %tmp.68 = "d";
+        %tmp.69 = dup %tmp.67;
+        %tmp.70 = aputv %tmp.69 8 %tmp.68;
+        %tmp.71 = "c";
+        %tmp.72 = dup %tmp.70;
+        %tmp.73 = aputv %tmp.72 9 %tmp.71;
+        %tmp.74 = "f";
+        %tmp.75 = dup %tmp.73;
+        %tmp.76 = aputv %tmp.75 10 %tmp.74;
+        %tmp.77 = "m";
+        %tmp.78 = dup %tmp.76;
+        %tmp.79 = aputv %tmp.78 11 %tmp.77;
+        %tmp.80 = "b";
+        %tmp.81 = dup %tmp.79;
+        %tmp.82 = aputv %tmp.81 12 %tmp.80;
+        %tmp.83 = "b";
+        %tmp.84 = dup %tmp.82;
+        %tmp.85 = aputv %tmp.84 13 %tmp.83;
+        %tmp.86 = "w";
+        %tmp.87 = dup %tmp.85;
+        %tmp.88 = aputv %tmp.87 14 %tmp.86;
+        %tmp.89 = "n";
+        %tmp.90 = dup %tmp.88;
+        %tmp.91 = aputv %tmp.90 15 %tmp.89;
+        %tmp.92 = "r";
+        %tmp.93 = dup %tmp.91;
+        %tmp.94 = aputv %tmp.93 16 %tmp.92;
+        %tmp.95 = "a";
+        %tmp.96 = dup %tmp.94;
+        %tmp.97 = aputv %tmp.96 17 %tmp.95;
+        %tmp.98 = "t";
+        %tmp.99 = dup %tmp.97;
+        %tmp.100 = aputv %tmp.99 18 %tmp.98;
+        %tmp.101 = "{";
+        %tmp.102 = dup %tmp.100;
+        %tmp.103 = aputv %tmp.102 19 %tmp.101;
+        %tmp.104 = "y";
+        %tmp.105 = dup %tmp.103;
+        %tmp.106 = aputv %tmp.105 20 %tmp.104;
+        %tmp.107 = "x";
+        %tmp.108 = dup %tmp.106;
+        %tmp.109 = aputv %tmp.108 21 %tmp.107;
+        %tmp.110 = ")";
+        %tmp.111 = dup %tmp.109;
+        %tmp.112 = aputv %tmp.111 22 %tmp.110;
+        %tmp.113 = "p";
+        %tmp.114 = dup %tmp.112;
+        %tmp.115 = aputv %tmp.114 23 %tmp.113;
+        %tmp.116 = "q";
+        %tmp.117 = dup %tmp.115;
+        %tmp.118 = aputv %tmp.117 24 %tmp.116;
+        %tmp.119 = "t";
+        %tmp.120 = dup %tmp.118;
+        %tmp.121 = aputv %tmp.120 25 %tmp.119;
+        %tmp.122 = "t";
+        %tmp.123 = dup %tmp.121;
+        %tmp.124 = aputv %tmp.123 26 %tmp.122;
+        %tmp.125 = "i";
+        %tmp.126 = dup %tmp.124;
+        %tmp.127 = aputv %tmp.126 27 %tmp.125;
+        %tmp.128 = "v";
+        %tmp.129 = dup %tmp.127;
+        %tmp.130 = aputv %tmp.129 28 %tmp.128;
+        %tmp.131 = "u";
+        %tmp.132 = dup %tmp.130;
+        %tmp.133 = aputv %tmp.132 29 %tmp.131;
+        %tmp.134 = "UV";
+        %tmp.135 = dup %tmp.133;
+        %tmp.136 = aputv %tmp.135 30 %tmp.134;
+        %tmp.137 = "g";
+        %tmp.138 = dup %tmp.136;
+        %tmp.139 = aputv %tmp.138 31 %tmp.137;
+        %tmp.140 = "v";
+        %tmp.141 = dup %tmp.139;
+        %tmp.142 = aputv %tmp.141 32 %tmp.140;
+        %tmp.143 = "q";
+        %tmp.144 = dup %tmp.142;
+        %tmp.145 = aputv %tmp.144 33 %tmp.143;
+        %tmp.146 = "q";
+        %tmp.147 = dup %tmp.145;
+        %tmp.148 = aputv %tmp.147 34 %tmp.146;
+        %tmp.149 = "{";
+        %tmp.150 = dup %tmp.148;
+        %tmp.151 = aputv %tmp.150 35 %tmp.149;
+        %tmp.152 = "}";
+        %tmp.153 = dup %tmp.151;
+        %tmp.154 = aputv %tmp.153 36 %tmp.152;
+        %tmp.155 = "w";
+        %tmp.156 = dup %tmp.154;
+        %tmp.157 = aputv %tmp.156 37 %tmp.155;
+        %tmp.158 = "~";
+        %tmp.159 = dup %tmp.157;
+        %tmp.160 = aputv %tmp.159 38 %tmp.158;
+        %tmp.161 = "O2";
+        %tmp.162 = dup %tmp.160;
+        %tmp.163 = aputv %tmp.162 39 %tmp.161;
+        %tmp.164 = "e";
+        %tmp.165 = dup %tmp.163;
+        %tmp.166 = aputv %tmp.165 40 %tmp.164;
+        %tmp.167 = "#";
+        %tmp.168 = dup %tmp.166;
+        %tmp.169 = aputv %tmp.168 41 %tmp.167;
+        %tmp.170 = "VO2";
+        %tmp.171 = dup %tmp.169;
+        %tmp.172 = aputv %tmp.171 42 %tmp.170;
+        %tmp.173 = "VO2";
+        %tmp.174 = dup %tmp.172;
+        %tmp.175 = aputv %tmp.174 43 %tmp.173;
+        %tmp.176 = "&";
+        %tmp.177 = dup %tmp.175;
+        %tmp.178 = aputv %tmp.177 44 %tmp.176;
+        %tmp.179 = "$";
+        %tmp.180 = dup %tmp.178;
+        %tmp.181 = aputv %tmp.180 45 %tmp.179;
+        %tmp.182 = ">";
+        %tmp.183 = dup %tmp.181;
+        %tmp.184 = aputv %tmp.183 46 %tmp.182;
+        %tmp.185 = "=";
+        %tmp.186 = dup %tmp.184;
+        %tmp.187 = aputv %tmp.186 47 %tmp.185;
+        %tmp.188 = "5K";
+        %tmp.189 = dup %tmp.187;
+        %tmp.190 = aputv %tmp.189 48 %tmp.188;
+        %tmp.191 = "10K";
+        %tmp.192 = dup %tmp.190;
+        %tmp.193 = aputv %tmp.192 49 %tmp.191;
+        %tmp.194 = "21K";
+        %tmp.195 = dup %tmp.193;
+        %tmp.196 = aputv %tmp.195 50 %tmp.194;
+        %tmp.197 = "42K";
+        %tmp.198 = dup %tmp.196;
+        %tmp.199 = aputv %tmp.198 51 %tmp.197;
+        %tmp.200 = "z";
+        %tmp.201 = dup %tmp.199;
+        %tmp.202 = aputv %tmp.201 52 %tmp.200;
+        %tmp.203 = "k";
+        %tmp.204 = dup %tmp.202;
+        %tmp.205 = aputv %tmp.204 53 %tmp.203;
+        %tmp.206 = "s";
+        %tmp.207 = dup %tmp.205;
+        %tmp.208 = aputv %tmp.207 54 %tmp.206;
+        %tmp.209 = "a";
+        %tmp.210 = dup %tmp.208;
+        %tmp.211 = aputv %tmp.210 55 %tmp.209;
+        %tmp.212 = "_";
+        %tmp.213 = dup %tmp.211;
+        %tmp.214 = aputv %tmp.213 56 %tmp.212;
+        %tmp.215 = "m";
+        %tmp.216 = dup %tmp.214;
+        %tmp.217 = aputv %tmp.216 57 %tmp.215;
+        %tmp.218 = "y";
+        %tmp.219 = dup %tmp.217;
+        %tmp.220 = aputv %tmp.219 58 %tmp.218;
+        %tmp.221 = "@";
+        %tmp.222 = dup %tmp.220;
+        %tmp.223 = aputv %tmp.222 59 %tmp.221;
+        %tmp.224 = "k";
+        %tmp.225 = dup %tmp.223;
+        %tmp.226 = aputv %tmp.225 60 %tmp.224;
+        %tmp.227 = "t";
+        %tmp.228 = dup %tmp.226;
+        %tmp.229 = aputv %tmp.228 61 %tmp.227;
+        putv self :FIELDS %tmp.229;
+    }
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc"; @line = 28; @position = 8; @symbol_vardef = [mIconFont,28,8,17]; ]
+    var mIconFont = null;
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc"; @line = 29; @position = 8; @symbol_vardef = [mTextFont,29,8,17]; ]
+    var mTextFont = null;
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc"; @line = 32; @symbol_functiondef = [font,32,13,17]; @symbol_param<0> = [isText,32,18,24]; ]
+    function font(isText) {
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_32_26_43_4_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 33 8 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_33_8_38_8_if_stmt:
+        %tmp.1 = lgetv %isText;
+        symbol [ isText %tmp.1 33 12 18 ];
+        bf %tmp.1 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_33_8_38_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_33_8_38_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_33_20_38_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 34 12 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_34_12_36_12_if_stmt:
+        symbol [ mTextFont %tmp.3 34 16 25 ];
+        %tmp.3 = getv ? :mTextFont;
+        %tmp.4 = null;
+        %tmp.5 = eq %tmp.3 %tmp.4;
+        bf %tmp.5 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_34_12_36_12_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_34_12_36_12_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_34_35_36_12_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 35 16 ]
+        symbol [ WatchUi %tmp.6 35 28 35 ];
+        %tmp.6 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.7 35 36 48 ];
+        %tmp.7 = getv function %tmp.6 :loadResource;
+        symbol [ Rez %tmp.9 35 49 52 ];
+        %tmp.9 = getv ? :Rez;
+        symbol [ Fonts %tmp.10 35 53 58 ];
+        %tmp.10 = getv %tmp.9 :Fonts;
+        symbol [ FontX %tmp.11 35 59 64 ];
+        %tmp.11 = getv %tmp.10 :FontX;
+        %tmp.12 = invoke %tmp.6 %tmp.7(%tmp.11);
+        symbol [ mTextFont ? 35 16 25 ];
+        putv self :mTextFont %tmp.12;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_34_35_36_12_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_34_12_36_12_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_34_12_36_12_if_end:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 37 12 ]
+        symbol [ mTextFont %tmp.14 37 19 28 ];
+        %tmp.14 = getv ? :mTextFont;
+        ret %tmp.14;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_33_20_38_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_33_8_38_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_33_8_38_8_if_end:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 39 8 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_39_8_41_8_if_stmt:
+        symbol [ mIconFont %tmp.16 39 12 21 ];
+        %tmp.16 = getv ? :mIconFont;
+        %tmp.17 = null;
+        %tmp.18 = eq %tmp.16 %tmp.17;
+        bf %tmp.18 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_39_8_41_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_39_8_41_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_39_31_41_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 40 12 ]
+        symbol [ WatchUi %tmp.19 40 24 31 ];
+        %tmp.19 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.20 40 32 44 ];
+        %tmp.20 = getv function %tmp.19 :loadResource;
+        symbol [ Rez %tmp.22 40 45 48 ];
+        %tmp.22 = getv ? :Rez;
+        symbol [ Fonts %tmp.23 40 49 54 ];
+        %tmp.23 = getv %tmp.22 :Fonts;
+        symbol [ FontI %tmp.24 40 55 60 ];
+        %tmp.24 = getv %tmp.23 :FontI;
+        %tmp.25 = invoke %tmp.19 %tmp.20(%tmp.24);
+        symbol [ mIconFont ? 40 12 21 ];
+        putv self :mIconFont %tmp.25;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_39_31_41_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_39_8_41_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_39_8_41_8_if_end:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 42 8 ]
+        symbol [ mIconFont %tmp.27 42 15 24 ];
+        %tmp.27 = getv ? :mIconFont;
+        ret %tmp.27;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_32_26_43_4_stop:
+    }
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc"; @line = 46; @position = 10; @symbol_constdef = [FIELDS,46,10,16]; ]
+    const FIELDS;
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc"; @line = 57; @symbol_functiondef = [option,57,13,19]; @symbol_param<0> = [group,57,20,25]; @symbol_param<1> = [value,57,27,32]; @symbol_param<2> = [own,57,34,37]; ]
+    function option(group, value, own) {
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_57_39_85_4_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 58 8 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_58_8_83_8_if_stmt:
+        %tmp.1 = lgetv %group;
+        symbol [ group %tmp.1 58 12 17 ];
+        %tmp.2 = 0;
+        %tmp.3 = eq %tmp.1 %tmp.2;
+        bf %tmp.3 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_58_8_83_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_58_8_83_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_58_24_60_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 59 12 ]
+        symbol [ FIELDS %tmp.5 59 19 25 ];
+        %tmp.5 = getv ? :FIELDS;
+        %tmp.6 = lgetv %value;
+        symbol [ value %tmp.6 59 26 31 ];
+        %tmp.7 = agetv %tmp.5 %tmp.6;
+        ret %tmp.7;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_58_24_60_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_58_8_83_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_58_8_83_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 60 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_60_15_83_8_if_stmt:
+        %tmp.8 = lgetv %group;
+        symbol [ group %tmp.8 60 19 24 ];
+        %tmp.9 = 1;
+        %tmp.10 = eq %tmp.8 %tmp.9;
+        bf %tmp.10 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_60_15_83_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_60_15_83_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_60_31_62_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 61 12 ]
+        symbol [ FIELDS %tmp.12 61 19 25 ];
+        %tmp.12 = getv ? :FIELDS;
+        symbol [ Settings %tmp.14 61 26 34 ];
+        %tmp.14 = getv ? :Settings;
+        symbol [ RING_FIELDS %tmp.15 61 35 46 ];
+        %tmp.15 = getv %tmp.14 :RING_FIELDS;
+        %tmp.16 = lgetv %value;
+        symbol [ value %tmp.16 61 47 52 ];
+        %tmp.17 = agetv %tmp.15 %tmp.16;
+        %tmp.18 = agetv %tmp.12 %tmp.17;
+        ret %tmp.18;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_60_31_62_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_60_15_83_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_60_15_83_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 62 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_62_15_83_8_if_stmt:
+        %tmp.19 = lgetv %group;
+        symbol [ group %tmp.19 62 19 24 ];
+        %tmp.20 = 2;
+        %tmp.21 = eq %tmp.19 %tmp.20;
+        bf %tmp.21 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_62_15_83_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_62_15_83_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_62_31_64_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 63 12 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_63_19_63_38_begin:
+        %tmp.22 = lgetv %value;
+        symbol [ value %tmp.22 63 19 24 ];
+        %tmp.23 = 2;
+        %tmp.24 = eq %tmp.22 %tmp.23;
+        bf %tmp.24 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_63_19_63_38_else_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_63_19_63_38_true:
+        %tmp.25 = "Z";
+        push %tmp.25;
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_63_19_63_38_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_63_19_63_38_else_false:
+        %tmp.26 = lgetv %own;
+        symbol [ own %tmp.26 63 38 41 ];
+        push %tmp.26;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_63_19_63_38_end:
+        %tmp.27 = phi [%tmp.24 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_63_19_63_38_begin] [%tmp.25 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_63_19_63_38_true] [%tmp.26 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_63_19_63_38_else_false] [%tmp.27 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_63_19_63_38_end];
+        ret %tmp.27;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_62_31_64_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_62_15_83_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_62_15_83_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 64 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_64_15_83_8_if_stmt:
+        %tmp.28 = lgetv %group;
+        symbol [ group %tmp.28 64 19 24 ];
+        %tmp.29 = 3;
+        %tmp.30 = eq %tmp.28 %tmp.29;
+        bf %tmp.30 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_64_15_83_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_64_15_83_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_64_31_66_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 65 12 ]
+        %tmp.31 = newa 3;
+        %tmp.32 = "m";
+        %tmp.33 = dup %tmp.31;
+        %tmp.34 = aputv %tmp.33 0 %tmp.32;
+        %tmp.35 = "24";
+        %tmp.36 = dup %tmp.34;
+        %tmp.37 = aputv %tmp.36 1 %tmp.35;
+        %tmp.38 = "12";
+        %tmp.39 = dup %tmp.37;
+        %tmp.40 = aputv %tmp.39 2 %tmp.38;
+        %tmp.41 = lgetv %value;
+        symbol [ value %tmp.41 65 37 42 ];
+        %tmp.42 = agetv %tmp.40 %tmp.41;
+        ret %tmp.42;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_64_31_66_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_64_15_83_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_64_15_83_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 66 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_66_15_83_8_if_stmt:
+        %tmp.43 = lgetv %group;
+        symbol [ group %tmp.43 66 19 24 ];
+        %tmp.44 = 4;
+        %tmp.45 = eq %tmp.43 %tmp.44;
+        bf %tmp.45 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_66_15_83_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_66_15_83_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_66_31_68_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 67 12 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_67_19_67_38_begin:
+        %tmp.46 = lgetv %value;
+        symbol [ value %tmp.46 67 19 24 ];
+        %tmp.47 = 1;
+        %tmp.48 = eq %tmp.46 %tmp.47;
+        bf %tmp.48 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_67_19_67_38_else_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_67_19_67_38_true:
+        %tmp.49 = "Y";
+        push %tmp.49;
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_67_19_67_38_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_67_19_67_38_else_false:
+        %tmp.50 = "Z";
+        push %tmp.50;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_67_19_67_38_end:
+        %tmp.51 = phi [%tmp.48 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_67_19_67_38_begin] [%tmp.49 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_67_19_67_38_true] [%tmp.50 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_67_19_67_38_else_false] [%tmp.51 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_67_19_67_38_end];
+        ret %tmp.51;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_66_31_68_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_66_15_83_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_66_15_83_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 68 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_68_15_83_8_if_stmt:
+        %tmp.52 = lgetv %group;
+        symbol [ group %tmp.52 68 19 24 ];
+        %tmp.53 = 5;
+        %tmp.54 = eq %tmp.52 %tmp.53;
+        bf %tmp.54 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_68_15_83_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_68_15_83_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_68_31_70_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 69 12 ]
+        %tmp.55 = newa 2;
+        %tmp.56 = "W";
+        %tmp.57 = dup %tmp.55;
+        %tmp.58 = aputv %tmp.57 0 %tmp.56;
+        %tmp.59 = "X";
+        %tmp.60 = dup %tmp.58;
+        %tmp.61 = aputv %tmp.60 1 %tmp.59;
+        %tmp.62 = lgetv %value;
+        symbol [ value %tmp.62 69 30 35 ];
+        %tmp.63 = agetv %tmp.61 %tmp.62;
+        ret %tmp.63;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_68_31_70_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_68_15_83_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_68_15_83_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 70 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_70_15_83_8_if_stmt:
+        %tmp.64 = lgetv %group;
+        symbol [ group %tmp.64 70 19 24 ];
+        %tmp.65 = 7;
+        %tmp.66 = eq %tmp.64 %tmp.65;
+        bf %tmp.66 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_70_15_83_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_70_15_83_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_70_31_72_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 71 12 ]
+        %tmp.67 = newa 3;
+        %tmp.68 = "U";
+        %tmp.69 = dup %tmp.67;
+        %tmp.70 = aputv %tmp.69 0 %tmp.68;
+        %tmp.71 = "O";
+        %tmp.72 = dup %tmp.70;
+        %tmp.73 = aputv %tmp.72 1 %tmp.71;
+        %tmp.74 = "V";
+        %tmp.75 = dup %tmp.73;
+        %tmp.76 = aputv %tmp.75 2 %tmp.74;
+        %tmp.77 = lgetv %value;
+        symbol [ value %tmp.77 71 35 40 ];
+        %tmp.78 = agetv %tmp.76 %tmp.77;
+        ret %tmp.78;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_70_31_72_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_70_15_83_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_70_15_83_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 72 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_72_15_83_8_if_stmt:
+        %tmp.79 = lgetv %group;
+        symbol [ group %tmp.79 72 19 24 ];
+        %tmp.80 = 8;
+        %tmp.81 = eq %tmp.79 %tmp.80;
+        bf %tmp.81 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_72_15_83_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_72_15_83_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_72_31_74_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 73 12 ]
+        %tmp.82 = newa 3;
+        %tmp.83 = "T";
+        %tmp.84 = dup %tmp.82;
+        %tmp.85 = aputv %tmp.84 0 %tmp.83;
+        %tmp.86 = "EN";
+        %tmp.87 = dup %tmp.85;
+        %tmp.88 = aputv %tmp.87 1 %tmp.86;
+        %tmp.89 = "RO";
+        %tmp.90 = dup %tmp.88;
+        %tmp.91 = aputv %tmp.90 2 %tmp.89;
+        %tmp.92 = lgetv %value;
+        symbol [ value %tmp.92 73 37 42 ];
+        %tmp.93 = agetv %tmp.91 %tmp.92;
+        ret %tmp.93;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_72_31_74_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_72_15_83_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_72_15_83_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 74 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_74_15_83_8_if_stmt:
+        %tmp.94 = lgetv %group;
+        symbol [ group %tmp.94 74 19 24 ];
+        %tmp.95 = 9;
+        %tmp.96 = eq %tmp.94 %tmp.95;
+        bf %tmp.96 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_74_15_83_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_74_15_83_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_74_31_76_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 75 12 ]
+        %tmp.97 = lgetv %value;
+        symbol [ value %tmp.97 75 19 24 ];
+        symbol [ toString %tmp.98 75 25 33 ];
+        %tmp.98 = getv function %tmp.97 :toString;
+        %tmp.99 = invoke %tmp.97 %tmp.98();
+        ret %tmp.99;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_74_31_76_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_74_15_83_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_74_15_83_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 76 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_76_15_83_8_if_stmt:
+        %tmp.100 = lgetv %group;
+        symbol [ group %tmp.100 76 19 24 ];
+        %tmp.101 = 10;
+        %tmp.102 = eq %tmp.100 %tmp.101;
+        bf %tmp.102 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_76_15_83_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_76_15_83_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_76_32_78_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 77 12 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_77_19_77_38_begin:
+        %tmp.103 = lgetv %value;
+        symbol [ value %tmp.103 77 19 24 ];
+        %tmp.104 = 0;
+        %tmp.105 = eq %tmp.103 %tmp.104;
+        bf %tmp.105 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_77_19_77_38_else_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_77_19_77_38_true:
+        %tmp.106 = "Z";
+        push %tmp.106;
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_77_19_77_38_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_77_19_77_38_else_false:
+        %tmp.107 = lgetv %own;
+        symbol [ own %tmp.107 77 38 41 ];
+        push %tmp.107;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_77_19_77_38_end:
+        %tmp.108 = phi [%tmp.105 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_77_19_77_38_begin] [%tmp.106 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_77_19_77_38_true] [%tmp.107 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_77_19_77_38_else_false] [%tmp.108 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_77_19_77_38_end];
+        ret %tmp.108;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_76_32_78_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_76_15_83_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_76_15_83_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 78 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_78_15_83_8_if_stmt:
+        %tmp.109 = lgetv %group;
+        symbol [ group %tmp.109 78 19 24 ];
+        %tmp.110 = 11;
+        %tmp.111 = eq %tmp.109 %tmp.110;
+        bf %tmp.111 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_78_15_83_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_78_15_83_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_78_32_81_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 79 12 ]
+        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_78_32_81_8_start" "_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_78_32_81_8_stop" ]
+        %offset.1 = local;
+        symbol [ offset %offset.1 79 16 22 ];
+        %tmp.112 = lgetv %value;
+        symbol [ value %tmp.112 79 25 30 ];
+        %tmp.113 = 12;
+        %tmp.114 = sub %tmp.112 %tmp.113;
+        lputv %offset.1 %tmp.114;
+        symbol [ offset %offset.1 79 16 22 ];
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 80 12 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_80_19_80_83_begin:
+        %tmp.115 = lgetv %offset.1;
+        symbol [ offset %tmp.115 80 19 25 ];
+        %tmp.116 = 0;
+        %tmp.117 = eq %tmp.115 %tmp.116;
+        bf %tmp.117 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_80_19_80_83_else_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_80_19_80_83_true:
+        %tmp.118 = "UTC";
+        push %tmp.118;
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_80_19_80_83_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_80_19_80_83_else_false:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_80_42_80_61_begin:
+        %tmp.119 = lgetv %offset.1;
+        symbol [ offset %tmp.119 80 42 48 ];
+        %tmp.120 = 0;
+        %tmp.121 = gt %tmp.119 %tmp.120;
+        bf %tmp.121 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_80_42_80_61_else_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_80_42_80_61_true:
+        %tmp.122 = "+";
+        push %tmp.122;
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_80_42_80_61_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_80_42_80_61_else_false:
+        %tmp.123 = "";
+        push %tmp.123;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_80_42_80_61_end:
+        %tmp.124 = phi [%tmp.121 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_80_42_80_61_begin] [%tmp.122 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_80_42_80_61_true] [%tmp.123 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_80_42_80_61_else_false] [%tmp.124 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_80_42_80_61_end];
+        %tmp.125 = lgetv %offset.1;
+        symbol [ offset %tmp.125 80 67 73 ];
+        symbol [ toString %tmp.126 80 74 82 ];
+        %tmp.126 = getv function %tmp.125 :toString;
+        %tmp.127 = invoke %tmp.125 %tmp.126();
+        %tmp.128 = add %tmp.124 %tmp.127;
+        push %tmp.128;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_80_19_80_83_end:
+        %tmp.129 = phi [%tmp.117 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_80_19_80_83_begin] [%tmp.118 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_80_19_80_83_true] [%tmp.128 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_80_19_80_83_else_false] [%tmp.129 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_80_19_80_83_end];
+        ret %tmp.129;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_78_32_81_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_78_15_83_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_78_15_83_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 81 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_81_15_83_8_if_stmt:
+        %tmp.130 = lgetv %group;
+        symbol [ group %tmp.130 81 19 24 ];
+        %tmp.131 = 12;
+        %tmp.132 = eq %tmp.130 %tmp.131;
+        bf %tmp.132 @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_81_15_83_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_81_15_83_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_81_32_83_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 82 12 ]
+        %tmp.133 = newa 2;
+        %tmp.134 = "ABC";
+        %tmp.135 = dup %tmp.133;
+        %tmp.136 = aputv %tmp.135 0 %tmp.134;
+        %tmp.137 = "h";
+        %tmp.138 = dup %tmp.136;
+        %tmp.139 = aputv %tmp.138 1 %tmp.137;
+        %tmp.140 = lgetv %value;
+        symbol [ value %tmp.140 82 32 37 ];
+        %tmp.141 = agetv %tmp.139 %tmp.140;
+        ret %tmp.141;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_81_32_83_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_81_15_83_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_81_15_83_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_78_15_83_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_76_15_83_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_74_15_83_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_72_15_83_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_70_15_83_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_68_15_83_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_66_15_83_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_64_15_83_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_62_15_83_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_60_15_83_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_58_8_83_8_if_end:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc" 84 8 ]
+        %tmp.142 = lgetv %own;
+        symbol [ own %tmp.142 84 15 18 ];
+        ret %tmp.142;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_MenuIcon_mc_57_39_85_4_stop:
+    }
+}
+[ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/MenuIcon.mc"; @line = 1; ]
+<init> {
+}

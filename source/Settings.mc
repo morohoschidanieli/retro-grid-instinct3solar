@@ -26,31 +26,34 @@ module Settings {
         return choice == 2;
     }
 
-    // [cheie, titlu, grup de optiuni]
+    // Campurile din spatele surselor pentru inel (vezi Fields.mc)
+    const RING_FIELDS = [0, 12, 6, 20, 11, 10, 21, 14, 27, 52, 37];
+
+    // [cheie, titlu, grup de optiuni, iconita]
     function all() {
         return [
-            ["Top1", Rez.Strings.Top1, 0],
-            ["Top2", Rez.Strings.Top2, 0],
-            ["Top3", Rez.Strings.Top3, 0],
-            ["Circle", Rez.Strings.Circle, 0],
-            ["Ring", Rez.Strings.Ring, 1],
-            ["Layout", Rez.Strings.Layout, 9],
-            ["Cell1", Rez.Strings.Cell1, 0],
-            ["Cell2", Rez.Strings.Cell2, 0],
-            ["Cell3", Rez.Strings.Cell3, 0],
-            ["Seconds", Rez.Strings.Seconds, 2],
-            ["Eco", Rez.Strings.Eco, 10],
-            ["Hours", Rez.Strings.Hours, 3],
-            ["Zone", Rez.Strings.Zone, 11],
-            ["Zero", Rez.Strings.Zero, 4],
-            ["Theme", Rez.Strings.Theme, 5],
-            ["CircleTheme", Rez.Strings.CircleTheme, 6],
-            ["Thick", Rez.Strings.Thick, 7],
-            ["Ghost", Rez.Strings.Ghost, 4],
-            ["Lines", Rez.Strings.Lines, 4],
-            ["Details", Rez.Strings.Details, 4],
-            ["Labels", Rez.Strings.Labels, 12],
-            ["Lang", Rez.Strings.Lang, 8]
+            ["Top1", Rez.Strings.Top1, 0, "A"],
+            ["Top2", Rez.Strings.Top2, 0, "B"],
+            ["Top3", Rez.Strings.Top3, 0, "C"],
+            ["Circle", Rez.Strings.Circle, 0, "D"],
+            ["Ring", Rez.Strings.Ring, 1, "E"],
+            ["Layout", Rez.Strings.Layout, 9, "0"],
+            ["Cell1", Rez.Strings.Cell1, 0, "G"],
+            ["Cell2", Rez.Strings.Cell2, 0, "H"],
+            ["Cell3", Rez.Strings.Cell3, 0, "I"],
+            ["Seconds", Rez.Strings.Seconds, 2, "J"],
+            ["Eco", Rez.Strings.Eco, 10, "K"],
+            ["Hours", Rez.Strings.Hours, 3, "m"],
+            ["Zone", Rez.Strings.Zone, 11, "@"],
+            ["Zero", Rez.Strings.Zero, 4, "09"],
+            ["Theme", Rez.Strings.Theme, 5, "M"],
+            ["CircleTheme", Rez.Strings.CircleTheme, 6, "N"],
+            ["Thick", Rez.Strings.Thick, 7, "O"],
+            ["Ghost", Rez.Strings.Ghost, 4, "P"],
+            ["Lines", Rez.Strings.Lines, 4, "Q"],
+            ["Details", Rez.Strings.Details, 4, "R"],
+            ["Labels", Rez.Strings.Labels, 12, "S"],
+            ["Lang", Rez.Strings.Lang, 8, "T"]
         ];
     }
 
@@ -125,7 +128,8 @@ module Settings {
         for (var i = 0; i < list.size(); i++) {
             var s = list[i];
             menu.addItem(new WatchUi.MenuItem(
-                WatchUi.loadResource(s[1]), optionName(s[2], get(s[0], 0)), i, null));
+                WatchUi.loadResource(s[1]), optionName(s[2], get(s[0], 0)), i,
+                {:icon => new MenuIcon(s[3])}));
         }
         return menu;
     }
@@ -142,7 +146,8 @@ class SettingsMainDelegate extends WatchUi.Menu2InputDelegate {
         var opts = Settings.options(s[2]);
         var menu = new WatchUi.Menu2({:title => s[1], :focus => current});
         for (var i = 0; i < opts.size(); i++) {
-            menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(opts[i]), null, i, null));
+            menu.addItem(new WatchUi.MenuItem(WatchUi.loadResource(opts[i]), null, i,
+                {:icon => new MenuIcon(Icons.option(s[2], i, s[3]))}));
         }
         WatchUi.pushView(menu, new SettingsOptionDelegate(s, item), WatchUi.SLIDE_LEFT);
     }

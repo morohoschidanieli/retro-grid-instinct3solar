@@ -21,7 +21,7 @@ A retro digital watch face for the **Garmin Instinct 3 Solar** (45 mm and 50 mm)
 - **Progress ring** around the round window with 10 possible sources
 - **Text or icon labels**, light or dark theme
 - **Battery saving:** sensor and weather readings are cached, and seconds can be hidden while the watch is idle
-- **On-watch settings**, no phone needed
+- **On-watch settings**, no phone needed, with an icon for each entry in the round window
 - **English and Romanian**, following the watch language, with English as the fallback
 
 ## Data fields
@@ -94,6 +94,7 @@ source/
   Fields.mc           core data fields and caching
   Extra.mc            weather, health and training fields
   Settings.mc         on-watch settings menu
+  MenuIcon.mc         menu icons for the round window
 resources/            bitmap fonts, icons, English strings, default settings
 resources-ron/        Romanian strings
 ```

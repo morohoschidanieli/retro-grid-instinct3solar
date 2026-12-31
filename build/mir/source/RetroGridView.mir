@@ -477,45 +477,41 @@ _Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_74_14_74_53
 [ "/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" 80 8 ]
         symbol [ Settings %tmp.154 80 14 22 ];
         %tmp.154 = getv ? :Settings;
-        symbol [ get %tmp.155 80 23 26 ];
-        %tmp.155 = getv function %tmp.154 :get;
-        %tmp.156 = "Lang";
-        %tmp.157 = 0;
-        %tmp.158 = invoke %tmp.154 %tmp.155(%tmp.156, %tmp.157);
-        %tmp.159 = 0;
-        %tmp.160 = eq %tmp.158 %tmp.159;
+        symbol [ isRomanian %tmp.155 80 23 33 ];
+        %tmp.155 = getv function %tmp.154 :isRomanian;
+        %tmp.156 = invoke %tmp.154 %tmp.155();
         symbol [ mRo ? 80 8 11 ];
-        putv self :mRo %tmp.160;
+        putv self :mRo %tmp.156;
 [ "/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" 81 8 ]
-        symbol [ Settings %tmp.162 81 17 25 ];
-        %tmp.162 = getv ? :Settings;
-        symbol [ get %tmp.163 81 26 29 ];
-        %tmp.163 = getv function %tmp.162 :get;
-        %tmp.164 = "Labels";
-        %tmp.165 = 0;
-        %tmp.166 = invoke %tmp.162 %tmp.163(%tmp.164, %tmp.165);
-        %tmp.167 = 1;
-        %tmp.168 = eq %tmp.166 %tmp.167;
+        symbol [ Settings %tmp.158 81 17 25 ];
+        %tmp.158 = getv ? :Settings;
+        symbol [ get %tmp.159 81 26 29 ];
+        %tmp.159 = getv function %tmp.158 :get;
+        %tmp.160 = "Labels";
+        %tmp.161 = 0;
+        %tmp.162 = invoke %tmp.158 %tmp.159(%tmp.160, %tmp.161);
+        %tmp.163 = 1;
+        %tmp.164 = eq %tmp.162 %tmp.163;
         symbol [ mIcons ? 81 8 14 ];
-        putv self :mIcons %tmp.168;
+        putv self :mIcons %tmp.164;
 [ "/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" 82 8 ]
-        %tmp.169 = true;
+        %tmp.165 = true;
         symbol [ mPartialOk ? 82 8 18 ];
-        putv self :mPartialOk %tmp.169;
+        putv self :mPartialOk %tmp.165;
 [ "/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" 83 8 ]
-        %tmp.170 = -1;
+        %tmp.166 = -1;
         symbol [ mCheckedAt ? 83 8 18 ];
-        putv self :mCheckedAt %tmp.170;
+        putv self :mCheckedAt %tmp.166;
 [ "/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" 84 8 ]
-        %tmp.171 = -1;
+        %tmp.167 = -1;
         symbol [ mMoonKey ? 84 8 16 ];
-        putv self :mMoonKey %tmp.171;
+        putv self :mMoonKey %tmp.167;
 [ "/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" 85 8 ]
-        symbol [ Fields %tmp.173 85 8 14 ];
-        %tmp.173 = getv ? :Fields;
-        symbol [ clearCache %tmp.174 85 15 25 ];
-        %tmp.174 = getv function %tmp.173 :clearCache;
-        invoke %tmp.173 %tmp.174();
+        symbol [ Fields %tmp.169 85 8 14 ];
+        %tmp.169 = getv ? :Fields;
+        symbol [ clearCache %tmp.170 85 15 25 ];
+        %tmp.170 = getv function %tmp.169 :clearCache;
+        invoke %tmp.169 %tmp.170();
 _Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_62_28_86_4_stop:
     }
     [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc"; @line = 88; @symbol_functiondef = [onLayout,88,13,21]; @symbol_param<0> = [dc,88,22,24]; ]
@@ -5197,87 +5193,57 @@ _Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_538_25_544_
         [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_538_25_544_4_start" "_Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_538_25_544_4_stop" ]
         %ids.1 = local;
         symbol [ ids %ids.1 539 12 15 ];
-        %tmp.1 = newa 11;
-        %tmp.2 = 0;
-        %tmp.3 = dup %tmp.1;
-        %tmp.4 = aputv %tmp.3 0 %tmp.2;
-        %tmp.5 = 12;
-        %tmp.6 = dup %tmp.4;
-        %tmp.7 = aputv %tmp.6 1 %tmp.5;
-        %tmp.8 = 6;
-        %tmp.9 = dup %tmp.7;
-        %tmp.10 = aputv %tmp.9 2 %tmp.8;
-        %tmp.11 = 20;
-        %tmp.12 = dup %tmp.10;
-        %tmp.13 = aputv %tmp.12 3 %tmp.11;
-        %tmp.14 = 11;
-        %tmp.15 = dup %tmp.13;
-        %tmp.16 = aputv %tmp.15 4 %tmp.14;
-        %tmp.17 = 10;
-        %tmp.18 = dup %tmp.16;
-        %tmp.19 = aputv %tmp.18 5 %tmp.17;
-        %tmp.20 = 21;
-        %tmp.21 = dup %tmp.19;
-        %tmp.22 = aputv %tmp.21 6 %tmp.20;
-        %tmp.23 = 14;
-        %tmp.24 = dup %tmp.22;
-        %tmp.25 = aputv %tmp.24 7 %tmp.23;
-        %tmp.26 = 27;
-        %tmp.27 = dup %tmp.25;
-        %tmp.28 = aputv %tmp.27 8 %tmp.26;
-        %tmp.29 = 52;
-        %tmp.30 = dup %tmp.28;
-        %tmp.31 = aputv %tmp.30 9 %tmp.29;
-        %tmp.32 = 37;
-        %tmp.33 = dup %tmp.31;
-        %tmp.34 = aputv %tmp.33 10 %tmp.32;
-        lputv %ids.1 %tmp.34;
+        symbol [ Settings %tmp.2 539 18 26 ];
+        %tmp.2 = getv ? :Settings;
+        symbol [ RING_FIELDS %tmp.3 539 27 38 ];
+        %tmp.3 = getv %tmp.2 :RING_FIELDS;
+        lputv %ids.1 %tmp.3;
         symbol [ ids %ids.1 539 12 15 ];
 [ "/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" 540 8 ]
 _Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_540_8_542_8_if_stmt:
 _Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_540_12_540_44_begin:
-        symbol [ mRing %tmp.36 540 12 17 ];
-        %tmp.36 = getv ? :mRing;
-        %tmp.37 = 0;
-        %tmp.38 = lte %tmp.36 %tmp.37;
-        bt %tmp.38 @_Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_540_8_542_8_if_true;
+        symbol [ mRing %tmp.5 540 12 17 ];
+        %tmp.5 = getv ? :mRing;
+        %tmp.6 = 0;
+        %tmp.7 = lte %tmp.5 %tmp.6;
+        bt %tmp.7 @_Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_540_8_542_8_if_true;
 _Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_540_26_540_44_false:
-        symbol [ mRing %tmp.40 540 26 31 ];
-        %tmp.40 = getv ? :mRing;
-        %tmp.41 = lgetv %ids.1;
-        symbol [ ids %tmp.41 540 35 38 ];
-        symbol [ size %tmp.42 540 39 43 ];
-        %tmp.42 = getv function %tmp.41 :size;
-        %tmp.43 = invoke %tmp.41 %tmp.42();
-        %tmp.44 = gte %tmp.40 %tmp.43;
-        push %tmp.44;
+        symbol [ mRing %tmp.9 540 26 31 ];
+        %tmp.9 = getv ? :mRing;
+        %tmp.10 = lgetv %ids.1;
+        symbol [ ids %tmp.10 540 35 38 ];
+        symbol [ size %tmp.11 540 39 43 ];
+        %tmp.11 = getv function %tmp.10 :size;
+        %tmp.12 = invoke %tmp.10 %tmp.11();
+        %tmp.13 = gte %tmp.9 %tmp.12;
+        push %tmp.13;
 _Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_540_26_540_44_end:
-        %tmp.45 = phi [%tmp.38 @_Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_540_12_540_44_begin] [%tmp.44 @_Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_540_26_540_44_false] [%tmp.45 @_Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_540_26_540_44_end];
-        bf %tmp.45 @_Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_540_8_542_8_if_end;
+        %tmp.14 = phi [%tmp.7 @_Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_540_12_540_44_begin] [%tmp.13 @_Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_540_26_540_44_false] [%tmp.14 @_Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_540_26_540_44_end];
+        bf %tmp.14 @_Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_540_8_542_8_if_end;
 _Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_540_8_542_8_if_true:
 _Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_540_47_542_8_start:
 [ "/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" 541 12 ]
-        %tmp.46 = null;
-        ret %tmp.46;
+        %tmp.15 = null;
+        ret %tmp.15;
 _Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_540_47_542_8_stop:
         goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_540_8_542_8_if_end;
 _Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_540_8_542_8_if_end:
 [ "/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" 543 8 ]
-        symbol [ Fields %tmp.48 543 15 21 ];
-        %tmp.48 = getv ? :Fields;
-        symbol [ get %tmp.49 543 22 25 ];
-        %tmp.49 = getv function %tmp.48 :get;
-        %tmp.50 = lgetv %ids.1;
-        symbol [ ids %tmp.50 543 26 29 ];
-        symbol [ mRing %tmp.52 543 30 35 ];
-        %tmp.52 = getv ? :mRing;
-        %tmp.53 = agetv %tmp.50 %tmp.52;
-        symbol [ mRo %tmp.55 543 38 41 ];
-        %tmp.55 = getv ? :mRo;
-        %tmp.56 = invoke %tmp.48 %tmp.49(%tmp.53, %tmp.55);
-        %tmp.57 = 4;
-        %tmp.58 = agetv %tmp.56 %tmp.57;
-        ret %tmp.58;
+        symbol [ Fields %tmp.17 543 15 21 ];
+        %tmp.17 = getv ? :Fields;
+        symbol [ get %tmp.18 543 22 25 ];
+        %tmp.18 = getv function %tmp.17 :get;
+        %tmp.19 = lgetv %ids.1;
+        symbol [ ids %tmp.19 543 26 29 ];
+        symbol [ mRing %tmp.21 543 30 35 ];
+        %tmp.21 = getv ? :mRing;
+        %tmp.22 = agetv %tmp.19 %tmp.21;
+        symbol [ mRo %tmp.24 543 38 41 ];
+        %tmp.24 = getv ? :mRo;
+        %tmp.25 = invoke %tmp.17 %tmp.18(%tmp.22, %tmp.24);
+        %tmp.26 = 4;
+        %tmp.27 = agetv %tmp.25 %tmp.26;
+        ret %tmp.27;
 _Users_daniel_morohoschi_Developer_RetroGrid_source_RetroGridView_mc_538_25_544_4_stop:
     }
     [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc"; @line = 547; @symbol_functiondef = [drawRing,547,13,21]; @symbol_param<0> = [dc,547,22,24]; @symbol_param<1> = [cx,547,26,28]; @symbol_param<2> = [cy,547,30,32]; @symbol_param<3> = [r,547,34,35]; @symbol_param<4> = [value,547,37,42]; ]

@@ -8,6 +8,42 @@ import Toybox.WatchUi;
 module Settings {
     [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 7; ]
     <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 30 10 ]
+        %tmp.1 = newa 11;
+        %tmp.2 = 0;
+        %tmp.3 = dup %tmp.1;
+        %tmp.4 = aputv %tmp.3 0 %tmp.2;
+        %tmp.5 = 12;
+        %tmp.6 = dup %tmp.4;
+        %tmp.7 = aputv %tmp.6 1 %tmp.5;
+        %tmp.8 = 6;
+        %tmp.9 = dup %tmp.7;
+        %tmp.10 = aputv %tmp.9 2 %tmp.8;
+        %tmp.11 = 20;
+        %tmp.12 = dup %tmp.10;
+        %tmp.13 = aputv %tmp.12 3 %tmp.11;
+        %tmp.14 = 11;
+        %tmp.15 = dup %tmp.13;
+        %tmp.16 = aputv %tmp.15 4 %tmp.14;
+        %tmp.17 = 10;
+        %tmp.18 = dup %tmp.16;
+        %tmp.19 = aputv %tmp.18 5 %tmp.17;
+        %tmp.20 = 21;
+        %tmp.21 = dup %tmp.19;
+        %tmp.22 = aputv %tmp.21 6 %tmp.20;
+        %tmp.23 = 14;
+        %tmp.24 = dup %tmp.22;
+        %tmp.25 = aputv %tmp.24 7 %tmp.23;
+        %tmp.26 = 27;
+        %tmp.27 = dup %tmp.25;
+        %tmp.28 = aputv %tmp.27 8 %tmp.26;
+        %tmp.29 = 52;
+        %tmp.30 = dup %tmp.28;
+        %tmp.31 = aputv %tmp.30 9 %tmp.29;
+        %tmp.32 = 37;
+        %tmp.33 = dup %tmp.31;
+        %tmp.34 = aputv %tmp.33 10 %tmp.32;
+        putv self :RING_FIELDS %tmp.34;
     }
     [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 9; @symbol_functiondef = [get,9,13,16]; @symbol_param<0> = [key,9,17,20]; @symbol_param<1> = [fallback,9,22,30]; ]
     function get(key, fallback) {
@@ -90,2090 +126,2251 @@ _Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_16_15_16_49_end:
         ret %tmp.18;
 _Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_9_32_17_4_stop:
     }
-    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 20; @symbol_functiondef = [all,20,13,16]; ]
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 21; @symbol_functiondef = [isRomanian,21,13,23]; ]
+    function isRomanian() {
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_21_26_27_4_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 22 8 ]
+        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_21_26_27_4_start" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_21_26_27_4_stop" ]
+        %choice.1 = local;
+        symbol [ choice %choice.1 22 12 18 ];
+        %tmp.1 = self;
+        symbol [ get %tmp.2 22 21 24 ];
+        %tmp.2 = getv function %tmp.1 :get;
+        %tmp.3 = "Lang";
+        %tmp.4 = 0;
+        %tmp.5 = invoke %tmp.1 %tmp.2(%tmp.3, %tmp.4);
+        lputv %choice.1 %tmp.5;
+        symbol [ choice %choice.1 22 12 18 ];
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 23 8 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_23_8_25_8_if_stmt:
+        %tmp.6 = lgetv %choice.1;
+        symbol [ choice %tmp.6 23 12 18 ];
+        %tmp.7 = 0;
+        %tmp.8 = eq %tmp.6 %tmp.7;
+        bf %tmp.8 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_23_8_25_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_23_8_25_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_23_25_25_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 24 12 ]
+        symbol [ WatchUi %tmp.9 24 19 26 ];
+        %tmp.9 = getm $.Toybox.WatchUi;
+        symbol [ loadResource %tmp.10 24 27 39 ];
+        %tmp.10 = getv function %tmp.9 :loadResource;
+        symbol [ Rez %tmp.12 24 40 43 ];
+        %tmp.12 = getv ? :Rez;
+        symbol [ Strings %tmp.13 24 44 51 ];
+        %tmp.13 = getv %tmp.12 :Strings;
+        symbol [ DialLang %tmp.14 24 52 60 ];
+        %tmp.14 = getv %tmp.13 :DialLang;
+        %tmp.15 = invoke %tmp.9 %tmp.10(%tmp.14);
+        symbol [ equals %tmp.16 24 62 68 ];
+        %tmp.16 = getv function %tmp.15 :equals;
+        %tmp.17 = "ro";
+        %tmp.18 = invoke %tmp.15 %tmp.16(%tmp.17);
+        ret %tmp.18;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_23_25_25_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_23_8_25_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_23_8_25_8_if_end:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 26 8 ]
+        %tmp.19 = lgetv %choice.1;
+        symbol [ choice %tmp.19 26 15 21 ];
+        %tmp.20 = 2;
+        %tmp.21 = eq %tmp.19 %tmp.20;
+        ret %tmp.21;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_21_26_27_4_stop:
+    }
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 30; @position = 10; @symbol_constdef = [RING_FIELDS,30,10,21]; ]
+    const RING_FIELDS;
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 33; @symbol_functiondef = [all,33,13,16]; ]
     function all() {
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_20_19_45_4_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 21 8 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_33_19_58_4_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 34 8 ]
         %tmp.1 = newa 22;
-        %tmp.2 = newa 3;
+        %tmp.2 = newa 4;
         %tmp.3 = "Top1";
         %tmp.4 = dup %tmp.2;
         %tmp.5 = aputv %tmp.4 0 %tmp.3;
-        symbol [ Rez %tmp.7 22 21 24 ];
+        symbol [ Rez %tmp.7 35 21 24 ];
         %tmp.7 = getv ? :Rez;
-        symbol [ Strings %tmp.8 22 25 32 ];
+        symbol [ Strings %tmp.8 35 25 32 ];
         %tmp.8 = getv %tmp.7 :Strings;
-        symbol [ Top1 %tmp.9 22 33 37 ];
+        symbol [ Top1 %tmp.9 35 33 37 ];
         %tmp.9 = getv %tmp.8 :Top1;
         %tmp.10 = dup %tmp.5;
         %tmp.11 = aputv %tmp.10 1 %tmp.9;
         %tmp.12 = 0;
         %tmp.13 = dup %tmp.11;
         %tmp.14 = aputv %tmp.13 2 %tmp.12;
-        %tmp.15 = dup %tmp.1;
-        %tmp.16 = aputv %tmp.15 0 %tmp.14;
-        %tmp.17 = newa 3;
-        %tmp.18 = "Top2";
-        %tmp.19 = dup %tmp.17;
-        %tmp.20 = aputv %tmp.19 0 %tmp.18;
-        symbol [ Rez %tmp.22 23 21 24 ];
-        %tmp.22 = getv ? :Rez;
-        symbol [ Strings %tmp.23 23 25 32 ];
-        %tmp.23 = getv %tmp.22 :Strings;
-        symbol [ Top2 %tmp.24 23 33 37 ];
-        %tmp.24 = getv %tmp.23 :Top2;
-        %tmp.25 = dup %tmp.20;
-        %tmp.26 = aputv %tmp.25 1 %tmp.24;
-        %tmp.27 = 0;
-        %tmp.28 = dup %tmp.26;
-        %tmp.29 = aputv %tmp.28 2 %tmp.27;
-        %tmp.30 = dup %tmp.16;
-        %tmp.31 = aputv %tmp.30 1 %tmp.29;
-        %tmp.32 = newa 3;
-        %tmp.33 = "Top3";
+        %tmp.15 = "A";
+        %tmp.16 = dup %tmp.14;
+        %tmp.17 = aputv %tmp.16 3 %tmp.15;
+        %tmp.18 = dup %tmp.1;
+        %tmp.19 = aputv %tmp.18 0 %tmp.17;
+        %tmp.20 = newa 4;
+        %tmp.21 = "Top2";
+        %tmp.22 = dup %tmp.20;
+        %tmp.23 = aputv %tmp.22 0 %tmp.21;
+        symbol [ Rez %tmp.25 36 21 24 ];
+        %tmp.25 = getv ? :Rez;
+        symbol [ Strings %tmp.26 36 25 32 ];
+        %tmp.26 = getv %tmp.25 :Strings;
+        symbol [ Top2 %tmp.27 36 33 37 ];
+        %tmp.27 = getv %tmp.26 :Top2;
+        %tmp.28 = dup %tmp.23;
+        %tmp.29 = aputv %tmp.28 1 %tmp.27;
+        %tmp.30 = 0;
+        %tmp.31 = dup %tmp.29;
+        %tmp.32 = aputv %tmp.31 2 %tmp.30;
+        %tmp.33 = "B";
         %tmp.34 = dup %tmp.32;
-        %tmp.35 = aputv %tmp.34 0 %tmp.33;
-        symbol [ Rez %tmp.37 24 21 24 ];
-        %tmp.37 = getv ? :Rez;
-        symbol [ Strings %tmp.38 24 25 32 ];
-        %tmp.38 = getv %tmp.37 :Strings;
-        symbol [ Top3 %tmp.39 24 33 37 ];
-        %tmp.39 = getv %tmp.38 :Top3;
-        %tmp.40 = dup %tmp.35;
-        %tmp.41 = aputv %tmp.40 1 %tmp.39;
-        %tmp.42 = 0;
-        %tmp.43 = dup %tmp.41;
-        %tmp.44 = aputv %tmp.43 2 %tmp.42;
-        %tmp.45 = dup %tmp.31;
-        %tmp.46 = aputv %tmp.45 2 %tmp.44;
-        %tmp.47 = newa 3;
-        %tmp.48 = "Circle";
+        %tmp.35 = aputv %tmp.34 3 %tmp.33;
+        %tmp.36 = dup %tmp.19;
+        %tmp.37 = aputv %tmp.36 1 %tmp.35;
+        %tmp.38 = newa 4;
+        %tmp.39 = "Top3";
+        %tmp.40 = dup %tmp.38;
+        %tmp.41 = aputv %tmp.40 0 %tmp.39;
+        symbol [ Rez %tmp.43 37 21 24 ];
+        %tmp.43 = getv ? :Rez;
+        symbol [ Strings %tmp.44 37 25 32 ];
+        %tmp.44 = getv %tmp.43 :Strings;
+        symbol [ Top3 %tmp.45 37 33 37 ];
+        %tmp.45 = getv %tmp.44 :Top3;
+        %tmp.46 = dup %tmp.41;
+        %tmp.47 = aputv %tmp.46 1 %tmp.45;
+        %tmp.48 = 0;
         %tmp.49 = dup %tmp.47;
-        %tmp.50 = aputv %tmp.49 0 %tmp.48;
-        symbol [ Rez %tmp.52 25 23 26 ];
-        %tmp.52 = getv ? :Rez;
-        symbol [ Strings %tmp.53 25 27 34 ];
-        %tmp.53 = getv %tmp.52 :Strings;
-        symbol [ Circle %tmp.54 25 35 41 ];
-        %tmp.54 = getv %tmp.53 :Circle;
-        %tmp.55 = dup %tmp.50;
-        %tmp.56 = aputv %tmp.55 1 %tmp.54;
-        %tmp.57 = 0;
+        %tmp.50 = aputv %tmp.49 2 %tmp.48;
+        %tmp.51 = "C";
+        %tmp.52 = dup %tmp.50;
+        %tmp.53 = aputv %tmp.52 3 %tmp.51;
+        %tmp.54 = dup %tmp.37;
+        %tmp.55 = aputv %tmp.54 2 %tmp.53;
+        %tmp.56 = newa 4;
+        %tmp.57 = "Circle";
         %tmp.58 = dup %tmp.56;
-        %tmp.59 = aputv %tmp.58 2 %tmp.57;
-        %tmp.60 = dup %tmp.46;
-        %tmp.61 = aputv %tmp.60 3 %tmp.59;
-        %tmp.62 = newa 3;
-        %tmp.63 = "Ring";
-        %tmp.64 = dup %tmp.62;
-        %tmp.65 = aputv %tmp.64 0 %tmp.63;
-        symbol [ Rez %tmp.67 26 21 24 ];
-        %tmp.67 = getv ? :Rez;
-        symbol [ Strings %tmp.68 26 25 32 ];
-        %tmp.68 = getv %tmp.67 :Strings;
-        symbol [ Ring %tmp.69 26 33 37 ];
-        %tmp.69 = getv %tmp.68 :Ring;
-        %tmp.70 = dup %tmp.65;
-        %tmp.71 = aputv %tmp.70 1 %tmp.69;
-        %tmp.72 = 1;
-        %tmp.73 = dup %tmp.71;
-        %tmp.74 = aputv %tmp.73 2 %tmp.72;
-        %tmp.75 = dup %tmp.61;
-        %tmp.76 = aputv %tmp.75 4 %tmp.74;
-        %tmp.77 = newa 3;
-        %tmp.78 = "Layout";
-        %tmp.79 = dup %tmp.77;
-        %tmp.80 = aputv %tmp.79 0 %tmp.78;
-        symbol [ Rez %tmp.82 27 23 26 ];
-        %tmp.82 = getv ? :Rez;
-        symbol [ Strings %tmp.83 27 27 34 ];
-        %tmp.83 = getv %tmp.82 :Strings;
-        symbol [ Layout %tmp.84 27 35 41 ];
-        %tmp.84 = getv %tmp.83 :Layout;
-        %tmp.85 = dup %tmp.80;
-        %tmp.86 = aputv %tmp.85 1 %tmp.84;
-        %tmp.87 = 9;
+        %tmp.59 = aputv %tmp.58 0 %tmp.57;
+        symbol [ Rez %tmp.61 38 23 26 ];
+        %tmp.61 = getv ? :Rez;
+        symbol [ Strings %tmp.62 38 27 34 ];
+        %tmp.62 = getv %tmp.61 :Strings;
+        symbol [ Circle %tmp.63 38 35 41 ];
+        %tmp.63 = getv %tmp.62 :Circle;
+        %tmp.64 = dup %tmp.59;
+        %tmp.65 = aputv %tmp.64 1 %tmp.63;
+        %tmp.66 = 0;
+        %tmp.67 = dup %tmp.65;
+        %tmp.68 = aputv %tmp.67 2 %tmp.66;
+        %tmp.69 = "D";
+        %tmp.70 = dup %tmp.68;
+        %tmp.71 = aputv %tmp.70 3 %tmp.69;
+        %tmp.72 = dup %tmp.55;
+        %tmp.73 = aputv %tmp.72 3 %tmp.71;
+        %tmp.74 = newa 4;
+        %tmp.75 = "Ring";
+        %tmp.76 = dup %tmp.74;
+        %tmp.77 = aputv %tmp.76 0 %tmp.75;
+        symbol [ Rez %tmp.79 39 21 24 ];
+        %tmp.79 = getv ? :Rez;
+        symbol [ Strings %tmp.80 39 25 32 ];
+        %tmp.80 = getv %tmp.79 :Strings;
+        symbol [ Ring %tmp.81 39 33 37 ];
+        %tmp.81 = getv %tmp.80 :Ring;
+        %tmp.82 = dup %tmp.77;
+        %tmp.83 = aputv %tmp.82 1 %tmp.81;
+        %tmp.84 = 1;
+        %tmp.85 = dup %tmp.83;
+        %tmp.86 = aputv %tmp.85 2 %tmp.84;
+        %tmp.87 = "E";
         %tmp.88 = dup %tmp.86;
-        %tmp.89 = aputv %tmp.88 2 %tmp.87;
-        %tmp.90 = dup %tmp.76;
-        %tmp.91 = aputv %tmp.90 5 %tmp.89;
-        %tmp.92 = newa 3;
-        %tmp.93 = "Cell1";
+        %tmp.89 = aputv %tmp.88 3 %tmp.87;
+        %tmp.90 = dup %tmp.73;
+        %tmp.91 = aputv %tmp.90 4 %tmp.89;
+        %tmp.92 = newa 4;
+        %tmp.93 = "Layout";
         %tmp.94 = dup %tmp.92;
         %tmp.95 = aputv %tmp.94 0 %tmp.93;
-        symbol [ Rez %tmp.97 28 22 25 ];
+        symbol [ Rez %tmp.97 40 23 26 ];
         %tmp.97 = getv ? :Rez;
-        symbol [ Strings %tmp.98 28 26 33 ];
+        symbol [ Strings %tmp.98 40 27 34 ];
         %tmp.98 = getv %tmp.97 :Strings;
-        symbol [ Cell1 %tmp.99 28 34 39 ];
-        %tmp.99 = getv %tmp.98 :Cell1;
+        symbol [ Layout %tmp.99 40 35 41 ];
+        %tmp.99 = getv %tmp.98 :Layout;
         %tmp.100 = dup %tmp.95;
         %tmp.101 = aputv %tmp.100 1 %tmp.99;
-        %tmp.102 = 0;
+        %tmp.102 = 9;
         %tmp.103 = dup %tmp.101;
         %tmp.104 = aputv %tmp.103 2 %tmp.102;
-        %tmp.105 = dup %tmp.91;
-        %tmp.106 = aputv %tmp.105 6 %tmp.104;
-        %tmp.107 = newa 3;
-        %tmp.108 = "Cell2";
-        %tmp.109 = dup %tmp.107;
-        %tmp.110 = aputv %tmp.109 0 %tmp.108;
-        symbol [ Rez %tmp.112 29 22 25 ];
-        %tmp.112 = getv ? :Rez;
-        symbol [ Strings %tmp.113 29 26 33 ];
-        %tmp.113 = getv %tmp.112 :Strings;
-        symbol [ Cell2 %tmp.114 29 34 39 ];
-        %tmp.114 = getv %tmp.113 :Cell2;
-        %tmp.115 = dup %tmp.110;
-        %tmp.116 = aputv %tmp.115 1 %tmp.114;
-        %tmp.117 = 0;
-        %tmp.118 = dup %tmp.116;
-        %tmp.119 = aputv %tmp.118 2 %tmp.117;
-        %tmp.120 = dup %tmp.106;
-        %tmp.121 = aputv %tmp.120 7 %tmp.119;
-        %tmp.122 = newa 3;
-        %tmp.123 = "Cell3";
+        %tmp.105 = "0";
+        %tmp.106 = dup %tmp.104;
+        %tmp.107 = aputv %tmp.106 3 %tmp.105;
+        %tmp.108 = dup %tmp.91;
+        %tmp.109 = aputv %tmp.108 5 %tmp.107;
+        %tmp.110 = newa 4;
+        %tmp.111 = "Cell1";
+        %tmp.112 = dup %tmp.110;
+        %tmp.113 = aputv %tmp.112 0 %tmp.111;
+        symbol [ Rez %tmp.115 41 22 25 ];
+        %tmp.115 = getv ? :Rez;
+        symbol [ Strings %tmp.116 41 26 33 ];
+        %tmp.116 = getv %tmp.115 :Strings;
+        symbol [ Cell1 %tmp.117 41 34 39 ];
+        %tmp.117 = getv %tmp.116 :Cell1;
+        %tmp.118 = dup %tmp.113;
+        %tmp.119 = aputv %tmp.118 1 %tmp.117;
+        %tmp.120 = 0;
+        %tmp.121 = dup %tmp.119;
+        %tmp.122 = aputv %tmp.121 2 %tmp.120;
+        %tmp.123 = "G";
         %tmp.124 = dup %tmp.122;
-        %tmp.125 = aputv %tmp.124 0 %tmp.123;
-        symbol [ Rez %tmp.127 30 22 25 ];
-        %tmp.127 = getv ? :Rez;
-        symbol [ Strings %tmp.128 30 26 33 ];
-        %tmp.128 = getv %tmp.127 :Strings;
-        symbol [ Cell3 %tmp.129 30 34 39 ];
-        %tmp.129 = getv %tmp.128 :Cell3;
-        %tmp.130 = dup %tmp.125;
-        %tmp.131 = aputv %tmp.130 1 %tmp.129;
-        %tmp.132 = 0;
-        %tmp.133 = dup %tmp.131;
-        %tmp.134 = aputv %tmp.133 2 %tmp.132;
-        %tmp.135 = dup %tmp.121;
-        %tmp.136 = aputv %tmp.135 8 %tmp.134;
-        %tmp.137 = newa 3;
-        %tmp.138 = "Seconds";
+        %tmp.125 = aputv %tmp.124 3 %tmp.123;
+        %tmp.126 = dup %tmp.109;
+        %tmp.127 = aputv %tmp.126 6 %tmp.125;
+        %tmp.128 = newa 4;
+        %tmp.129 = "Cell2";
+        %tmp.130 = dup %tmp.128;
+        %tmp.131 = aputv %tmp.130 0 %tmp.129;
+        symbol [ Rez %tmp.133 42 22 25 ];
+        %tmp.133 = getv ? :Rez;
+        symbol [ Strings %tmp.134 42 26 33 ];
+        %tmp.134 = getv %tmp.133 :Strings;
+        symbol [ Cell2 %tmp.135 42 34 39 ];
+        %tmp.135 = getv %tmp.134 :Cell2;
+        %tmp.136 = dup %tmp.131;
+        %tmp.137 = aputv %tmp.136 1 %tmp.135;
+        %tmp.138 = 0;
         %tmp.139 = dup %tmp.137;
-        %tmp.140 = aputv %tmp.139 0 %tmp.138;
-        symbol [ Rez %tmp.142 31 24 27 ];
-        %tmp.142 = getv ? :Rez;
-        symbol [ Strings %tmp.143 31 28 35 ];
-        %tmp.143 = getv %tmp.142 :Strings;
-        symbol [ Seconds %tmp.144 31 36 43 ];
-        %tmp.144 = getv %tmp.143 :Seconds;
-        %tmp.145 = dup %tmp.140;
-        %tmp.146 = aputv %tmp.145 1 %tmp.144;
-        %tmp.147 = 2;
+        %tmp.140 = aputv %tmp.139 2 %tmp.138;
+        %tmp.141 = "H";
+        %tmp.142 = dup %tmp.140;
+        %tmp.143 = aputv %tmp.142 3 %tmp.141;
+        %tmp.144 = dup %tmp.127;
+        %tmp.145 = aputv %tmp.144 7 %tmp.143;
+        %tmp.146 = newa 4;
+        %tmp.147 = "Cell3";
         %tmp.148 = dup %tmp.146;
-        %tmp.149 = aputv %tmp.148 2 %tmp.147;
-        %tmp.150 = dup %tmp.136;
-        %tmp.151 = aputv %tmp.150 9 %tmp.149;
-        %tmp.152 = newa 3;
-        %tmp.153 = "Eco";
-        %tmp.154 = dup %tmp.152;
-        %tmp.155 = aputv %tmp.154 0 %tmp.153;
-        symbol [ Rez %tmp.157 32 20 23 ];
-        %tmp.157 = getv ? :Rez;
-        symbol [ Strings %tmp.158 32 24 31 ];
-        %tmp.158 = getv %tmp.157 :Strings;
-        symbol [ Eco %tmp.159 32 32 35 ];
-        %tmp.159 = getv %tmp.158 :Eco;
-        %tmp.160 = dup %tmp.155;
-        %tmp.161 = aputv %tmp.160 1 %tmp.159;
-        %tmp.162 = 10;
-        %tmp.163 = dup %tmp.161;
-        %tmp.164 = aputv %tmp.163 2 %tmp.162;
-        %tmp.165 = dup %tmp.151;
-        %tmp.166 = aputv %tmp.165 10 %tmp.164;
-        %tmp.167 = newa 3;
-        %tmp.168 = "Hours";
-        %tmp.169 = dup %tmp.167;
-        %tmp.170 = aputv %tmp.169 0 %tmp.168;
-        symbol [ Rez %tmp.172 33 22 25 ];
-        %tmp.172 = getv ? :Rez;
-        symbol [ Strings %tmp.173 33 26 33 ];
-        %tmp.173 = getv %tmp.172 :Strings;
-        symbol [ Hours %tmp.174 33 34 39 ];
-        %tmp.174 = getv %tmp.173 :Hours;
-        %tmp.175 = dup %tmp.170;
-        %tmp.176 = aputv %tmp.175 1 %tmp.174;
-        %tmp.177 = 3;
+        %tmp.149 = aputv %tmp.148 0 %tmp.147;
+        symbol [ Rez %tmp.151 43 22 25 ];
+        %tmp.151 = getv ? :Rez;
+        symbol [ Strings %tmp.152 43 26 33 ];
+        %tmp.152 = getv %tmp.151 :Strings;
+        symbol [ Cell3 %tmp.153 43 34 39 ];
+        %tmp.153 = getv %tmp.152 :Cell3;
+        %tmp.154 = dup %tmp.149;
+        %tmp.155 = aputv %tmp.154 1 %tmp.153;
+        %tmp.156 = 0;
+        %tmp.157 = dup %tmp.155;
+        %tmp.158 = aputv %tmp.157 2 %tmp.156;
+        %tmp.159 = "I";
+        %tmp.160 = dup %tmp.158;
+        %tmp.161 = aputv %tmp.160 3 %tmp.159;
+        %tmp.162 = dup %tmp.145;
+        %tmp.163 = aputv %tmp.162 8 %tmp.161;
+        %tmp.164 = newa 4;
+        %tmp.165 = "Seconds";
+        %tmp.166 = dup %tmp.164;
+        %tmp.167 = aputv %tmp.166 0 %tmp.165;
+        symbol [ Rez %tmp.169 44 24 27 ];
+        %tmp.169 = getv ? :Rez;
+        symbol [ Strings %tmp.170 44 28 35 ];
+        %tmp.170 = getv %tmp.169 :Strings;
+        symbol [ Seconds %tmp.171 44 36 43 ];
+        %tmp.171 = getv %tmp.170 :Seconds;
+        %tmp.172 = dup %tmp.167;
+        %tmp.173 = aputv %tmp.172 1 %tmp.171;
+        %tmp.174 = 2;
+        %tmp.175 = dup %tmp.173;
+        %tmp.176 = aputv %tmp.175 2 %tmp.174;
+        %tmp.177 = "J";
         %tmp.178 = dup %tmp.176;
-        %tmp.179 = aputv %tmp.178 2 %tmp.177;
-        %tmp.180 = dup %tmp.166;
-        %tmp.181 = aputv %tmp.180 11 %tmp.179;
-        %tmp.182 = newa 3;
-        %tmp.183 = "Zone";
+        %tmp.179 = aputv %tmp.178 3 %tmp.177;
+        %tmp.180 = dup %tmp.163;
+        %tmp.181 = aputv %tmp.180 9 %tmp.179;
+        %tmp.182 = newa 4;
+        %tmp.183 = "Eco";
         %tmp.184 = dup %tmp.182;
         %tmp.185 = aputv %tmp.184 0 %tmp.183;
-        symbol [ Rez %tmp.187 34 21 24 ];
+        symbol [ Rez %tmp.187 45 20 23 ];
         %tmp.187 = getv ? :Rez;
-        symbol [ Strings %tmp.188 34 25 32 ];
+        symbol [ Strings %tmp.188 45 24 31 ];
         %tmp.188 = getv %tmp.187 :Strings;
-        symbol [ Zone %tmp.189 34 33 37 ];
-        %tmp.189 = getv %tmp.188 :Zone;
+        symbol [ Eco %tmp.189 45 32 35 ];
+        %tmp.189 = getv %tmp.188 :Eco;
         %tmp.190 = dup %tmp.185;
         %tmp.191 = aputv %tmp.190 1 %tmp.189;
-        %tmp.192 = 11;
+        %tmp.192 = 10;
         %tmp.193 = dup %tmp.191;
         %tmp.194 = aputv %tmp.193 2 %tmp.192;
-        %tmp.195 = dup %tmp.181;
-        %tmp.196 = aputv %tmp.195 12 %tmp.194;
-        %tmp.197 = newa 3;
-        %tmp.198 = "Zero";
-        %tmp.199 = dup %tmp.197;
-        %tmp.200 = aputv %tmp.199 0 %tmp.198;
-        symbol [ Rez %tmp.202 35 21 24 ];
-        %tmp.202 = getv ? :Rez;
-        symbol [ Strings %tmp.203 35 25 32 ];
-        %tmp.203 = getv %tmp.202 :Strings;
-        symbol [ Zero %tmp.204 35 33 37 ];
-        %tmp.204 = getv %tmp.203 :Zero;
-        %tmp.205 = dup %tmp.200;
-        %tmp.206 = aputv %tmp.205 1 %tmp.204;
-        %tmp.207 = 4;
-        %tmp.208 = dup %tmp.206;
-        %tmp.209 = aputv %tmp.208 2 %tmp.207;
-        %tmp.210 = dup %tmp.196;
-        %tmp.211 = aputv %tmp.210 13 %tmp.209;
-        %tmp.212 = newa 3;
-        %tmp.213 = "Theme";
+        %tmp.195 = "K";
+        %tmp.196 = dup %tmp.194;
+        %tmp.197 = aputv %tmp.196 3 %tmp.195;
+        %tmp.198 = dup %tmp.181;
+        %tmp.199 = aputv %tmp.198 10 %tmp.197;
+        %tmp.200 = newa 4;
+        %tmp.201 = "Hours";
+        %tmp.202 = dup %tmp.200;
+        %tmp.203 = aputv %tmp.202 0 %tmp.201;
+        symbol [ Rez %tmp.205 46 22 25 ];
+        %tmp.205 = getv ? :Rez;
+        symbol [ Strings %tmp.206 46 26 33 ];
+        %tmp.206 = getv %tmp.205 :Strings;
+        symbol [ Hours %tmp.207 46 34 39 ];
+        %tmp.207 = getv %tmp.206 :Hours;
+        %tmp.208 = dup %tmp.203;
+        %tmp.209 = aputv %tmp.208 1 %tmp.207;
+        %tmp.210 = 3;
+        %tmp.211 = dup %tmp.209;
+        %tmp.212 = aputv %tmp.211 2 %tmp.210;
+        %tmp.213 = "m";
         %tmp.214 = dup %tmp.212;
-        %tmp.215 = aputv %tmp.214 0 %tmp.213;
-        symbol [ Rez %tmp.217 36 22 25 ];
-        %tmp.217 = getv ? :Rez;
-        symbol [ Strings %tmp.218 36 26 33 ];
-        %tmp.218 = getv %tmp.217 :Strings;
-        symbol [ Theme %tmp.219 36 34 39 ];
-        %tmp.219 = getv %tmp.218 :Theme;
-        %tmp.220 = dup %tmp.215;
-        %tmp.221 = aputv %tmp.220 1 %tmp.219;
-        %tmp.222 = 5;
-        %tmp.223 = dup %tmp.221;
-        %tmp.224 = aputv %tmp.223 2 %tmp.222;
-        %tmp.225 = dup %tmp.211;
-        %tmp.226 = aputv %tmp.225 14 %tmp.224;
-        %tmp.227 = newa 3;
-        %tmp.228 = "CircleTheme";
+        %tmp.215 = aputv %tmp.214 3 %tmp.213;
+        %tmp.216 = dup %tmp.199;
+        %tmp.217 = aputv %tmp.216 11 %tmp.215;
+        %tmp.218 = newa 4;
+        %tmp.219 = "Zone";
+        %tmp.220 = dup %tmp.218;
+        %tmp.221 = aputv %tmp.220 0 %tmp.219;
+        symbol [ Rez %tmp.223 47 21 24 ];
+        %tmp.223 = getv ? :Rez;
+        symbol [ Strings %tmp.224 47 25 32 ];
+        %tmp.224 = getv %tmp.223 :Strings;
+        symbol [ Zone %tmp.225 47 33 37 ];
+        %tmp.225 = getv %tmp.224 :Zone;
+        %tmp.226 = dup %tmp.221;
+        %tmp.227 = aputv %tmp.226 1 %tmp.225;
+        %tmp.228 = 11;
         %tmp.229 = dup %tmp.227;
-        %tmp.230 = aputv %tmp.229 0 %tmp.228;
-        symbol [ Rez %tmp.232 37 28 31 ];
-        %tmp.232 = getv ? :Rez;
-        symbol [ Strings %tmp.233 37 32 39 ];
-        %tmp.233 = getv %tmp.232 :Strings;
-        symbol [ CircleTheme %tmp.234 37 40 51 ];
-        %tmp.234 = getv %tmp.233 :CircleTheme;
-        %tmp.235 = dup %tmp.230;
-        %tmp.236 = aputv %tmp.235 1 %tmp.234;
-        %tmp.237 = 6;
+        %tmp.230 = aputv %tmp.229 2 %tmp.228;
+        %tmp.231 = "@";
+        %tmp.232 = dup %tmp.230;
+        %tmp.233 = aputv %tmp.232 3 %tmp.231;
+        %tmp.234 = dup %tmp.217;
+        %tmp.235 = aputv %tmp.234 12 %tmp.233;
+        %tmp.236 = newa 4;
+        %tmp.237 = "Zero";
         %tmp.238 = dup %tmp.236;
-        %tmp.239 = aputv %tmp.238 2 %tmp.237;
-        %tmp.240 = dup %tmp.226;
-        %tmp.241 = aputv %tmp.240 15 %tmp.239;
-        %tmp.242 = newa 3;
-        %tmp.243 = "Thick";
-        %tmp.244 = dup %tmp.242;
-        %tmp.245 = aputv %tmp.244 0 %tmp.243;
-        symbol [ Rez %tmp.247 38 22 25 ];
-        %tmp.247 = getv ? :Rez;
-        symbol [ Strings %tmp.248 38 26 33 ];
-        %tmp.248 = getv %tmp.247 :Strings;
-        symbol [ Thick %tmp.249 38 34 39 ];
-        %tmp.249 = getv %tmp.248 :Thick;
-        %tmp.250 = dup %tmp.245;
-        %tmp.251 = aputv %tmp.250 1 %tmp.249;
-        %tmp.252 = 7;
-        %tmp.253 = dup %tmp.251;
-        %tmp.254 = aputv %tmp.253 2 %tmp.252;
-        %tmp.255 = dup %tmp.241;
-        %tmp.256 = aputv %tmp.255 16 %tmp.254;
-        %tmp.257 = newa 3;
-        %tmp.258 = "Ghost";
-        %tmp.259 = dup %tmp.257;
-        %tmp.260 = aputv %tmp.259 0 %tmp.258;
-        symbol [ Rez %tmp.262 39 22 25 ];
-        %tmp.262 = getv ? :Rez;
-        symbol [ Strings %tmp.263 39 26 33 ];
-        %tmp.263 = getv %tmp.262 :Strings;
-        symbol [ Ghost %tmp.264 39 34 39 ];
-        %tmp.264 = getv %tmp.263 :Ghost;
-        %tmp.265 = dup %tmp.260;
-        %tmp.266 = aputv %tmp.265 1 %tmp.264;
-        %tmp.267 = 4;
+        %tmp.239 = aputv %tmp.238 0 %tmp.237;
+        symbol [ Rez %tmp.241 48 21 24 ];
+        %tmp.241 = getv ? :Rez;
+        symbol [ Strings %tmp.242 48 25 32 ];
+        %tmp.242 = getv %tmp.241 :Strings;
+        symbol [ Zero %tmp.243 48 33 37 ];
+        %tmp.243 = getv %tmp.242 :Zero;
+        %tmp.244 = dup %tmp.239;
+        %tmp.245 = aputv %tmp.244 1 %tmp.243;
+        %tmp.246 = 4;
+        %tmp.247 = dup %tmp.245;
+        %tmp.248 = aputv %tmp.247 2 %tmp.246;
+        %tmp.249 = "09";
+        %tmp.250 = dup %tmp.248;
+        %tmp.251 = aputv %tmp.250 3 %tmp.249;
+        %tmp.252 = dup %tmp.235;
+        %tmp.253 = aputv %tmp.252 13 %tmp.251;
+        %tmp.254 = newa 4;
+        %tmp.255 = "Theme";
+        %tmp.256 = dup %tmp.254;
+        %tmp.257 = aputv %tmp.256 0 %tmp.255;
+        symbol [ Rez %tmp.259 49 22 25 ];
+        %tmp.259 = getv ? :Rez;
+        symbol [ Strings %tmp.260 49 26 33 ];
+        %tmp.260 = getv %tmp.259 :Strings;
+        symbol [ Theme %tmp.261 49 34 39 ];
+        %tmp.261 = getv %tmp.260 :Theme;
+        %tmp.262 = dup %tmp.257;
+        %tmp.263 = aputv %tmp.262 1 %tmp.261;
+        %tmp.264 = 5;
+        %tmp.265 = dup %tmp.263;
+        %tmp.266 = aputv %tmp.265 2 %tmp.264;
+        %tmp.267 = "M";
         %tmp.268 = dup %tmp.266;
-        %tmp.269 = aputv %tmp.268 2 %tmp.267;
-        %tmp.270 = dup %tmp.256;
-        %tmp.271 = aputv %tmp.270 17 %tmp.269;
-        %tmp.272 = newa 3;
-        %tmp.273 = "Lines";
+        %tmp.269 = aputv %tmp.268 3 %tmp.267;
+        %tmp.270 = dup %tmp.253;
+        %tmp.271 = aputv %tmp.270 14 %tmp.269;
+        %tmp.272 = newa 4;
+        %tmp.273 = "CircleTheme";
         %tmp.274 = dup %tmp.272;
         %tmp.275 = aputv %tmp.274 0 %tmp.273;
-        symbol [ Rez %tmp.277 40 22 25 ];
+        symbol [ Rez %tmp.277 50 28 31 ];
         %tmp.277 = getv ? :Rez;
-        symbol [ Strings %tmp.278 40 26 33 ];
+        symbol [ Strings %tmp.278 50 32 39 ];
         %tmp.278 = getv %tmp.277 :Strings;
-        symbol [ Lines %tmp.279 40 34 39 ];
-        %tmp.279 = getv %tmp.278 :Lines;
+        symbol [ CircleTheme %tmp.279 50 40 51 ];
+        %tmp.279 = getv %tmp.278 :CircleTheme;
         %tmp.280 = dup %tmp.275;
         %tmp.281 = aputv %tmp.280 1 %tmp.279;
-        %tmp.282 = 4;
+        %tmp.282 = 6;
         %tmp.283 = dup %tmp.281;
         %tmp.284 = aputv %tmp.283 2 %tmp.282;
-        %tmp.285 = dup %tmp.271;
-        %tmp.286 = aputv %tmp.285 18 %tmp.284;
-        %tmp.287 = newa 3;
-        %tmp.288 = "Details";
-        %tmp.289 = dup %tmp.287;
-        %tmp.290 = aputv %tmp.289 0 %tmp.288;
-        symbol [ Rez %tmp.292 41 24 27 ];
-        %tmp.292 = getv ? :Rez;
-        symbol [ Strings %tmp.293 41 28 35 ];
-        %tmp.293 = getv %tmp.292 :Strings;
-        symbol [ Details %tmp.294 41 36 43 ];
-        %tmp.294 = getv %tmp.293 :Details;
-        %tmp.295 = dup %tmp.290;
-        %tmp.296 = aputv %tmp.295 1 %tmp.294;
-        %tmp.297 = 4;
-        %tmp.298 = dup %tmp.296;
-        %tmp.299 = aputv %tmp.298 2 %tmp.297;
-        %tmp.300 = dup %tmp.286;
-        %tmp.301 = aputv %tmp.300 19 %tmp.299;
-        %tmp.302 = newa 3;
-        %tmp.303 = "Labels";
+        %tmp.285 = "N";
+        %tmp.286 = dup %tmp.284;
+        %tmp.287 = aputv %tmp.286 3 %tmp.285;
+        %tmp.288 = dup %tmp.271;
+        %tmp.289 = aputv %tmp.288 15 %tmp.287;
+        %tmp.290 = newa 4;
+        %tmp.291 = "Thick";
+        %tmp.292 = dup %tmp.290;
+        %tmp.293 = aputv %tmp.292 0 %tmp.291;
+        symbol [ Rez %tmp.295 51 22 25 ];
+        %tmp.295 = getv ? :Rez;
+        symbol [ Strings %tmp.296 51 26 33 ];
+        %tmp.296 = getv %tmp.295 :Strings;
+        symbol [ Thick %tmp.297 51 34 39 ];
+        %tmp.297 = getv %tmp.296 :Thick;
+        %tmp.298 = dup %tmp.293;
+        %tmp.299 = aputv %tmp.298 1 %tmp.297;
+        %tmp.300 = 7;
+        %tmp.301 = dup %tmp.299;
+        %tmp.302 = aputv %tmp.301 2 %tmp.300;
+        %tmp.303 = "O";
         %tmp.304 = dup %tmp.302;
-        %tmp.305 = aputv %tmp.304 0 %tmp.303;
-        symbol [ Rez %tmp.307 42 23 26 ];
-        %tmp.307 = getv ? :Rez;
-        symbol [ Strings %tmp.308 42 27 34 ];
-        %tmp.308 = getv %tmp.307 :Strings;
-        symbol [ Labels %tmp.309 42 35 41 ];
-        %tmp.309 = getv %tmp.308 :Labels;
-        %tmp.310 = dup %tmp.305;
-        %tmp.311 = aputv %tmp.310 1 %tmp.309;
-        %tmp.312 = 12;
-        %tmp.313 = dup %tmp.311;
-        %tmp.314 = aputv %tmp.313 2 %tmp.312;
-        %tmp.315 = dup %tmp.301;
-        %tmp.316 = aputv %tmp.315 20 %tmp.314;
-        %tmp.317 = newa 3;
-        %tmp.318 = "Lang";
+        %tmp.305 = aputv %tmp.304 3 %tmp.303;
+        %tmp.306 = dup %tmp.289;
+        %tmp.307 = aputv %tmp.306 16 %tmp.305;
+        %tmp.308 = newa 4;
+        %tmp.309 = "Ghost";
+        %tmp.310 = dup %tmp.308;
+        %tmp.311 = aputv %tmp.310 0 %tmp.309;
+        symbol [ Rez %tmp.313 52 22 25 ];
+        %tmp.313 = getv ? :Rez;
+        symbol [ Strings %tmp.314 52 26 33 ];
+        %tmp.314 = getv %tmp.313 :Strings;
+        symbol [ Ghost %tmp.315 52 34 39 ];
+        %tmp.315 = getv %tmp.314 :Ghost;
+        %tmp.316 = dup %tmp.311;
+        %tmp.317 = aputv %tmp.316 1 %tmp.315;
+        %tmp.318 = 4;
         %tmp.319 = dup %tmp.317;
-        %tmp.320 = aputv %tmp.319 0 %tmp.318;
-        symbol [ Rez %tmp.322 43 21 24 ];
-        %tmp.322 = getv ? :Rez;
-        symbol [ Strings %tmp.323 43 25 32 ];
-        %tmp.323 = getv %tmp.322 :Strings;
-        symbol [ Lang %tmp.324 43 33 37 ];
-        %tmp.324 = getv %tmp.323 :Lang;
-        %tmp.325 = dup %tmp.320;
-        %tmp.326 = aputv %tmp.325 1 %tmp.324;
-        %tmp.327 = 8;
+        %tmp.320 = aputv %tmp.319 2 %tmp.318;
+        %tmp.321 = "P";
+        %tmp.322 = dup %tmp.320;
+        %tmp.323 = aputv %tmp.322 3 %tmp.321;
+        %tmp.324 = dup %tmp.307;
+        %tmp.325 = aputv %tmp.324 17 %tmp.323;
+        %tmp.326 = newa 4;
+        %tmp.327 = "Lines";
         %tmp.328 = dup %tmp.326;
-        %tmp.329 = aputv %tmp.328 2 %tmp.327;
-        %tmp.330 = dup %tmp.316;
-        %tmp.331 = aputv %tmp.330 21 %tmp.329;
-        ret %tmp.331;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_20_19_45_4_stop:
+        %tmp.329 = aputv %tmp.328 0 %tmp.327;
+        symbol [ Rez %tmp.331 53 22 25 ];
+        %tmp.331 = getv ? :Rez;
+        symbol [ Strings %tmp.332 53 26 33 ];
+        %tmp.332 = getv %tmp.331 :Strings;
+        symbol [ Lines %tmp.333 53 34 39 ];
+        %tmp.333 = getv %tmp.332 :Lines;
+        %tmp.334 = dup %tmp.329;
+        %tmp.335 = aputv %tmp.334 1 %tmp.333;
+        %tmp.336 = 4;
+        %tmp.337 = dup %tmp.335;
+        %tmp.338 = aputv %tmp.337 2 %tmp.336;
+        %tmp.339 = "Q";
+        %tmp.340 = dup %tmp.338;
+        %tmp.341 = aputv %tmp.340 3 %tmp.339;
+        %tmp.342 = dup %tmp.325;
+        %tmp.343 = aputv %tmp.342 18 %tmp.341;
+        %tmp.344 = newa 4;
+        %tmp.345 = "Details";
+        %tmp.346 = dup %tmp.344;
+        %tmp.347 = aputv %tmp.346 0 %tmp.345;
+        symbol [ Rez %tmp.349 54 24 27 ];
+        %tmp.349 = getv ? :Rez;
+        symbol [ Strings %tmp.350 54 28 35 ];
+        %tmp.350 = getv %tmp.349 :Strings;
+        symbol [ Details %tmp.351 54 36 43 ];
+        %tmp.351 = getv %tmp.350 :Details;
+        %tmp.352 = dup %tmp.347;
+        %tmp.353 = aputv %tmp.352 1 %tmp.351;
+        %tmp.354 = 4;
+        %tmp.355 = dup %tmp.353;
+        %tmp.356 = aputv %tmp.355 2 %tmp.354;
+        %tmp.357 = "R";
+        %tmp.358 = dup %tmp.356;
+        %tmp.359 = aputv %tmp.358 3 %tmp.357;
+        %tmp.360 = dup %tmp.343;
+        %tmp.361 = aputv %tmp.360 19 %tmp.359;
+        %tmp.362 = newa 4;
+        %tmp.363 = "Labels";
+        %tmp.364 = dup %tmp.362;
+        %tmp.365 = aputv %tmp.364 0 %tmp.363;
+        symbol [ Rez %tmp.367 55 23 26 ];
+        %tmp.367 = getv ? :Rez;
+        symbol [ Strings %tmp.368 55 27 34 ];
+        %tmp.368 = getv %tmp.367 :Strings;
+        symbol [ Labels %tmp.369 55 35 41 ];
+        %tmp.369 = getv %tmp.368 :Labels;
+        %tmp.370 = dup %tmp.365;
+        %tmp.371 = aputv %tmp.370 1 %tmp.369;
+        %tmp.372 = 12;
+        %tmp.373 = dup %tmp.371;
+        %tmp.374 = aputv %tmp.373 2 %tmp.372;
+        %tmp.375 = "S";
+        %tmp.376 = dup %tmp.374;
+        %tmp.377 = aputv %tmp.376 3 %tmp.375;
+        %tmp.378 = dup %tmp.361;
+        %tmp.379 = aputv %tmp.378 20 %tmp.377;
+        %tmp.380 = newa 4;
+        %tmp.381 = "Lang";
+        %tmp.382 = dup %tmp.380;
+        %tmp.383 = aputv %tmp.382 0 %tmp.381;
+        symbol [ Rez %tmp.385 56 21 24 ];
+        %tmp.385 = getv ? :Rez;
+        symbol [ Strings %tmp.386 56 25 32 ];
+        %tmp.386 = getv %tmp.385 :Strings;
+        symbol [ Lang %tmp.387 56 33 37 ];
+        %tmp.387 = getv %tmp.386 :Lang;
+        %tmp.388 = dup %tmp.383;
+        %tmp.389 = aputv %tmp.388 1 %tmp.387;
+        %tmp.390 = 8;
+        %tmp.391 = dup %tmp.389;
+        %tmp.392 = aputv %tmp.391 2 %tmp.390;
+        %tmp.393 = "T";
+        %tmp.394 = dup %tmp.392;
+        %tmp.395 = aputv %tmp.394 3 %tmp.393;
+        %tmp.396 = dup %tmp.379;
+        %tmp.397 = aputv %tmp.396 21 %tmp.395;
+        ret %tmp.397;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_33_19_58_4_stop:
     }
-    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 47; @symbol_functiondef = [options,47,13,20]; @symbol_param<0> = [group,47,21,26]; ]
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 60; @symbol_functiondef = [options,60,13,20]; @symbol_param<0> = [group,60,21,26]; ]
     function options(group) {
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_47_28_102_4_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 48 8 ]
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_48_8_100_8_if_stmt:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_60_28_115_4_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 61 8 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_61_8_113_8_if_stmt:
         %tmp.1 = lgetv %group;
-        symbol [ group %tmp.1 48 12 17 ];
+        symbol [ group %tmp.1 61 12 17 ];
         %tmp.2 = 0;
         %tmp.3 = eq %tmp.1 %tmp.2;
-        bf %tmp.3 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_48_8_100_8_if_false;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_48_8_100_8_if_true:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_48_24_67_8_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 49 12 ]
+        bf %tmp.3 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_61_8_113_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_61_8_113_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_61_24_80_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 62 12 ]
         %tmp.4 = newa 62;
-        symbol [ Rez %tmp.6 50 16 19 ];
+        symbol [ Rez %tmp.6 63 16 19 ];
         %tmp.6 = getv ? :Rez;
-        symbol [ Strings %tmp.7 50 20 27 ];
+        symbol [ Strings %tmp.7 63 20 27 ];
         %tmp.7 = getv %tmp.6 :Strings;
-        symbol [ F0 %tmp.8 50 28 30 ];
+        symbol [ F0 %tmp.8 63 28 30 ];
         %tmp.8 = getv %tmp.7 :F0;
         %tmp.9 = dup %tmp.4;
         %tmp.10 = aputv %tmp.9 0 %tmp.8;
-        symbol [ Rez %tmp.12 50 32 35 ];
+        symbol [ Rez %tmp.12 63 32 35 ];
         %tmp.12 = getv ? :Rez;
-        symbol [ Strings %tmp.13 50 36 43 ];
+        symbol [ Strings %tmp.13 63 36 43 ];
         %tmp.13 = getv %tmp.12 :Strings;
-        symbol [ F1 %tmp.14 50 44 46 ];
+        symbol [ F1 %tmp.14 63 44 46 ];
         %tmp.14 = getv %tmp.13 :F1;
         %tmp.15 = dup %tmp.10;
         %tmp.16 = aputv %tmp.15 1 %tmp.14;
-        symbol [ Rez %tmp.18 50 48 51 ];
+        symbol [ Rez %tmp.18 63 48 51 ];
         %tmp.18 = getv ? :Rez;
-        symbol [ Strings %tmp.19 50 52 59 ];
+        symbol [ Strings %tmp.19 63 52 59 ];
         %tmp.19 = getv %tmp.18 :Strings;
-        symbol [ F2 %tmp.20 50 60 62 ];
+        symbol [ F2 %tmp.20 63 60 62 ];
         %tmp.20 = getv %tmp.19 :F2;
         %tmp.21 = dup %tmp.16;
         %tmp.22 = aputv %tmp.21 2 %tmp.20;
-        symbol [ Rez %tmp.24 50 64 67 ];
+        symbol [ Rez %tmp.24 63 64 67 ];
         %tmp.24 = getv ? :Rez;
-        symbol [ Strings %tmp.25 50 68 75 ];
+        symbol [ Strings %tmp.25 63 68 75 ];
         %tmp.25 = getv %tmp.24 :Strings;
-        symbol [ F3 %tmp.26 50 76 78 ];
+        symbol [ F3 %tmp.26 63 76 78 ];
         %tmp.26 = getv %tmp.25 :F3;
         %tmp.27 = dup %tmp.22;
         %tmp.28 = aputv %tmp.27 3 %tmp.26;
-        symbol [ Rez %tmp.30 51 16 19 ];
+        symbol [ Rez %tmp.30 64 16 19 ];
         %tmp.30 = getv ? :Rez;
-        symbol [ Strings %tmp.31 51 20 27 ];
+        symbol [ Strings %tmp.31 64 20 27 ];
         %tmp.31 = getv %tmp.30 :Strings;
-        symbol [ F4 %tmp.32 51 28 30 ];
+        symbol [ F4 %tmp.32 64 28 30 ];
         %tmp.32 = getv %tmp.31 :F4;
         %tmp.33 = dup %tmp.28;
         %tmp.34 = aputv %tmp.33 4 %tmp.32;
-        symbol [ Rez %tmp.36 51 32 35 ];
+        symbol [ Rez %tmp.36 64 32 35 ];
         %tmp.36 = getv ? :Rez;
-        symbol [ Strings %tmp.37 51 36 43 ];
+        symbol [ Strings %tmp.37 64 36 43 ];
         %tmp.37 = getv %tmp.36 :Strings;
-        symbol [ F5 %tmp.38 51 44 46 ];
+        symbol [ F5 %tmp.38 64 44 46 ];
         %tmp.38 = getv %tmp.37 :F5;
         %tmp.39 = dup %tmp.34;
         %tmp.40 = aputv %tmp.39 5 %tmp.38;
-        symbol [ Rez %tmp.42 51 48 51 ];
+        symbol [ Rez %tmp.42 64 48 51 ];
         %tmp.42 = getv ? :Rez;
-        symbol [ Strings %tmp.43 51 52 59 ];
+        symbol [ Strings %tmp.43 64 52 59 ];
         %tmp.43 = getv %tmp.42 :Strings;
-        symbol [ F6 %tmp.44 51 60 62 ];
+        symbol [ F6 %tmp.44 64 60 62 ];
         %tmp.44 = getv %tmp.43 :F6;
         %tmp.45 = dup %tmp.40;
         %tmp.46 = aputv %tmp.45 6 %tmp.44;
-        symbol [ Rez %tmp.48 51 64 67 ];
+        symbol [ Rez %tmp.48 64 64 67 ];
         %tmp.48 = getv ? :Rez;
-        symbol [ Strings %tmp.49 51 68 75 ];
+        symbol [ Strings %tmp.49 64 68 75 ];
         %tmp.49 = getv %tmp.48 :Strings;
-        symbol [ F7 %tmp.50 51 76 78 ];
+        symbol [ F7 %tmp.50 64 76 78 ];
         %tmp.50 = getv %tmp.49 :F7;
         %tmp.51 = dup %tmp.46;
         %tmp.52 = aputv %tmp.51 7 %tmp.50;
-        symbol [ Rez %tmp.54 52 16 19 ];
+        symbol [ Rez %tmp.54 65 16 19 ];
         %tmp.54 = getv ? :Rez;
-        symbol [ Strings %tmp.55 52 20 27 ];
+        symbol [ Strings %tmp.55 65 20 27 ];
         %tmp.55 = getv %tmp.54 :Strings;
-        symbol [ F8 %tmp.56 52 28 30 ];
+        symbol [ F8 %tmp.56 65 28 30 ];
         %tmp.56 = getv %tmp.55 :F8;
         %tmp.57 = dup %tmp.52;
         %tmp.58 = aputv %tmp.57 8 %tmp.56;
-        symbol [ Rez %tmp.60 52 32 35 ];
+        symbol [ Rez %tmp.60 65 32 35 ];
         %tmp.60 = getv ? :Rez;
-        symbol [ Strings %tmp.61 52 36 43 ];
+        symbol [ Strings %tmp.61 65 36 43 ];
         %tmp.61 = getv %tmp.60 :Strings;
-        symbol [ F9 %tmp.62 52 44 46 ];
+        symbol [ F9 %tmp.62 65 44 46 ];
         %tmp.62 = getv %tmp.61 :F9;
         %tmp.63 = dup %tmp.58;
         %tmp.64 = aputv %tmp.63 9 %tmp.62;
-        symbol [ Rez %tmp.66 52 48 51 ];
+        symbol [ Rez %tmp.66 65 48 51 ];
         %tmp.66 = getv ? :Rez;
-        symbol [ Strings %tmp.67 52 52 59 ];
+        symbol [ Strings %tmp.67 65 52 59 ];
         %tmp.67 = getv %tmp.66 :Strings;
-        symbol [ F10 %tmp.68 52 60 63 ];
+        symbol [ F10 %tmp.68 65 60 63 ];
         %tmp.68 = getv %tmp.67 :F10;
         %tmp.69 = dup %tmp.64;
         %tmp.70 = aputv %tmp.69 10 %tmp.68;
-        symbol [ Rez %tmp.72 52 65 68 ];
+        symbol [ Rez %tmp.72 65 65 68 ];
         %tmp.72 = getv ? :Rez;
-        symbol [ Strings %tmp.73 52 69 76 ];
+        symbol [ Strings %tmp.73 65 69 76 ];
         %tmp.73 = getv %tmp.72 :Strings;
-        symbol [ F11 %tmp.74 52 77 80 ];
+        symbol [ F11 %tmp.74 65 77 80 ];
         %tmp.74 = getv %tmp.73 :F11;
         %tmp.75 = dup %tmp.70;
         %tmp.76 = aputv %tmp.75 11 %tmp.74;
-        symbol [ Rez %tmp.78 53 16 19 ];
+        symbol [ Rez %tmp.78 66 16 19 ];
         %tmp.78 = getv ? :Rez;
-        symbol [ Strings %tmp.79 53 20 27 ];
+        symbol [ Strings %tmp.79 66 20 27 ];
         %tmp.79 = getv %tmp.78 :Strings;
-        symbol [ F12 %tmp.80 53 28 31 ];
+        symbol [ F12 %tmp.80 66 28 31 ];
         %tmp.80 = getv %tmp.79 :F12;
         %tmp.81 = dup %tmp.76;
         %tmp.82 = aputv %tmp.81 12 %tmp.80;
-        symbol [ Rez %tmp.84 53 33 36 ];
+        symbol [ Rez %tmp.84 66 33 36 ];
         %tmp.84 = getv ? :Rez;
-        symbol [ Strings %tmp.85 53 37 44 ];
+        symbol [ Strings %tmp.85 66 37 44 ];
         %tmp.85 = getv %tmp.84 :Strings;
-        symbol [ F13 %tmp.86 53 45 48 ];
+        symbol [ F13 %tmp.86 66 45 48 ];
         %tmp.86 = getv %tmp.85 :F13;
         %tmp.87 = dup %tmp.82;
         %tmp.88 = aputv %tmp.87 13 %tmp.86;
-        symbol [ Rez %tmp.90 53 50 53 ];
+        symbol [ Rez %tmp.90 66 50 53 ];
         %tmp.90 = getv ? :Rez;
-        symbol [ Strings %tmp.91 53 54 61 ];
+        symbol [ Strings %tmp.91 66 54 61 ];
         %tmp.91 = getv %tmp.90 :Strings;
-        symbol [ F14 %tmp.92 53 62 65 ];
+        symbol [ F14 %tmp.92 66 62 65 ];
         %tmp.92 = getv %tmp.91 :F14;
         %tmp.93 = dup %tmp.88;
         %tmp.94 = aputv %tmp.93 14 %tmp.92;
-        symbol [ Rez %tmp.96 53 67 70 ];
+        symbol [ Rez %tmp.96 66 67 70 ];
         %tmp.96 = getv ? :Rez;
-        symbol [ Strings %tmp.97 53 71 78 ];
+        symbol [ Strings %tmp.97 66 71 78 ];
         %tmp.97 = getv %tmp.96 :Strings;
-        symbol [ F15 %tmp.98 53 79 82 ];
+        symbol [ F15 %tmp.98 66 79 82 ];
         %tmp.98 = getv %tmp.97 :F15;
         %tmp.99 = dup %tmp.94;
         %tmp.100 = aputv %tmp.99 15 %tmp.98;
-        symbol [ Rez %tmp.102 54 16 19 ];
+        symbol [ Rez %tmp.102 67 16 19 ];
         %tmp.102 = getv ? :Rez;
-        symbol [ Strings %tmp.103 54 20 27 ];
+        symbol [ Strings %tmp.103 67 20 27 ];
         %tmp.103 = getv %tmp.102 :Strings;
-        symbol [ F16 %tmp.104 54 28 31 ];
+        symbol [ F16 %tmp.104 67 28 31 ];
         %tmp.104 = getv %tmp.103 :F16;
         %tmp.105 = dup %tmp.100;
         %tmp.106 = aputv %tmp.105 16 %tmp.104;
-        symbol [ Rez %tmp.108 54 33 36 ];
+        symbol [ Rez %tmp.108 67 33 36 ];
         %tmp.108 = getv ? :Rez;
-        symbol [ Strings %tmp.109 54 37 44 ];
+        symbol [ Strings %tmp.109 67 37 44 ];
         %tmp.109 = getv %tmp.108 :Strings;
-        symbol [ F17 %tmp.110 54 45 48 ];
+        symbol [ F17 %tmp.110 67 45 48 ];
         %tmp.110 = getv %tmp.109 :F17;
         %tmp.111 = dup %tmp.106;
         %tmp.112 = aputv %tmp.111 17 %tmp.110;
-        symbol [ Rez %tmp.114 54 50 53 ];
+        symbol [ Rez %tmp.114 67 50 53 ];
         %tmp.114 = getv ? :Rez;
-        symbol [ Strings %tmp.115 54 54 61 ];
+        symbol [ Strings %tmp.115 67 54 61 ];
         %tmp.115 = getv %tmp.114 :Strings;
-        symbol [ F18 %tmp.116 54 62 65 ];
+        symbol [ F18 %tmp.116 67 62 65 ];
         %tmp.116 = getv %tmp.115 :F18;
         %tmp.117 = dup %tmp.112;
         %tmp.118 = aputv %tmp.117 18 %tmp.116;
-        symbol [ Rez %tmp.120 54 67 70 ];
+        symbol [ Rez %tmp.120 67 67 70 ];
         %tmp.120 = getv ? :Rez;
-        symbol [ Strings %tmp.121 54 71 78 ];
+        symbol [ Strings %tmp.121 67 71 78 ];
         %tmp.121 = getv %tmp.120 :Strings;
-        symbol [ F19 %tmp.122 54 79 82 ];
+        symbol [ F19 %tmp.122 67 79 82 ];
         %tmp.122 = getv %tmp.121 :F19;
         %tmp.123 = dup %tmp.118;
         %tmp.124 = aputv %tmp.123 19 %tmp.122;
-        symbol [ Rez %tmp.126 55 16 19 ];
+        symbol [ Rez %tmp.126 68 16 19 ];
         %tmp.126 = getv ? :Rez;
-        symbol [ Strings %tmp.127 55 20 27 ];
+        symbol [ Strings %tmp.127 68 20 27 ];
         %tmp.127 = getv %tmp.126 :Strings;
-        symbol [ F20 %tmp.128 55 28 31 ];
+        symbol [ F20 %tmp.128 68 28 31 ];
         %tmp.128 = getv %tmp.127 :F20;
         %tmp.129 = dup %tmp.124;
         %tmp.130 = aputv %tmp.129 20 %tmp.128;
-        symbol [ Rez %tmp.132 55 33 36 ];
+        symbol [ Rez %tmp.132 68 33 36 ];
         %tmp.132 = getv ? :Rez;
-        symbol [ Strings %tmp.133 55 37 44 ];
+        symbol [ Strings %tmp.133 68 37 44 ];
         %tmp.133 = getv %tmp.132 :Strings;
-        symbol [ F21 %tmp.134 55 45 48 ];
+        symbol [ F21 %tmp.134 68 45 48 ];
         %tmp.134 = getv %tmp.133 :F21;
         %tmp.135 = dup %tmp.130;
         %tmp.136 = aputv %tmp.135 21 %tmp.134;
-        symbol [ Rez %tmp.138 55 50 53 ];
+        symbol [ Rez %tmp.138 68 50 53 ];
         %tmp.138 = getv ? :Rez;
-        symbol [ Strings %tmp.139 55 54 61 ];
+        symbol [ Strings %tmp.139 68 54 61 ];
         %tmp.139 = getv %tmp.138 :Strings;
-        symbol [ F22 %tmp.140 55 62 65 ];
+        symbol [ F22 %tmp.140 68 62 65 ];
         %tmp.140 = getv %tmp.139 :F22;
         %tmp.141 = dup %tmp.136;
         %tmp.142 = aputv %tmp.141 22 %tmp.140;
-        symbol [ Rez %tmp.144 55 67 70 ];
+        symbol [ Rez %tmp.144 68 67 70 ];
         %tmp.144 = getv ? :Rez;
-        symbol [ Strings %tmp.145 55 71 78 ];
+        symbol [ Strings %tmp.145 68 71 78 ];
         %tmp.145 = getv %tmp.144 :Strings;
-        symbol [ F23 %tmp.146 55 79 82 ];
+        symbol [ F23 %tmp.146 68 79 82 ];
         %tmp.146 = getv %tmp.145 :F23;
         %tmp.147 = dup %tmp.142;
         %tmp.148 = aputv %tmp.147 23 %tmp.146;
-        symbol [ Rez %tmp.150 56 16 19 ];
+        symbol [ Rez %tmp.150 69 16 19 ];
         %tmp.150 = getv ? :Rez;
-        symbol [ Strings %tmp.151 56 20 27 ];
+        symbol [ Strings %tmp.151 69 20 27 ];
         %tmp.151 = getv %tmp.150 :Strings;
-        symbol [ F24 %tmp.152 56 28 31 ];
+        symbol [ F24 %tmp.152 69 28 31 ];
         %tmp.152 = getv %tmp.151 :F24;
         %tmp.153 = dup %tmp.148;
         %tmp.154 = aputv %tmp.153 24 %tmp.152;
-        symbol [ Rez %tmp.156 56 33 36 ];
+        symbol [ Rez %tmp.156 69 33 36 ];
         %tmp.156 = getv ? :Rez;
-        symbol [ Strings %tmp.157 56 37 44 ];
+        symbol [ Strings %tmp.157 69 37 44 ];
         %tmp.157 = getv %tmp.156 :Strings;
-        symbol [ F25 %tmp.158 56 45 48 ];
+        symbol [ F25 %tmp.158 69 45 48 ];
         %tmp.158 = getv %tmp.157 :F25;
         %tmp.159 = dup %tmp.154;
         %tmp.160 = aputv %tmp.159 25 %tmp.158;
-        symbol [ Rez %tmp.162 56 50 53 ];
+        symbol [ Rez %tmp.162 69 50 53 ];
         %tmp.162 = getv ? :Rez;
-        symbol [ Strings %tmp.163 56 54 61 ];
+        symbol [ Strings %tmp.163 69 54 61 ];
         %tmp.163 = getv %tmp.162 :Strings;
-        symbol [ F26 %tmp.164 56 62 65 ];
+        symbol [ F26 %tmp.164 69 62 65 ];
         %tmp.164 = getv %tmp.163 :F26;
         %tmp.165 = dup %tmp.160;
         %tmp.166 = aputv %tmp.165 26 %tmp.164;
-        symbol [ Rez %tmp.168 56 67 70 ];
+        symbol [ Rez %tmp.168 69 67 70 ];
         %tmp.168 = getv ? :Rez;
-        symbol [ Strings %tmp.169 56 71 78 ];
+        symbol [ Strings %tmp.169 69 71 78 ];
         %tmp.169 = getv %tmp.168 :Strings;
-        symbol [ F27 %tmp.170 56 79 82 ];
+        symbol [ F27 %tmp.170 69 79 82 ];
         %tmp.170 = getv %tmp.169 :F27;
         %tmp.171 = dup %tmp.166;
         %tmp.172 = aputv %tmp.171 27 %tmp.170;
-        symbol [ Rez %tmp.174 57 16 19 ];
+        symbol [ Rez %tmp.174 70 16 19 ];
         %tmp.174 = getv ? :Rez;
-        symbol [ Strings %tmp.175 57 20 27 ];
+        symbol [ Strings %tmp.175 70 20 27 ];
         %tmp.175 = getv %tmp.174 :Strings;
-        symbol [ F28 %tmp.176 57 28 31 ];
+        symbol [ F28 %tmp.176 70 28 31 ];
         %tmp.176 = getv %tmp.175 :F28;
         %tmp.177 = dup %tmp.172;
         %tmp.178 = aputv %tmp.177 28 %tmp.176;
-        symbol [ Rez %tmp.180 57 33 36 ];
+        symbol [ Rez %tmp.180 70 33 36 ];
         %tmp.180 = getv ? :Rez;
-        symbol [ Strings %tmp.181 57 37 44 ];
+        symbol [ Strings %tmp.181 70 37 44 ];
         %tmp.181 = getv %tmp.180 :Strings;
-        symbol [ F29 %tmp.182 57 45 48 ];
+        symbol [ F29 %tmp.182 70 45 48 ];
         %tmp.182 = getv %tmp.181 :F29;
         %tmp.183 = dup %tmp.178;
         %tmp.184 = aputv %tmp.183 29 %tmp.182;
-        symbol [ Rez %tmp.186 57 50 53 ];
+        symbol [ Rez %tmp.186 70 50 53 ];
         %tmp.186 = getv ? :Rez;
-        symbol [ Strings %tmp.187 57 54 61 ];
+        symbol [ Strings %tmp.187 70 54 61 ];
         %tmp.187 = getv %tmp.186 :Strings;
-        symbol [ F30 %tmp.188 57 62 65 ];
+        symbol [ F30 %tmp.188 70 62 65 ];
         %tmp.188 = getv %tmp.187 :F30;
         %tmp.189 = dup %tmp.184;
         %tmp.190 = aputv %tmp.189 30 %tmp.188;
-        symbol [ Rez %tmp.192 57 67 70 ];
+        symbol [ Rez %tmp.192 70 67 70 ];
         %tmp.192 = getv ? :Rez;
-        symbol [ Strings %tmp.193 57 71 78 ];
+        symbol [ Strings %tmp.193 70 71 78 ];
         %tmp.193 = getv %tmp.192 :Strings;
-        symbol [ F31 %tmp.194 57 79 82 ];
+        symbol [ F31 %tmp.194 70 79 82 ];
         %tmp.194 = getv %tmp.193 :F31;
         %tmp.195 = dup %tmp.190;
         %tmp.196 = aputv %tmp.195 31 %tmp.194;
-        symbol [ Rez %tmp.198 58 16 19 ];
+        symbol [ Rez %tmp.198 71 16 19 ];
         %tmp.198 = getv ? :Rez;
-        symbol [ Strings %tmp.199 58 20 27 ];
+        symbol [ Strings %tmp.199 71 20 27 ];
         %tmp.199 = getv %tmp.198 :Strings;
-        symbol [ F32 %tmp.200 58 28 31 ];
+        symbol [ F32 %tmp.200 71 28 31 ];
         %tmp.200 = getv %tmp.199 :F32;
         %tmp.201 = dup %tmp.196;
         %tmp.202 = aputv %tmp.201 32 %tmp.200;
-        symbol [ Rez %tmp.204 58 33 36 ];
+        symbol [ Rez %tmp.204 71 33 36 ];
         %tmp.204 = getv ? :Rez;
-        symbol [ Strings %tmp.205 58 37 44 ];
+        symbol [ Strings %tmp.205 71 37 44 ];
         %tmp.205 = getv %tmp.204 :Strings;
-        symbol [ F33 %tmp.206 58 45 48 ];
+        symbol [ F33 %tmp.206 71 45 48 ];
         %tmp.206 = getv %tmp.205 :F33;
         %tmp.207 = dup %tmp.202;
         %tmp.208 = aputv %tmp.207 33 %tmp.206;
-        symbol [ Rez %tmp.210 58 50 53 ];
+        symbol [ Rez %tmp.210 71 50 53 ];
         %tmp.210 = getv ? :Rez;
-        symbol [ Strings %tmp.211 58 54 61 ];
+        symbol [ Strings %tmp.211 71 54 61 ];
         %tmp.211 = getv %tmp.210 :Strings;
-        symbol [ F34 %tmp.212 58 62 65 ];
+        symbol [ F34 %tmp.212 71 62 65 ];
         %tmp.212 = getv %tmp.211 :F34;
         %tmp.213 = dup %tmp.208;
         %tmp.214 = aputv %tmp.213 34 %tmp.212;
-        symbol [ Rez %tmp.216 58 67 70 ];
+        symbol [ Rez %tmp.216 71 67 70 ];
         %tmp.216 = getv ? :Rez;
-        symbol [ Strings %tmp.217 58 71 78 ];
+        symbol [ Strings %tmp.217 71 71 78 ];
         %tmp.217 = getv %tmp.216 :Strings;
-        symbol [ F35 %tmp.218 58 79 82 ];
+        symbol [ F35 %tmp.218 71 79 82 ];
         %tmp.218 = getv %tmp.217 :F35;
         %tmp.219 = dup %tmp.214;
         %tmp.220 = aputv %tmp.219 35 %tmp.218;
-        symbol [ Rez %tmp.222 59 16 19 ];
+        symbol [ Rez %tmp.222 72 16 19 ];
         %tmp.222 = getv ? :Rez;
-        symbol [ Strings %tmp.223 59 20 27 ];
+        symbol [ Strings %tmp.223 72 20 27 ];
         %tmp.223 = getv %tmp.222 :Strings;
-        symbol [ F36 %tmp.224 59 28 31 ];
+        symbol [ F36 %tmp.224 72 28 31 ];
         %tmp.224 = getv %tmp.223 :F36;
         %tmp.225 = dup %tmp.220;
         %tmp.226 = aputv %tmp.225 36 %tmp.224;
-        symbol [ Rez %tmp.228 59 33 36 ];
+        symbol [ Rez %tmp.228 72 33 36 ];
         %tmp.228 = getv ? :Rez;
-        symbol [ Strings %tmp.229 59 37 44 ];
+        symbol [ Strings %tmp.229 72 37 44 ];
         %tmp.229 = getv %tmp.228 :Strings;
-        symbol [ F37 %tmp.230 59 45 48 ];
+        symbol [ F37 %tmp.230 72 45 48 ];
         %tmp.230 = getv %tmp.229 :F37;
         %tmp.231 = dup %tmp.226;
         %tmp.232 = aputv %tmp.231 37 %tmp.230;
-        symbol [ Rez %tmp.234 59 50 53 ];
+        symbol [ Rez %tmp.234 72 50 53 ];
         %tmp.234 = getv ? :Rez;
-        symbol [ Strings %tmp.235 59 54 61 ];
+        symbol [ Strings %tmp.235 72 54 61 ];
         %tmp.235 = getv %tmp.234 :Strings;
-        symbol [ F38 %tmp.236 59 62 65 ];
+        symbol [ F38 %tmp.236 72 62 65 ];
         %tmp.236 = getv %tmp.235 :F38;
         %tmp.237 = dup %tmp.232;
         %tmp.238 = aputv %tmp.237 38 %tmp.236;
-        symbol [ Rez %tmp.240 59 67 70 ];
+        symbol [ Rez %tmp.240 72 67 70 ];
         %tmp.240 = getv ? :Rez;
-        symbol [ Strings %tmp.241 59 71 78 ];
+        symbol [ Strings %tmp.241 72 71 78 ];
         %tmp.241 = getv %tmp.240 :Strings;
-        symbol [ F39 %tmp.242 59 79 82 ];
+        symbol [ F39 %tmp.242 72 79 82 ];
         %tmp.242 = getv %tmp.241 :F39;
         %tmp.243 = dup %tmp.238;
         %tmp.244 = aputv %tmp.243 39 %tmp.242;
-        symbol [ Rez %tmp.246 60 16 19 ];
+        symbol [ Rez %tmp.246 73 16 19 ];
         %tmp.246 = getv ? :Rez;
-        symbol [ Strings %tmp.247 60 20 27 ];
+        symbol [ Strings %tmp.247 73 20 27 ];
         %tmp.247 = getv %tmp.246 :Strings;
-        symbol [ F40 %tmp.248 60 28 31 ];
+        symbol [ F40 %tmp.248 73 28 31 ];
         %tmp.248 = getv %tmp.247 :F40;
         %tmp.249 = dup %tmp.244;
         %tmp.250 = aputv %tmp.249 40 %tmp.248;
-        symbol [ Rez %tmp.252 60 33 36 ];
+        symbol [ Rez %tmp.252 73 33 36 ];
         %tmp.252 = getv ? :Rez;
-        symbol [ Strings %tmp.253 60 37 44 ];
+        symbol [ Strings %tmp.253 73 37 44 ];
         %tmp.253 = getv %tmp.252 :Strings;
-        symbol [ F41 %tmp.254 60 45 48 ];
+        symbol [ F41 %tmp.254 73 45 48 ];
         %tmp.254 = getv %tmp.253 :F41;
         %tmp.255 = dup %tmp.250;
         %tmp.256 = aputv %tmp.255 41 %tmp.254;
-        symbol [ Rez %tmp.258 60 50 53 ];
+        symbol [ Rez %tmp.258 73 50 53 ];
         %tmp.258 = getv ? :Rez;
-        symbol [ Strings %tmp.259 60 54 61 ];
+        symbol [ Strings %tmp.259 73 54 61 ];
         %tmp.259 = getv %tmp.258 :Strings;
-        symbol [ F42 %tmp.260 60 62 65 ];
+        symbol [ F42 %tmp.260 73 62 65 ];
         %tmp.260 = getv %tmp.259 :F42;
         %tmp.261 = dup %tmp.256;
         %tmp.262 = aputv %tmp.261 42 %tmp.260;
-        symbol [ Rez %tmp.264 60 67 70 ];
+        symbol [ Rez %tmp.264 73 67 70 ];
         %tmp.264 = getv ? :Rez;
-        symbol [ Strings %tmp.265 60 71 78 ];
+        symbol [ Strings %tmp.265 73 71 78 ];
         %tmp.265 = getv %tmp.264 :Strings;
-        symbol [ F43 %tmp.266 60 79 82 ];
+        symbol [ F43 %tmp.266 73 79 82 ];
         %tmp.266 = getv %tmp.265 :F43;
         %tmp.267 = dup %tmp.262;
         %tmp.268 = aputv %tmp.267 43 %tmp.266;
-        symbol [ Rez %tmp.270 61 16 19 ];
+        symbol [ Rez %tmp.270 74 16 19 ];
         %tmp.270 = getv ? :Rez;
-        symbol [ Strings %tmp.271 61 20 27 ];
+        symbol [ Strings %tmp.271 74 20 27 ];
         %tmp.271 = getv %tmp.270 :Strings;
-        symbol [ F44 %tmp.272 61 28 31 ];
+        symbol [ F44 %tmp.272 74 28 31 ];
         %tmp.272 = getv %tmp.271 :F44;
         %tmp.273 = dup %tmp.268;
         %tmp.274 = aputv %tmp.273 44 %tmp.272;
-        symbol [ Rez %tmp.276 61 33 36 ];
+        symbol [ Rez %tmp.276 74 33 36 ];
         %tmp.276 = getv ? :Rez;
-        symbol [ Strings %tmp.277 61 37 44 ];
+        symbol [ Strings %tmp.277 74 37 44 ];
         %tmp.277 = getv %tmp.276 :Strings;
-        symbol [ F45 %tmp.278 61 45 48 ];
+        symbol [ F45 %tmp.278 74 45 48 ];
         %tmp.278 = getv %tmp.277 :F45;
         %tmp.279 = dup %tmp.274;
         %tmp.280 = aputv %tmp.279 45 %tmp.278;
-        symbol [ Rez %tmp.282 61 50 53 ];
+        symbol [ Rez %tmp.282 74 50 53 ];
         %tmp.282 = getv ? :Rez;
-        symbol [ Strings %tmp.283 61 54 61 ];
+        symbol [ Strings %tmp.283 74 54 61 ];
         %tmp.283 = getv %tmp.282 :Strings;
-        symbol [ F46 %tmp.284 61 62 65 ];
+        symbol [ F46 %tmp.284 74 62 65 ];
         %tmp.284 = getv %tmp.283 :F46;
         %tmp.285 = dup %tmp.280;
         %tmp.286 = aputv %tmp.285 46 %tmp.284;
-        symbol [ Rez %tmp.288 61 67 70 ];
+        symbol [ Rez %tmp.288 74 67 70 ];
         %tmp.288 = getv ? :Rez;
-        symbol [ Strings %tmp.289 61 71 78 ];
+        symbol [ Strings %tmp.289 74 71 78 ];
         %tmp.289 = getv %tmp.288 :Strings;
-        symbol [ F47 %tmp.290 61 79 82 ];
+        symbol [ F47 %tmp.290 74 79 82 ];
         %tmp.290 = getv %tmp.289 :F47;
         %tmp.291 = dup %tmp.286;
         %tmp.292 = aputv %tmp.291 47 %tmp.290;
-        symbol [ Rez %tmp.294 62 16 19 ];
+        symbol [ Rez %tmp.294 75 16 19 ];
         %tmp.294 = getv ? :Rez;
-        symbol [ Strings %tmp.295 62 20 27 ];
+        symbol [ Strings %tmp.295 75 20 27 ];
         %tmp.295 = getv %tmp.294 :Strings;
-        symbol [ F48 %tmp.296 62 28 31 ];
+        symbol [ F48 %tmp.296 75 28 31 ];
         %tmp.296 = getv %tmp.295 :F48;
         %tmp.297 = dup %tmp.292;
         %tmp.298 = aputv %tmp.297 48 %tmp.296;
-        symbol [ Rez %tmp.300 62 33 36 ];
+        symbol [ Rez %tmp.300 75 33 36 ];
         %tmp.300 = getv ? :Rez;
-        symbol [ Strings %tmp.301 62 37 44 ];
+        symbol [ Strings %tmp.301 75 37 44 ];
         %tmp.301 = getv %tmp.300 :Strings;
-        symbol [ F49 %tmp.302 62 45 48 ];
+        symbol [ F49 %tmp.302 75 45 48 ];
         %tmp.302 = getv %tmp.301 :F49;
         %tmp.303 = dup %tmp.298;
         %tmp.304 = aputv %tmp.303 49 %tmp.302;
-        symbol [ Rez %tmp.306 62 50 53 ];
+        symbol [ Rez %tmp.306 75 50 53 ];
         %tmp.306 = getv ? :Rez;
-        symbol [ Strings %tmp.307 62 54 61 ];
+        symbol [ Strings %tmp.307 75 54 61 ];
         %tmp.307 = getv %tmp.306 :Strings;
-        symbol [ F50 %tmp.308 62 62 65 ];
+        symbol [ F50 %tmp.308 75 62 65 ];
         %tmp.308 = getv %tmp.307 :F50;
         %tmp.309 = dup %tmp.304;
         %tmp.310 = aputv %tmp.309 50 %tmp.308;
-        symbol [ Rez %tmp.312 62 67 70 ];
+        symbol [ Rez %tmp.312 75 67 70 ];
         %tmp.312 = getv ? :Rez;
-        symbol [ Strings %tmp.313 62 71 78 ];
+        symbol [ Strings %tmp.313 75 71 78 ];
         %tmp.313 = getv %tmp.312 :Strings;
-        symbol [ F51 %tmp.314 62 79 82 ];
+        symbol [ F51 %tmp.314 75 79 82 ];
         %tmp.314 = getv %tmp.313 :F51;
         %tmp.315 = dup %tmp.310;
         %tmp.316 = aputv %tmp.315 51 %tmp.314;
-        symbol [ Rez %tmp.318 63 16 19 ];
+        symbol [ Rez %tmp.318 76 16 19 ];
         %tmp.318 = getv ? :Rez;
-        symbol [ Strings %tmp.319 63 20 27 ];
+        symbol [ Strings %tmp.319 76 20 27 ];
         %tmp.319 = getv %tmp.318 :Strings;
-        symbol [ F52 %tmp.320 63 28 31 ];
+        symbol [ F52 %tmp.320 76 28 31 ];
         %tmp.320 = getv %tmp.319 :F52;
         %tmp.321 = dup %tmp.316;
         %tmp.322 = aputv %tmp.321 52 %tmp.320;
-        symbol [ Rez %tmp.324 63 33 36 ];
+        symbol [ Rez %tmp.324 76 33 36 ];
         %tmp.324 = getv ? :Rez;
-        symbol [ Strings %tmp.325 63 37 44 ];
+        symbol [ Strings %tmp.325 76 37 44 ];
         %tmp.325 = getv %tmp.324 :Strings;
-        symbol [ F53 %tmp.326 63 45 48 ];
+        symbol [ F53 %tmp.326 76 45 48 ];
         %tmp.326 = getv %tmp.325 :F53;
         %tmp.327 = dup %tmp.322;
         %tmp.328 = aputv %tmp.327 53 %tmp.326;
-        symbol [ Rez %tmp.330 63 50 53 ];
+        symbol [ Rez %tmp.330 76 50 53 ];
         %tmp.330 = getv ? :Rez;
-        symbol [ Strings %tmp.331 63 54 61 ];
+        symbol [ Strings %tmp.331 76 54 61 ];
         %tmp.331 = getv %tmp.330 :Strings;
-        symbol [ F54 %tmp.332 63 62 65 ];
+        symbol [ F54 %tmp.332 76 62 65 ];
         %tmp.332 = getv %tmp.331 :F54;
         %tmp.333 = dup %tmp.328;
         %tmp.334 = aputv %tmp.333 54 %tmp.332;
-        symbol [ Rez %tmp.336 63 67 70 ];
+        symbol [ Rez %tmp.336 76 67 70 ];
         %tmp.336 = getv ? :Rez;
-        symbol [ Strings %tmp.337 63 71 78 ];
+        symbol [ Strings %tmp.337 76 71 78 ];
         %tmp.337 = getv %tmp.336 :Strings;
-        symbol [ F55 %tmp.338 63 79 82 ];
+        symbol [ F55 %tmp.338 76 79 82 ];
         %tmp.338 = getv %tmp.337 :F55;
         %tmp.339 = dup %tmp.334;
         %tmp.340 = aputv %tmp.339 55 %tmp.338;
-        symbol [ Rez %tmp.342 64 16 19 ];
+        symbol [ Rez %tmp.342 77 16 19 ];
         %tmp.342 = getv ? :Rez;
-        symbol [ Strings %tmp.343 64 20 27 ];
+        symbol [ Strings %tmp.343 77 20 27 ];
         %tmp.343 = getv %tmp.342 :Strings;
-        symbol [ F56 %tmp.344 64 28 31 ];
+        symbol [ F56 %tmp.344 77 28 31 ];
         %tmp.344 = getv %tmp.343 :F56;
         %tmp.345 = dup %tmp.340;
         %tmp.346 = aputv %tmp.345 56 %tmp.344;
-        symbol [ Rez %tmp.348 64 33 36 ];
+        symbol [ Rez %tmp.348 77 33 36 ];
         %tmp.348 = getv ? :Rez;
-        symbol [ Strings %tmp.349 64 37 44 ];
+        symbol [ Strings %tmp.349 77 37 44 ];
         %tmp.349 = getv %tmp.348 :Strings;
-        symbol [ F57 %tmp.350 64 45 48 ];
+        symbol [ F57 %tmp.350 77 45 48 ];
         %tmp.350 = getv %tmp.349 :F57;
         %tmp.351 = dup %tmp.346;
         %tmp.352 = aputv %tmp.351 57 %tmp.350;
-        symbol [ Rez %tmp.354 64 50 53 ];
+        symbol [ Rez %tmp.354 77 50 53 ];
         %tmp.354 = getv ? :Rez;
-        symbol [ Strings %tmp.355 64 54 61 ];
+        symbol [ Strings %tmp.355 77 54 61 ];
         %tmp.355 = getv %tmp.354 :Strings;
-        symbol [ F58 %tmp.356 64 62 65 ];
+        symbol [ F58 %tmp.356 77 62 65 ];
         %tmp.356 = getv %tmp.355 :F58;
         %tmp.357 = dup %tmp.352;
         %tmp.358 = aputv %tmp.357 58 %tmp.356;
-        symbol [ Rez %tmp.360 64 67 70 ];
+        symbol [ Rez %tmp.360 77 67 70 ];
         %tmp.360 = getv ? :Rez;
-        symbol [ Strings %tmp.361 64 71 78 ];
+        symbol [ Strings %tmp.361 77 71 78 ];
         %tmp.361 = getv %tmp.360 :Strings;
-        symbol [ F59 %tmp.362 64 79 82 ];
+        symbol [ F59 %tmp.362 77 79 82 ];
         %tmp.362 = getv %tmp.361 :F59;
         %tmp.363 = dup %tmp.358;
         %tmp.364 = aputv %tmp.363 59 %tmp.362;
-        symbol [ Rez %tmp.366 65 16 19 ];
+        symbol [ Rez %tmp.366 78 16 19 ];
         %tmp.366 = getv ? :Rez;
-        symbol [ Strings %tmp.367 65 20 27 ];
+        symbol [ Strings %tmp.367 78 20 27 ];
         %tmp.367 = getv %tmp.366 :Strings;
-        symbol [ F60 %tmp.368 65 28 31 ];
+        symbol [ F60 %tmp.368 78 28 31 ];
         %tmp.368 = getv %tmp.367 :F60;
         %tmp.369 = dup %tmp.364;
         %tmp.370 = aputv %tmp.369 60 %tmp.368;
-        symbol [ Rez %tmp.372 65 33 36 ];
+        symbol [ Rez %tmp.372 78 33 36 ];
         %tmp.372 = getv ? :Rez;
-        symbol [ Strings %tmp.373 65 37 44 ];
+        symbol [ Strings %tmp.373 78 37 44 ];
         %tmp.373 = getv %tmp.372 :Strings;
-        symbol [ F61 %tmp.374 65 45 48 ];
+        symbol [ F61 %tmp.374 78 45 48 ];
         %tmp.374 = getv %tmp.373 :F61;
         %tmp.375 = dup %tmp.370;
         %tmp.376 = aputv %tmp.375 61 %tmp.374;
         ret %tmp.376;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_48_24_67_8_stop:
-        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_48_8_100_8_if_end;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_48_8_100_8_if_false:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 67 15 ]
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_67_15_100_8_if_stmt:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_61_24_80_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_61_8_113_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_61_8_113_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 80 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_80_15_113_8_if_stmt:
         %tmp.377 = lgetv %group;
-        symbol [ group %tmp.377 67 19 24 ];
+        symbol [ group %tmp.377 80 19 24 ];
         %tmp.378 = 1;
         %tmp.379 = eq %tmp.377 %tmp.378;
-        bf %tmp.379 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_67_15_100_8_if_false;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_67_15_100_8_if_true:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_67_31_71_8_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 68 12 ]
+        bf %tmp.379 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_80_15_113_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_80_15_113_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_80_31_84_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 81 12 ]
         %tmp.380 = newa 11;
-        symbol [ Rez %tmp.382 68 20 23 ];
+        symbol [ Rez %tmp.382 81 20 23 ];
         %tmp.382 = getv ? :Rez;
-        symbol [ Strings %tmp.383 68 24 31 ];
+        symbol [ Strings %tmp.383 81 24 31 ];
         %tmp.383 = getv %tmp.382 :Strings;
-        symbol [ R0 %tmp.384 68 32 34 ];
+        symbol [ R0 %tmp.384 81 32 34 ];
         %tmp.384 = getv %tmp.383 :R0;
         %tmp.385 = dup %tmp.380;
         %tmp.386 = aputv %tmp.385 0 %tmp.384;
-        symbol [ Rez %tmp.388 68 36 39 ];
+        symbol [ Rez %tmp.388 81 36 39 ];
         %tmp.388 = getv ? :Rez;
-        symbol [ Strings %tmp.389 68 40 47 ];
+        symbol [ Strings %tmp.389 81 40 47 ];
         %tmp.389 = getv %tmp.388 :Strings;
-        symbol [ R1 %tmp.390 68 48 50 ];
+        symbol [ R1 %tmp.390 81 48 50 ];
         %tmp.390 = getv %tmp.389 :R1;
         %tmp.391 = dup %tmp.386;
         %tmp.392 = aputv %tmp.391 1 %tmp.390;
-        symbol [ Rez %tmp.394 68 52 55 ];
+        symbol [ Rez %tmp.394 81 52 55 ];
         %tmp.394 = getv ? :Rez;
-        symbol [ Strings %tmp.395 68 56 63 ];
+        symbol [ Strings %tmp.395 81 56 63 ];
         %tmp.395 = getv %tmp.394 :Strings;
-        symbol [ R2 %tmp.396 68 64 66 ];
+        symbol [ R2 %tmp.396 81 64 66 ];
         %tmp.396 = getv %tmp.395 :R2;
         %tmp.397 = dup %tmp.392;
         %tmp.398 = aputv %tmp.397 2 %tmp.396;
-        symbol [ Rez %tmp.400 68 68 71 ];
+        symbol [ Rez %tmp.400 81 68 71 ];
         %tmp.400 = getv ? :Rez;
-        symbol [ Strings %tmp.401 68 72 79 ];
+        symbol [ Strings %tmp.401 81 72 79 ];
         %tmp.401 = getv %tmp.400 :Strings;
-        symbol [ R3 %tmp.402 68 80 82 ];
+        symbol [ R3 %tmp.402 81 80 82 ];
         %tmp.402 = getv %tmp.401 :R3;
         %tmp.403 = dup %tmp.398;
         %tmp.404 = aputv %tmp.403 3 %tmp.402;
-        symbol [ Rez %tmp.406 69 20 23 ];
+        symbol [ Rez %tmp.406 82 20 23 ];
         %tmp.406 = getv ? :Rez;
-        symbol [ Strings %tmp.407 69 24 31 ];
+        symbol [ Strings %tmp.407 82 24 31 ];
         %tmp.407 = getv %tmp.406 :Strings;
-        symbol [ R4 %tmp.408 69 32 34 ];
+        symbol [ R4 %tmp.408 82 32 34 ];
         %tmp.408 = getv %tmp.407 :R4;
         %tmp.409 = dup %tmp.404;
         %tmp.410 = aputv %tmp.409 4 %tmp.408;
-        symbol [ Rez %tmp.412 69 36 39 ];
+        symbol [ Rez %tmp.412 82 36 39 ];
         %tmp.412 = getv ? :Rez;
-        symbol [ Strings %tmp.413 69 40 47 ];
+        symbol [ Strings %tmp.413 82 40 47 ];
         %tmp.413 = getv %tmp.412 :Strings;
-        symbol [ R5 %tmp.414 69 48 50 ];
+        symbol [ R5 %tmp.414 82 48 50 ];
         %tmp.414 = getv %tmp.413 :R5;
         %tmp.415 = dup %tmp.410;
         %tmp.416 = aputv %tmp.415 5 %tmp.414;
-        symbol [ Rez %tmp.418 69 52 55 ];
+        symbol [ Rez %tmp.418 82 52 55 ];
         %tmp.418 = getv ? :Rez;
-        symbol [ Strings %tmp.419 69 56 63 ];
+        symbol [ Strings %tmp.419 82 56 63 ];
         %tmp.419 = getv %tmp.418 :Strings;
-        symbol [ R6 %tmp.420 69 64 66 ];
+        symbol [ R6 %tmp.420 82 64 66 ];
         %tmp.420 = getv %tmp.419 :R6;
         %tmp.421 = dup %tmp.416;
         %tmp.422 = aputv %tmp.421 6 %tmp.420;
-        symbol [ Rez %tmp.424 69 68 71 ];
+        symbol [ Rez %tmp.424 82 68 71 ];
         %tmp.424 = getv ? :Rez;
-        symbol [ Strings %tmp.425 69 72 79 ];
+        symbol [ Strings %tmp.425 82 72 79 ];
         %tmp.425 = getv %tmp.424 :Strings;
-        symbol [ R7 %tmp.426 69 80 82 ];
+        symbol [ R7 %tmp.426 82 80 82 ];
         %tmp.426 = getv %tmp.425 :R7;
         %tmp.427 = dup %tmp.422;
         %tmp.428 = aputv %tmp.427 7 %tmp.426;
-        symbol [ Rez %tmp.430 70 20 23 ];
+        symbol [ Rez %tmp.430 83 20 23 ];
         %tmp.430 = getv ? :Rez;
-        symbol [ Strings %tmp.431 70 24 31 ];
+        symbol [ Strings %tmp.431 83 24 31 ];
         %tmp.431 = getv %tmp.430 :Strings;
-        symbol [ R8 %tmp.432 70 32 34 ];
+        symbol [ R8 %tmp.432 83 32 34 ];
         %tmp.432 = getv %tmp.431 :R8;
         %tmp.433 = dup %tmp.428;
         %tmp.434 = aputv %tmp.433 8 %tmp.432;
-        symbol [ Rez %tmp.436 70 36 39 ];
+        symbol [ Rez %tmp.436 83 36 39 ];
         %tmp.436 = getv ? :Rez;
-        symbol [ Strings %tmp.437 70 40 47 ];
+        symbol [ Strings %tmp.437 83 40 47 ];
         %tmp.437 = getv %tmp.436 :Strings;
-        symbol [ R9 %tmp.438 70 48 50 ];
+        symbol [ R9 %tmp.438 83 48 50 ];
         %tmp.438 = getv %tmp.437 :R9;
         %tmp.439 = dup %tmp.434;
         %tmp.440 = aputv %tmp.439 9 %tmp.438;
-        symbol [ Rez %tmp.442 70 52 55 ];
+        symbol [ Rez %tmp.442 83 52 55 ];
         %tmp.442 = getv ? :Rez;
-        symbol [ Strings %tmp.443 70 56 63 ];
+        symbol [ Strings %tmp.443 83 56 63 ];
         %tmp.443 = getv %tmp.442 :Strings;
-        symbol [ R10 %tmp.444 70 64 67 ];
+        symbol [ R10 %tmp.444 83 64 67 ];
         %tmp.444 = getv %tmp.443 :R10;
         %tmp.445 = dup %tmp.440;
         %tmp.446 = aputv %tmp.445 10 %tmp.444;
         ret %tmp.446;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_67_31_71_8_stop:
-        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_67_15_100_8_if_end;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_67_15_100_8_if_false:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 71 15 ]
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_71_15_100_8_if_stmt:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_80_31_84_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_80_15_113_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_80_15_113_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 84 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_84_15_113_8_if_stmt:
         %tmp.447 = lgetv %group;
-        symbol [ group %tmp.447 71 19 24 ];
+        symbol [ group %tmp.447 84 19 24 ];
         %tmp.448 = 2;
         %tmp.449 = eq %tmp.447 %tmp.448;
-        bf %tmp.449 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_71_15_100_8_if_false;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_71_15_100_8_if_true:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_71_31_73_8_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 72 12 ]
+        bf %tmp.449 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_84_15_113_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_84_15_113_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_84_31_86_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 85 12 ]
         %tmp.450 = newa 3;
-        symbol [ Rez %tmp.452 72 20 23 ];
+        symbol [ Rez %tmp.452 85 20 23 ];
         %tmp.452 = getv ? :Rez;
-        symbol [ Strings %tmp.453 72 24 31 ];
+        symbol [ Strings %tmp.453 85 24 31 ];
         %tmp.453 = getv %tmp.452 :Strings;
-        symbol [ S0 %tmp.454 72 32 34 ];
+        symbol [ S0 %tmp.454 85 32 34 ];
         %tmp.454 = getv %tmp.453 :S0;
         %tmp.455 = dup %tmp.450;
         %tmp.456 = aputv %tmp.455 0 %tmp.454;
-        symbol [ Rez %tmp.458 72 36 39 ];
+        symbol [ Rez %tmp.458 85 36 39 ];
         %tmp.458 = getv ? :Rez;
-        symbol [ Strings %tmp.459 72 40 47 ];
+        symbol [ Strings %tmp.459 85 40 47 ];
         %tmp.459 = getv %tmp.458 :Strings;
-        symbol [ S1 %tmp.460 72 48 50 ];
+        symbol [ S1 %tmp.460 85 48 50 ];
         %tmp.460 = getv %tmp.459 :S1;
         %tmp.461 = dup %tmp.456;
         %tmp.462 = aputv %tmp.461 1 %tmp.460;
-        symbol [ Rez %tmp.464 72 52 55 ];
+        symbol [ Rez %tmp.464 85 52 55 ];
         %tmp.464 = getv ? :Rez;
-        symbol [ Strings %tmp.465 72 56 63 ];
+        symbol [ Strings %tmp.465 85 56 63 ];
         %tmp.465 = getv %tmp.464 :Strings;
-        symbol [ S2 %tmp.466 72 64 66 ];
+        symbol [ S2 %tmp.466 85 64 66 ];
         %tmp.466 = getv %tmp.465 :S2;
         %tmp.467 = dup %tmp.462;
         %tmp.468 = aputv %tmp.467 2 %tmp.466;
         ret %tmp.468;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_71_31_73_8_stop:
-        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_71_15_100_8_if_end;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_71_15_100_8_if_false:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 73 15 ]
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_73_15_100_8_if_stmt:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_84_31_86_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_84_15_113_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_84_15_113_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 86 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_86_15_113_8_if_stmt:
         %tmp.469 = lgetv %group;
-        symbol [ group %tmp.469 73 19 24 ];
+        symbol [ group %tmp.469 86 19 24 ];
         %tmp.470 = 3;
         %tmp.471 = eq %tmp.469 %tmp.470;
-        bf %tmp.471 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_73_15_100_8_if_false;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_73_15_100_8_if_true:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_73_31_75_8_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 74 12 ]
+        bf %tmp.471 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_86_15_113_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_86_15_113_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_86_31_88_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 87 12 ]
         %tmp.472 = newa 3;
-        symbol [ Rez %tmp.474 74 20 23 ];
+        symbol [ Rez %tmp.474 87 20 23 ];
         %tmp.474 = getv ? :Rez;
-        symbol [ Strings %tmp.475 74 24 31 ];
+        symbol [ Strings %tmp.475 87 24 31 ];
         %tmp.475 = getv %tmp.474 :Strings;
-        symbol [ H0 %tmp.476 74 32 34 ];
+        symbol [ H0 %tmp.476 87 32 34 ];
         %tmp.476 = getv %tmp.475 :H0;
         %tmp.477 = dup %tmp.472;
         %tmp.478 = aputv %tmp.477 0 %tmp.476;
-        symbol [ Rez %tmp.480 74 36 39 ];
+        symbol [ Rez %tmp.480 87 36 39 ];
         %tmp.480 = getv ? :Rez;
-        symbol [ Strings %tmp.481 74 40 47 ];
+        symbol [ Strings %tmp.481 87 40 47 ];
         %tmp.481 = getv %tmp.480 :Strings;
-        symbol [ H1 %tmp.482 74 48 50 ];
+        symbol [ H1 %tmp.482 87 48 50 ];
         %tmp.482 = getv %tmp.481 :H1;
         %tmp.483 = dup %tmp.478;
         %tmp.484 = aputv %tmp.483 1 %tmp.482;
-        symbol [ Rez %tmp.486 74 52 55 ];
+        symbol [ Rez %tmp.486 87 52 55 ];
         %tmp.486 = getv ? :Rez;
-        symbol [ Strings %tmp.487 74 56 63 ];
+        symbol [ Strings %tmp.487 87 56 63 ];
         %tmp.487 = getv %tmp.486 :Strings;
-        symbol [ H2 %tmp.488 74 64 66 ];
+        symbol [ H2 %tmp.488 87 64 66 ];
         %tmp.488 = getv %tmp.487 :H2;
         %tmp.489 = dup %tmp.484;
         %tmp.490 = aputv %tmp.489 2 %tmp.488;
         ret %tmp.490;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_73_31_75_8_stop:
-        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_73_15_100_8_if_end;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_73_15_100_8_if_false:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 75 15 ]
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_75_15_100_8_if_stmt:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_86_31_88_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_86_15_113_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_86_15_113_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 88 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_88_15_113_8_if_stmt:
         %tmp.491 = lgetv %group;
-        symbol [ group %tmp.491 75 19 24 ];
+        symbol [ group %tmp.491 88 19 24 ];
         %tmp.492 = 4;
         %tmp.493 = eq %tmp.491 %tmp.492;
-        bf %tmp.493 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_75_15_100_8_if_false;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_75_15_100_8_if_true:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_75_31_77_8_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 76 12 ]
+        bf %tmp.493 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_88_15_113_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_88_15_113_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_88_31_90_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 89 12 ]
         %tmp.494 = newa 2;
-        symbol [ Rez %tmp.496 76 20 23 ];
+        symbol [ Rez %tmp.496 89 20 23 ];
         %tmp.496 = getv ? :Rez;
-        symbol [ Strings %tmp.497 76 24 31 ];
+        symbol [ Strings %tmp.497 89 24 31 ];
         %tmp.497 = getv %tmp.496 :Strings;
-        symbol [ No %tmp.498 76 32 34 ];
+        symbol [ No %tmp.498 89 32 34 ];
         %tmp.498 = getv %tmp.497 :No;
         %tmp.499 = dup %tmp.494;
         %tmp.500 = aputv %tmp.499 0 %tmp.498;
-        symbol [ Rez %tmp.502 76 36 39 ];
+        symbol [ Rez %tmp.502 89 36 39 ];
         %tmp.502 = getv ? :Rez;
-        symbol [ Strings %tmp.503 76 40 47 ];
+        symbol [ Strings %tmp.503 89 40 47 ];
         %tmp.503 = getv %tmp.502 :Strings;
-        symbol [ Yes %tmp.504 76 48 51 ];
+        symbol [ Yes %tmp.504 89 48 51 ];
         %tmp.504 = getv %tmp.503 :Yes;
         %tmp.505 = dup %tmp.500;
         %tmp.506 = aputv %tmp.505 1 %tmp.504;
         ret %tmp.506;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_75_31_77_8_stop:
-        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_75_15_100_8_if_end;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_75_15_100_8_if_false:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 77 15 ]
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_77_15_100_8_if_stmt:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_88_31_90_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_88_15_113_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_88_15_113_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 90 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_90_15_113_8_if_stmt:
         %tmp.507 = lgetv %group;
-        symbol [ group %tmp.507 77 19 24 ];
+        symbol [ group %tmp.507 90 19 24 ];
         %tmp.508 = 5;
         %tmp.509 = eq %tmp.507 %tmp.508;
-        bf %tmp.509 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_77_15_100_8_if_false;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_77_15_100_8_if_true:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_77_31_79_8_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 78 12 ]
+        bf %tmp.509 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_90_15_113_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_90_15_113_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_90_31_92_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 91 12 ]
         %tmp.510 = newa 2;
-        symbol [ Rez %tmp.512 78 20 23 ];
+        symbol [ Rez %tmp.512 91 20 23 ];
         %tmp.512 = getv ? :Rez;
-        symbol [ Strings %tmp.513 78 24 31 ];
+        symbol [ Strings %tmp.513 91 24 31 ];
         %tmp.513 = getv %tmp.512 :Strings;
-        symbol [ T0 %tmp.514 78 32 34 ];
+        symbol [ T0 %tmp.514 91 32 34 ];
         %tmp.514 = getv %tmp.513 :T0;
         %tmp.515 = dup %tmp.510;
         %tmp.516 = aputv %tmp.515 0 %tmp.514;
-        symbol [ Rez %tmp.518 78 36 39 ];
+        symbol [ Rez %tmp.518 91 36 39 ];
         %tmp.518 = getv ? :Rez;
-        symbol [ Strings %tmp.519 78 40 47 ];
+        symbol [ Strings %tmp.519 91 40 47 ];
         %tmp.519 = getv %tmp.518 :Strings;
-        symbol [ T1 %tmp.520 78 48 50 ];
+        symbol [ T1 %tmp.520 91 48 50 ];
         %tmp.520 = getv %tmp.519 :T1;
         %tmp.521 = dup %tmp.516;
         %tmp.522 = aputv %tmp.521 1 %tmp.520;
         ret %tmp.522;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_77_31_79_8_stop:
-        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_77_15_100_8_if_end;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_77_15_100_8_if_false:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 79 15 ]
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_79_15_100_8_if_stmt:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_90_31_92_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_90_15_113_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_90_15_113_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 92 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_92_15_113_8_if_stmt:
         %tmp.523 = lgetv %group;
-        symbol [ group %tmp.523 79 19 24 ];
+        symbol [ group %tmp.523 92 19 24 ];
         %tmp.524 = 6;
         %tmp.525 = eq %tmp.523 %tmp.524;
-        bf %tmp.525 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_79_15_100_8_if_false;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_79_15_100_8_if_true:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_79_31_81_8_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 80 12 ]
+        bf %tmp.525 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_92_15_113_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_92_15_113_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_92_31_94_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 93 12 ]
         %tmp.526 = newa 2;
-        symbol [ Rez %tmp.528 80 20 23 ];
+        symbol [ Rez %tmp.528 93 20 23 ];
         %tmp.528 = getv ? :Rez;
-        symbol [ Strings %tmp.529 80 24 31 ];
+        symbol [ Strings %tmp.529 93 24 31 ];
         %tmp.529 = getv %tmp.528 :Strings;
-        symbol [ C0 %tmp.530 80 32 34 ];
+        symbol [ C0 %tmp.530 93 32 34 ];
         %tmp.530 = getv %tmp.529 :C0;
         %tmp.531 = dup %tmp.526;
         %tmp.532 = aputv %tmp.531 0 %tmp.530;
-        symbol [ Rez %tmp.534 80 36 39 ];
+        symbol [ Rez %tmp.534 93 36 39 ];
         %tmp.534 = getv ? :Rez;
-        symbol [ Strings %tmp.535 80 40 47 ];
+        symbol [ Strings %tmp.535 93 40 47 ];
         %tmp.535 = getv %tmp.534 :Strings;
-        symbol [ C1 %tmp.536 80 48 50 ];
+        symbol [ C1 %tmp.536 93 48 50 ];
         %tmp.536 = getv %tmp.535 :C1;
         %tmp.537 = dup %tmp.532;
         %tmp.538 = aputv %tmp.537 1 %tmp.536;
         ret %tmp.538;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_79_31_81_8_stop:
-        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_79_15_100_8_if_end;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_79_15_100_8_if_false:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 81 15 ]
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_81_15_100_8_if_stmt:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_92_31_94_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_92_15_113_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_92_15_113_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 94 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_94_15_113_8_if_stmt:
         %tmp.539 = lgetv %group;
-        symbol [ group %tmp.539 81 19 24 ];
+        symbol [ group %tmp.539 94 19 24 ];
         %tmp.540 = 7;
         %tmp.541 = eq %tmp.539 %tmp.540;
-        bf %tmp.541 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_81_15_100_8_if_false;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_81_15_100_8_if_true:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_81_31_83_8_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 82 12 ]
+        bf %tmp.541 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_94_15_113_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_94_15_113_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_94_31_96_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 95 12 ]
         %tmp.542 = newa 3;
-        symbol [ Rez %tmp.544 82 20 23 ];
+        symbol [ Rez %tmp.544 95 20 23 ];
         %tmp.544 = getv ? :Rez;
-        symbol [ Strings %tmp.545 82 24 31 ];
+        symbol [ Strings %tmp.545 95 24 31 ];
         %tmp.545 = getv %tmp.544 :Strings;
-        symbol [ K0 %tmp.546 82 32 34 ];
+        symbol [ K0 %tmp.546 95 32 34 ];
         %tmp.546 = getv %tmp.545 :K0;
         %tmp.547 = dup %tmp.542;
         %tmp.548 = aputv %tmp.547 0 %tmp.546;
-        symbol [ Rez %tmp.550 82 36 39 ];
+        symbol [ Rez %tmp.550 95 36 39 ];
         %tmp.550 = getv ? :Rez;
-        symbol [ Strings %tmp.551 82 40 47 ];
+        symbol [ Strings %tmp.551 95 40 47 ];
         %tmp.551 = getv %tmp.550 :Strings;
-        symbol [ K1 %tmp.552 82 48 50 ];
+        symbol [ K1 %tmp.552 95 48 50 ];
         %tmp.552 = getv %tmp.551 :K1;
         %tmp.553 = dup %tmp.548;
         %tmp.554 = aputv %tmp.553 1 %tmp.552;
-        symbol [ Rez %tmp.556 82 52 55 ];
+        symbol [ Rez %tmp.556 95 52 55 ];
         %tmp.556 = getv ? :Rez;
-        symbol [ Strings %tmp.557 82 56 63 ];
+        symbol [ Strings %tmp.557 95 56 63 ];
         %tmp.557 = getv %tmp.556 :Strings;
-        symbol [ K2 %tmp.558 82 64 66 ];
+        symbol [ K2 %tmp.558 95 64 66 ];
         %tmp.558 = getv %tmp.557 :K2;
         %tmp.559 = dup %tmp.554;
         %tmp.560 = aputv %tmp.559 2 %tmp.558;
         ret %tmp.560;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_81_31_83_8_stop:
-        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_81_15_100_8_if_end;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_81_15_100_8_if_false:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 83 15 ]
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_83_15_100_8_if_stmt:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_94_31_96_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_94_15_113_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_94_15_113_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 96 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_96_15_113_8_if_stmt:
         %tmp.561 = lgetv %group;
-        symbol [ group %tmp.561 83 19 24 ];
+        symbol [ group %tmp.561 96 19 24 ];
         %tmp.562 = 9;
         %tmp.563 = eq %tmp.561 %tmp.562;
-        bf %tmp.563 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_83_15_100_8_if_false;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_83_15_100_8_if_true:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_83_31_86_8_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 84 12 ]
+        bf %tmp.563 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_96_15_113_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_96_15_113_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_96_31_99_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 97 12 ]
         %tmp.564 = newa 5;
-        symbol [ Rez %tmp.566 84 20 23 ];
+        symbol [ Rez %tmp.566 97 20 23 ];
         %tmp.566 = getv ? :Rez;
-        symbol [ Strings %tmp.567 84 24 31 ];
+        symbol [ Strings %tmp.567 97 24 31 ];
         %tmp.567 = getv %tmp.566 :Strings;
-        symbol [ A0 %tmp.568 84 32 34 ];
+        symbol [ A0 %tmp.568 97 32 34 ];
         %tmp.568 = getv %tmp.567 :A0;
         %tmp.569 = dup %tmp.564;
         %tmp.570 = aputv %tmp.569 0 %tmp.568;
-        symbol [ Rez %tmp.572 84 36 39 ];
+        symbol [ Rez %tmp.572 97 36 39 ];
         %tmp.572 = getv ? :Rez;
-        symbol [ Strings %tmp.573 84 40 47 ];
+        symbol [ Strings %tmp.573 97 40 47 ];
         %tmp.573 = getv %tmp.572 :Strings;
-        symbol [ A1 %tmp.574 84 48 50 ];
+        symbol [ A1 %tmp.574 97 48 50 ];
         %tmp.574 = getv %tmp.573 :A1;
         %tmp.575 = dup %tmp.570;
         %tmp.576 = aputv %tmp.575 1 %tmp.574;
-        symbol [ Rez %tmp.578 84 52 55 ];
+        symbol [ Rez %tmp.578 97 52 55 ];
         %tmp.578 = getv ? :Rez;
-        symbol [ Strings %tmp.579 84 56 63 ];
+        symbol [ Strings %tmp.579 97 56 63 ];
         %tmp.579 = getv %tmp.578 :Strings;
-        symbol [ A2 %tmp.580 84 64 66 ];
+        symbol [ A2 %tmp.580 97 64 66 ];
         %tmp.580 = getv %tmp.579 :A2;
         %tmp.581 = dup %tmp.576;
         %tmp.582 = aputv %tmp.581 2 %tmp.580;
-        symbol [ Rez %tmp.584 84 68 71 ];
+        symbol [ Rez %tmp.584 97 68 71 ];
         %tmp.584 = getv ? :Rez;
-        symbol [ Strings %tmp.585 84 72 79 ];
+        symbol [ Strings %tmp.585 97 72 79 ];
         %tmp.585 = getv %tmp.584 :Strings;
-        symbol [ A3 %tmp.586 84 80 82 ];
+        symbol [ A3 %tmp.586 97 80 82 ];
         %tmp.586 = getv %tmp.585 :A3;
         %tmp.587 = dup %tmp.582;
         %tmp.588 = aputv %tmp.587 3 %tmp.586;
-        symbol [ Rez %tmp.590 85 20 23 ];
+        symbol [ Rez %tmp.590 98 20 23 ];
         %tmp.590 = getv ? :Rez;
-        symbol [ Strings %tmp.591 85 24 31 ];
+        symbol [ Strings %tmp.591 98 24 31 ];
         %tmp.591 = getv %tmp.590 :Strings;
-        symbol [ A4 %tmp.592 85 32 34 ];
+        symbol [ A4 %tmp.592 98 32 34 ];
         %tmp.592 = getv %tmp.591 :A4;
         %tmp.593 = dup %tmp.588;
         %tmp.594 = aputv %tmp.593 4 %tmp.592;
         ret %tmp.594;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_83_31_86_8_stop:
-        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_83_15_100_8_if_end;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_83_15_100_8_if_false:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 86 15 ]
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_86_15_100_8_if_stmt:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_96_31_99_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_96_15_113_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_96_15_113_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 99 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_99_15_113_8_if_stmt:
         %tmp.595 = lgetv %group;
-        symbol [ group %tmp.595 86 19 24 ];
+        symbol [ group %tmp.595 99 19 24 ];
         %tmp.596 = 10;
         %tmp.597 = eq %tmp.595 %tmp.596;
-        bf %tmp.597 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_86_15_100_8_if_false;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_86_15_100_8_if_true:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_86_32_88_8_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 87 12 ]
+        bf %tmp.597 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_99_15_113_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_99_15_113_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_99_32_101_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 100 12 ]
         %tmp.598 = newa 3;
-        symbol [ Rez %tmp.600 87 20 23 ];
+        symbol [ Rez %tmp.600 100 20 23 ];
         %tmp.600 = getv ? :Rez;
-        symbol [ Strings %tmp.601 87 24 31 ];
+        symbol [ Strings %tmp.601 100 24 31 ];
         %tmp.601 = getv %tmp.600 :Strings;
-        symbol [ E0 %tmp.602 87 32 34 ];
+        symbol [ E0 %tmp.602 100 32 34 ];
         %tmp.602 = getv %tmp.601 :E0;
         %tmp.603 = dup %tmp.598;
         %tmp.604 = aputv %tmp.603 0 %tmp.602;
-        symbol [ Rez %tmp.606 87 36 39 ];
+        symbol [ Rez %tmp.606 100 36 39 ];
         %tmp.606 = getv ? :Rez;
-        symbol [ Strings %tmp.607 87 40 47 ];
+        symbol [ Strings %tmp.607 100 40 47 ];
         %tmp.607 = getv %tmp.606 :Strings;
-        symbol [ E1 %tmp.608 87 48 50 ];
+        symbol [ E1 %tmp.608 100 48 50 ];
         %tmp.608 = getv %tmp.607 :E1;
         %tmp.609 = dup %tmp.604;
         %tmp.610 = aputv %tmp.609 1 %tmp.608;
-        symbol [ Rez %tmp.612 87 52 55 ];
+        symbol [ Rez %tmp.612 100 52 55 ];
         %tmp.612 = getv ? :Rez;
-        symbol [ Strings %tmp.613 87 56 63 ];
+        symbol [ Strings %tmp.613 100 56 63 ];
         %tmp.613 = getv %tmp.612 :Strings;
-        symbol [ E2 %tmp.614 87 64 66 ];
+        symbol [ E2 %tmp.614 100 64 66 ];
         %tmp.614 = getv %tmp.613 :E2;
         %tmp.615 = dup %tmp.610;
         %tmp.616 = aputv %tmp.615 2 %tmp.614;
         ret %tmp.616;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_86_32_88_8_stop:
-        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_86_15_100_8_if_end;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_86_15_100_8_if_false:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 88 15 ]
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_88_15_100_8_if_stmt:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_99_32_101_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_99_15_113_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_99_15_113_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 101 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_101_15_113_8_if_stmt:
         %tmp.617 = lgetv %group;
-        symbol [ group %tmp.617 88 19 24 ];
+        symbol [ group %tmp.617 101 19 24 ];
         %tmp.618 = 12;
         %tmp.619 = eq %tmp.617 %tmp.618;
-        bf %tmp.619 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_88_15_100_8_if_false;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_88_15_100_8_if_true:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_88_32_90_8_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 89 12 ]
+        bf %tmp.619 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_101_15_113_8_if_false;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_101_15_113_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_101_32_103_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 102 12 ]
         %tmp.620 = newa 2;
-        symbol [ Rez %tmp.622 89 20 23 ];
+        symbol [ Rez %tmp.622 102 20 23 ];
         %tmp.622 = getv ? :Rez;
-        symbol [ Strings %tmp.623 89 24 31 ];
+        symbol [ Strings %tmp.623 102 24 31 ];
         %tmp.623 = getv %tmp.622 :Strings;
-        symbol [ I0 %tmp.624 89 32 34 ];
+        symbol [ I0 %tmp.624 102 32 34 ];
         %tmp.624 = getv %tmp.623 :I0;
         %tmp.625 = dup %tmp.620;
         %tmp.626 = aputv %tmp.625 0 %tmp.624;
-        symbol [ Rez %tmp.628 89 36 39 ];
+        symbol [ Rez %tmp.628 102 36 39 ];
         %tmp.628 = getv ? :Rez;
-        symbol [ Strings %tmp.629 89 40 47 ];
+        symbol [ Strings %tmp.629 102 40 47 ];
         %tmp.629 = getv %tmp.628 :Strings;
-        symbol [ I1 %tmp.630 89 48 50 ];
+        symbol [ I1 %tmp.630 102 48 50 ];
         %tmp.630 = getv %tmp.629 :I1;
         %tmp.631 = dup %tmp.626;
         %tmp.632 = aputv %tmp.631 1 %tmp.630;
         ret %tmp.632;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_88_32_90_8_stop:
-        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_88_15_100_8_if_end;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_88_15_100_8_if_false:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 90 15 ]
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_90_15_100_8_if_stmt:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_101_32_103_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_101_15_113_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_101_15_113_8_if_false:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 103 15 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_103_15_113_8_if_stmt:
         %tmp.633 = lgetv %group;
-        symbol [ group %tmp.633 90 19 24 ];
+        symbol [ group %tmp.633 103 19 24 ];
         %tmp.634 = 11;
         %tmp.635 = eq %tmp.633 %tmp.634;
-        bf %tmp.635 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_90_15_100_8_if_end;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_90_15_100_8_if_true:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_90_32_100_8_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 91 12 ]
+        bf %tmp.635 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_103_15_113_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_103_15_113_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_103_32_113_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 104 12 ]
         %tmp.636 = newa 27;
-        symbol [ Rez %tmp.638 92 16 19 ];
+        symbol [ Rez %tmp.638 105 16 19 ];
         %tmp.638 = getv ? :Rez;
-        symbol [ Strings %tmp.639 92 20 27 ];
+        symbol [ Strings %tmp.639 105 20 27 ];
         %tmp.639 = getv %tmp.638 :Strings;
-        symbol [ Z0 %tmp.640 92 28 30 ];
+        symbol [ Z0 %tmp.640 105 28 30 ];
         %tmp.640 = getv %tmp.639 :Z0;
         %tmp.641 = dup %tmp.636;
         %tmp.642 = aputv %tmp.641 0 %tmp.640;
-        symbol [ Rez %tmp.644 92 32 35 ];
+        symbol [ Rez %tmp.644 105 32 35 ];
         %tmp.644 = getv ? :Rez;
-        symbol [ Strings %tmp.645 92 36 43 ];
+        symbol [ Strings %tmp.645 105 36 43 ];
         %tmp.645 = getv %tmp.644 :Strings;
-        symbol [ Z1 %tmp.646 92 44 46 ];
+        symbol [ Z1 %tmp.646 105 44 46 ];
         %tmp.646 = getv %tmp.645 :Z1;
         %tmp.647 = dup %tmp.642;
         %tmp.648 = aputv %tmp.647 1 %tmp.646;
-        symbol [ Rez %tmp.650 92 48 51 ];
+        symbol [ Rez %tmp.650 105 48 51 ];
         %tmp.650 = getv ? :Rez;
-        symbol [ Strings %tmp.651 92 52 59 ];
+        symbol [ Strings %tmp.651 105 52 59 ];
         %tmp.651 = getv %tmp.650 :Strings;
-        symbol [ Z2 %tmp.652 92 60 62 ];
+        symbol [ Z2 %tmp.652 105 60 62 ];
         %tmp.652 = getv %tmp.651 :Z2;
         %tmp.653 = dup %tmp.648;
         %tmp.654 = aputv %tmp.653 2 %tmp.652;
-        symbol [ Rez %tmp.656 92 64 67 ];
+        symbol [ Rez %tmp.656 105 64 67 ];
         %tmp.656 = getv ? :Rez;
-        symbol [ Strings %tmp.657 92 68 75 ];
+        symbol [ Strings %tmp.657 105 68 75 ];
         %tmp.657 = getv %tmp.656 :Strings;
-        symbol [ Z3 %tmp.658 92 76 78 ];
+        symbol [ Z3 %tmp.658 105 76 78 ];
         %tmp.658 = getv %tmp.657 :Z3;
         %tmp.659 = dup %tmp.654;
         %tmp.660 = aputv %tmp.659 3 %tmp.658;
-        symbol [ Rez %tmp.662 93 16 19 ];
+        symbol [ Rez %tmp.662 106 16 19 ];
         %tmp.662 = getv ? :Rez;
-        symbol [ Strings %tmp.663 93 20 27 ];
+        symbol [ Strings %tmp.663 106 20 27 ];
         %tmp.663 = getv %tmp.662 :Strings;
-        symbol [ Z4 %tmp.664 93 28 30 ];
+        symbol [ Z4 %tmp.664 106 28 30 ];
         %tmp.664 = getv %tmp.663 :Z4;
         %tmp.665 = dup %tmp.660;
         %tmp.666 = aputv %tmp.665 4 %tmp.664;
-        symbol [ Rez %tmp.668 93 32 35 ];
+        symbol [ Rez %tmp.668 106 32 35 ];
         %tmp.668 = getv ? :Rez;
-        symbol [ Strings %tmp.669 93 36 43 ];
+        symbol [ Strings %tmp.669 106 36 43 ];
         %tmp.669 = getv %tmp.668 :Strings;
-        symbol [ Z5 %tmp.670 93 44 46 ];
+        symbol [ Z5 %tmp.670 106 44 46 ];
         %tmp.670 = getv %tmp.669 :Z5;
         %tmp.671 = dup %tmp.666;
         %tmp.672 = aputv %tmp.671 5 %tmp.670;
-        symbol [ Rez %tmp.674 93 48 51 ];
+        symbol [ Rez %tmp.674 106 48 51 ];
         %tmp.674 = getv ? :Rez;
-        symbol [ Strings %tmp.675 93 52 59 ];
+        symbol [ Strings %tmp.675 106 52 59 ];
         %tmp.675 = getv %tmp.674 :Strings;
-        symbol [ Z6 %tmp.676 93 60 62 ];
+        symbol [ Z6 %tmp.676 106 60 62 ];
         %tmp.676 = getv %tmp.675 :Z6;
         %tmp.677 = dup %tmp.672;
         %tmp.678 = aputv %tmp.677 6 %tmp.676;
-        symbol [ Rez %tmp.680 93 64 67 ];
+        symbol [ Rez %tmp.680 106 64 67 ];
         %tmp.680 = getv ? :Rez;
-        symbol [ Strings %tmp.681 93 68 75 ];
+        symbol [ Strings %tmp.681 106 68 75 ];
         %tmp.681 = getv %tmp.680 :Strings;
-        symbol [ Z7 %tmp.682 93 76 78 ];
+        symbol [ Z7 %tmp.682 106 76 78 ];
         %tmp.682 = getv %tmp.681 :Z7;
         %tmp.683 = dup %tmp.678;
         %tmp.684 = aputv %tmp.683 7 %tmp.682;
-        symbol [ Rez %tmp.686 94 16 19 ];
+        symbol [ Rez %tmp.686 107 16 19 ];
         %tmp.686 = getv ? :Rez;
-        symbol [ Strings %tmp.687 94 20 27 ];
+        symbol [ Strings %tmp.687 107 20 27 ];
         %tmp.687 = getv %tmp.686 :Strings;
-        symbol [ Z8 %tmp.688 94 28 30 ];
+        symbol [ Z8 %tmp.688 107 28 30 ];
         %tmp.688 = getv %tmp.687 :Z8;
         %tmp.689 = dup %tmp.684;
         %tmp.690 = aputv %tmp.689 8 %tmp.688;
-        symbol [ Rez %tmp.692 94 32 35 ];
+        symbol [ Rez %tmp.692 107 32 35 ];
         %tmp.692 = getv ? :Rez;
-        symbol [ Strings %tmp.693 94 36 43 ];
+        symbol [ Strings %tmp.693 107 36 43 ];
         %tmp.693 = getv %tmp.692 :Strings;
-        symbol [ Z9 %tmp.694 94 44 46 ];
+        symbol [ Z9 %tmp.694 107 44 46 ];
         %tmp.694 = getv %tmp.693 :Z9;
         %tmp.695 = dup %tmp.690;
         %tmp.696 = aputv %tmp.695 9 %tmp.694;
-        symbol [ Rez %tmp.698 94 48 51 ];
+        symbol [ Rez %tmp.698 107 48 51 ];
         %tmp.698 = getv ? :Rez;
-        symbol [ Strings %tmp.699 94 52 59 ];
+        symbol [ Strings %tmp.699 107 52 59 ];
         %tmp.699 = getv %tmp.698 :Strings;
-        symbol [ Z10 %tmp.700 94 60 63 ];
+        symbol [ Z10 %tmp.700 107 60 63 ];
         %tmp.700 = getv %tmp.699 :Z10;
         %tmp.701 = dup %tmp.696;
         %tmp.702 = aputv %tmp.701 10 %tmp.700;
-        symbol [ Rez %tmp.704 94 65 68 ];
+        symbol [ Rez %tmp.704 107 65 68 ];
         %tmp.704 = getv ? :Rez;
-        symbol [ Strings %tmp.705 94 69 76 ];
+        symbol [ Strings %tmp.705 107 69 76 ];
         %tmp.705 = getv %tmp.704 :Strings;
-        symbol [ Z11 %tmp.706 94 77 80 ];
+        symbol [ Z11 %tmp.706 107 77 80 ];
         %tmp.706 = getv %tmp.705 :Z11;
         %tmp.707 = dup %tmp.702;
         %tmp.708 = aputv %tmp.707 11 %tmp.706;
-        symbol [ Rez %tmp.710 95 16 19 ];
+        symbol [ Rez %tmp.710 108 16 19 ];
         %tmp.710 = getv ? :Rez;
-        symbol [ Strings %tmp.711 95 20 27 ];
+        symbol [ Strings %tmp.711 108 20 27 ];
         %tmp.711 = getv %tmp.710 :Strings;
-        symbol [ Z12 %tmp.712 95 28 31 ];
+        symbol [ Z12 %tmp.712 108 28 31 ];
         %tmp.712 = getv %tmp.711 :Z12;
         %tmp.713 = dup %tmp.708;
         %tmp.714 = aputv %tmp.713 12 %tmp.712;
-        symbol [ Rez %tmp.716 95 33 36 ];
+        symbol [ Rez %tmp.716 108 33 36 ];
         %tmp.716 = getv ? :Rez;
-        symbol [ Strings %tmp.717 95 37 44 ];
+        symbol [ Strings %tmp.717 108 37 44 ];
         %tmp.717 = getv %tmp.716 :Strings;
-        symbol [ Z13 %tmp.718 95 45 48 ];
+        symbol [ Z13 %tmp.718 108 45 48 ];
         %tmp.718 = getv %tmp.717 :Z13;
         %tmp.719 = dup %tmp.714;
         %tmp.720 = aputv %tmp.719 13 %tmp.718;
-        symbol [ Rez %tmp.722 95 50 53 ];
+        symbol [ Rez %tmp.722 108 50 53 ];
         %tmp.722 = getv ? :Rez;
-        symbol [ Strings %tmp.723 95 54 61 ];
+        symbol [ Strings %tmp.723 108 54 61 ];
         %tmp.723 = getv %tmp.722 :Strings;
-        symbol [ Z14 %tmp.724 95 62 65 ];
+        symbol [ Z14 %tmp.724 108 62 65 ];
         %tmp.724 = getv %tmp.723 :Z14;
         %tmp.725 = dup %tmp.720;
         %tmp.726 = aputv %tmp.725 14 %tmp.724;
-        symbol [ Rez %tmp.728 95 67 70 ];
+        symbol [ Rez %tmp.728 108 67 70 ];
         %tmp.728 = getv ? :Rez;
-        symbol [ Strings %tmp.729 95 71 78 ];
+        symbol [ Strings %tmp.729 108 71 78 ];
         %tmp.729 = getv %tmp.728 :Strings;
-        symbol [ Z15 %tmp.730 95 79 82 ];
+        symbol [ Z15 %tmp.730 108 79 82 ];
         %tmp.730 = getv %tmp.729 :Z15;
         %tmp.731 = dup %tmp.726;
         %tmp.732 = aputv %tmp.731 15 %tmp.730;
-        symbol [ Rez %tmp.734 96 16 19 ];
+        symbol [ Rez %tmp.734 109 16 19 ];
         %tmp.734 = getv ? :Rez;
-        symbol [ Strings %tmp.735 96 20 27 ];
+        symbol [ Strings %tmp.735 109 20 27 ];
         %tmp.735 = getv %tmp.734 :Strings;
-        symbol [ Z16 %tmp.736 96 28 31 ];
+        symbol [ Z16 %tmp.736 109 28 31 ];
         %tmp.736 = getv %tmp.735 :Z16;
         %tmp.737 = dup %tmp.732;
         %tmp.738 = aputv %tmp.737 16 %tmp.736;
-        symbol [ Rez %tmp.740 96 33 36 ];
+        symbol [ Rez %tmp.740 109 33 36 ];
         %tmp.740 = getv ? :Rez;
-        symbol [ Strings %tmp.741 96 37 44 ];
+        symbol [ Strings %tmp.741 109 37 44 ];
         %tmp.741 = getv %tmp.740 :Strings;
-        symbol [ Z17 %tmp.742 96 45 48 ];
+        symbol [ Z17 %tmp.742 109 45 48 ];
         %tmp.742 = getv %tmp.741 :Z17;
         %tmp.743 = dup %tmp.738;
         %tmp.744 = aputv %tmp.743 17 %tmp.742;
-        symbol [ Rez %tmp.746 96 50 53 ];
+        symbol [ Rez %tmp.746 109 50 53 ];
         %tmp.746 = getv ? :Rez;
-        symbol [ Strings %tmp.747 96 54 61 ];
+        symbol [ Strings %tmp.747 109 54 61 ];
         %tmp.747 = getv %tmp.746 :Strings;
-        symbol [ Z18 %tmp.748 96 62 65 ];
+        symbol [ Z18 %tmp.748 109 62 65 ];
         %tmp.748 = getv %tmp.747 :Z18;
         %tmp.749 = dup %tmp.744;
         %tmp.750 = aputv %tmp.749 18 %tmp.748;
-        symbol [ Rez %tmp.752 96 67 70 ];
+        symbol [ Rez %tmp.752 109 67 70 ];
         %tmp.752 = getv ? :Rez;
-        symbol [ Strings %tmp.753 96 71 78 ];
+        symbol [ Strings %tmp.753 109 71 78 ];
         %tmp.753 = getv %tmp.752 :Strings;
-        symbol [ Z19 %tmp.754 96 79 82 ];
+        symbol [ Z19 %tmp.754 109 79 82 ];
         %tmp.754 = getv %tmp.753 :Z19;
         %tmp.755 = dup %tmp.750;
         %tmp.756 = aputv %tmp.755 19 %tmp.754;
-        symbol [ Rez %tmp.758 97 16 19 ];
+        symbol [ Rez %tmp.758 110 16 19 ];
         %tmp.758 = getv ? :Rez;
-        symbol [ Strings %tmp.759 97 20 27 ];
+        symbol [ Strings %tmp.759 110 20 27 ];
         %tmp.759 = getv %tmp.758 :Strings;
-        symbol [ Z20 %tmp.760 97 28 31 ];
+        symbol [ Z20 %tmp.760 110 28 31 ];
         %tmp.760 = getv %tmp.759 :Z20;
         %tmp.761 = dup %tmp.756;
         %tmp.762 = aputv %tmp.761 20 %tmp.760;
-        symbol [ Rez %tmp.764 97 33 36 ];
+        symbol [ Rez %tmp.764 110 33 36 ];
         %tmp.764 = getv ? :Rez;
-        symbol [ Strings %tmp.765 97 37 44 ];
+        symbol [ Strings %tmp.765 110 37 44 ];
         %tmp.765 = getv %tmp.764 :Strings;
-        symbol [ Z21 %tmp.766 97 45 48 ];
+        symbol [ Z21 %tmp.766 110 45 48 ];
         %tmp.766 = getv %tmp.765 :Z21;
         %tmp.767 = dup %tmp.762;
         %tmp.768 = aputv %tmp.767 21 %tmp.766;
-        symbol [ Rez %tmp.770 97 50 53 ];
+        symbol [ Rez %tmp.770 110 50 53 ];
         %tmp.770 = getv ? :Rez;
-        symbol [ Strings %tmp.771 97 54 61 ];
+        symbol [ Strings %tmp.771 110 54 61 ];
         %tmp.771 = getv %tmp.770 :Strings;
-        symbol [ Z22 %tmp.772 97 62 65 ];
+        symbol [ Z22 %tmp.772 110 62 65 ];
         %tmp.772 = getv %tmp.771 :Z22;
         %tmp.773 = dup %tmp.768;
         %tmp.774 = aputv %tmp.773 22 %tmp.772;
-        symbol [ Rez %tmp.776 97 67 70 ];
+        symbol [ Rez %tmp.776 110 67 70 ];
         %tmp.776 = getv ? :Rez;
-        symbol [ Strings %tmp.777 97 71 78 ];
+        symbol [ Strings %tmp.777 110 71 78 ];
         %tmp.777 = getv %tmp.776 :Strings;
-        symbol [ Z23 %tmp.778 97 79 82 ];
+        symbol [ Z23 %tmp.778 110 79 82 ];
         %tmp.778 = getv %tmp.777 :Z23;
         %tmp.779 = dup %tmp.774;
         %tmp.780 = aputv %tmp.779 23 %tmp.778;
-        symbol [ Rez %tmp.782 98 16 19 ];
+        symbol [ Rez %tmp.782 111 16 19 ];
         %tmp.782 = getv ? :Rez;
-        symbol [ Strings %tmp.783 98 20 27 ];
+        symbol [ Strings %tmp.783 111 20 27 ];
         %tmp.783 = getv %tmp.782 :Strings;
-        symbol [ Z24 %tmp.784 98 28 31 ];
+        symbol [ Z24 %tmp.784 111 28 31 ];
         %tmp.784 = getv %tmp.783 :Z24;
         %tmp.785 = dup %tmp.780;
         %tmp.786 = aputv %tmp.785 24 %tmp.784;
-        symbol [ Rez %tmp.788 98 33 36 ];
+        symbol [ Rez %tmp.788 111 33 36 ];
         %tmp.788 = getv ? :Rez;
-        symbol [ Strings %tmp.789 98 37 44 ];
+        symbol [ Strings %tmp.789 111 37 44 ];
         %tmp.789 = getv %tmp.788 :Strings;
-        symbol [ Z25 %tmp.790 98 45 48 ];
+        symbol [ Z25 %tmp.790 111 45 48 ];
         %tmp.790 = getv %tmp.789 :Z25;
         %tmp.791 = dup %tmp.786;
         %tmp.792 = aputv %tmp.791 25 %tmp.790;
-        symbol [ Rez %tmp.794 98 50 53 ];
+        symbol [ Rez %tmp.794 111 50 53 ];
         %tmp.794 = getv ? :Rez;
-        symbol [ Strings %tmp.795 98 54 61 ];
+        symbol [ Strings %tmp.795 111 54 61 ];
         %tmp.795 = getv %tmp.794 :Strings;
-        symbol [ Z26 %tmp.796 98 62 65 ];
+        symbol [ Z26 %tmp.796 111 62 65 ];
         %tmp.796 = getv %tmp.795 :Z26;
         %tmp.797 = dup %tmp.792;
         %tmp.798 = aputv %tmp.797 26 %tmp.796;
         ret %tmp.798;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_90_32_100_8_stop:
-        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_90_15_100_8_if_end;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_90_15_100_8_if_end:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_88_15_100_8_if_end:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_86_15_100_8_if_end:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_83_15_100_8_if_end:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_81_15_100_8_if_end:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_79_15_100_8_if_end:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_77_15_100_8_if_end:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_75_15_100_8_if_end:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_73_15_100_8_if_end:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_71_15_100_8_if_end:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_67_15_100_8_if_end:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_48_8_100_8_if_end:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 101 8 ]
-        %tmp.799 = newa 2;
-        symbol [ Rez %tmp.801 101 16 19 ];
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_103_32_113_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_103_15_113_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_103_15_113_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_101_15_113_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_99_15_113_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_96_15_113_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_94_15_113_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_92_15_113_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_90_15_113_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_88_15_113_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_86_15_113_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_84_15_113_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_80_15_113_8_if_end:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_61_8_113_8_if_end:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 114 8 ]
+        %tmp.799 = newa 3;
+        symbol [ Rez %tmp.801 114 16 19 ];
         %tmp.801 = getv ? :Rez;
-        symbol [ Strings %tmp.802 101 20 27 ];
+        symbol [ Strings %tmp.802 114 20 27 ];
         %tmp.802 = getv %tmp.801 :Strings;
-        symbol [ L0 %tmp.803 101 28 30 ];
+        symbol [ L0 %tmp.803 114 28 30 ];
         %tmp.803 = getv %tmp.802 :L0;
         %tmp.804 = dup %tmp.799;
         %tmp.805 = aputv %tmp.804 0 %tmp.803;
-        symbol [ Rez %tmp.807 101 32 35 ];
+        symbol [ Rez %tmp.807 114 32 35 ];
         %tmp.807 = getv ? :Rez;
-        symbol [ Strings %tmp.808 101 36 43 ];
+        symbol [ Strings %tmp.808 114 36 43 ];
         %tmp.808 = getv %tmp.807 :Strings;
-        symbol [ L1 %tmp.809 101 44 46 ];
+        symbol [ L1 %tmp.809 114 44 46 ];
         %tmp.809 = getv %tmp.808 :L1;
         %tmp.810 = dup %tmp.805;
         %tmp.811 = aputv %tmp.810 1 %tmp.809;
-        ret %tmp.811;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_47_28_102_4_stop:
+        symbol [ Rez %tmp.813 114 48 51 ];
+        %tmp.813 = getv ? :Rez;
+        symbol [ Strings %tmp.814 114 52 59 ];
+        %tmp.814 = getv %tmp.813 :Strings;
+        symbol [ L2 %tmp.815 114 60 62 ];
+        %tmp.815 = getv %tmp.814 :L2;
+        %tmp.816 = dup %tmp.811;
+        %tmp.817 = aputv %tmp.816 2 %tmp.815;
+        ret %tmp.817;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_60_28_115_4_stop:
     }
-    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 104; @symbol_functiondef = [optionName,104,13,23]; @symbol_param<0> = [group,104,24,29]; @symbol_param<1> = [value,104,31,36]; ]
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 117; @symbol_functiondef = [optionName,117,13,23]; @symbol_param<0> = [group,117,24,29]; @symbol_param<1> = [value,117,31,36]; ]
     function optionName(group, value) {
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_104_38_110_4_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 105 8 ]
-        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_104_38_110_4_start" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_104_38_110_4_stop" ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_117_38_123_4_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 118 8 ]
+        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_117_38_123_4_start" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_117_38_123_4_stop" ]
         %opts.1 = local;
-        symbol [ opts %opts.1 105 12 16 ];
+        symbol [ opts %opts.1 118 12 16 ];
         %tmp.1 = self;
-        symbol [ options %tmp.2 105 19 26 ];
+        symbol [ options %tmp.2 118 19 26 ];
         %tmp.2 = getv function %tmp.1 :options;
         %tmp.3 = lgetv %group;
-        symbol [ group %tmp.3 105 27 32 ];
+        symbol [ group %tmp.3 118 27 32 ];
         %tmp.4 = invoke %tmp.1 %tmp.2(%tmp.3);
         lputv %opts.1 %tmp.4;
-        symbol [ opts %opts.1 105 12 16 ];
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 106 8 ]
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_106_8_108_8_if_stmt:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_106_12_106_44_begin:
+        symbol [ opts %opts.1 118 12 16 ];
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 119 8 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_119_8_121_8_if_stmt:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_119_12_119_44_begin:
         %tmp.5 = lgetv %value;
-        symbol [ value %tmp.5 106 12 17 ];
+        symbol [ value %tmp.5 119 12 17 ];
         %tmp.6 = 0;
         %tmp.7 = lt %tmp.5 %tmp.6;
-        bt %tmp.7 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_106_8_108_8_if_true;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_106_25_106_44_false:
+        bt %tmp.7 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_119_8_121_8_if_true;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_119_25_119_44_false:
         %tmp.8 = lgetv %value;
-        symbol [ value %tmp.8 106 25 30 ];
+        symbol [ value %tmp.8 119 25 30 ];
         %tmp.9 = lgetv %opts.1;
-        symbol [ opts %tmp.9 106 34 38 ];
-        symbol [ size %tmp.10 106 39 43 ];
+        symbol [ opts %tmp.9 119 34 38 ];
+        symbol [ size %tmp.10 119 39 43 ];
         %tmp.10 = getv function %tmp.9 :size;
         %tmp.11 = invoke %tmp.9 %tmp.10();
         %tmp.12 = gte %tmp.8 %tmp.11;
         push %tmp.12;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_106_25_106_44_end:
-        %tmp.13 = phi [%tmp.7 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_106_12_106_44_begin] [%tmp.12 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_106_25_106_44_false] [%tmp.13 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_106_25_106_44_end];
-        bf %tmp.13 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_106_8_108_8_if_end;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_106_8_108_8_if_true:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_106_47_108_8_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 107 12 ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_119_25_119_44_end:
+        %tmp.13 = phi [%tmp.7 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_119_12_119_44_begin] [%tmp.12 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_119_25_119_44_false] [%tmp.13 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_119_25_119_44_end];
+        bf %tmp.13 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_119_8_121_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_119_8_121_8_if_true:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_119_47_121_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 120 12 ]
         %tmp.14 = 0;
         lputv %value %tmp.14;
-        symbol [ value %value 107 12 17 ];
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_106_47_108_8_stop:
-        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_106_8_108_8_if_end;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_106_8_108_8_if_end:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 109 8 ]
-        symbol [ WatchUi %tmp.15 109 15 22 ];
+        symbol [ value %value 120 12 17 ];
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_119_47_121_8_stop:
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_119_8_121_8_if_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_119_8_121_8_if_end:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 122 8 ]
+        symbol [ WatchUi %tmp.15 122 15 22 ];
         %tmp.15 = getm $.Toybox.WatchUi;
-        symbol [ loadResource %tmp.16 109 23 35 ];
+        symbol [ loadResource %tmp.16 122 23 35 ];
         %tmp.16 = getv function %tmp.15 :loadResource;
         %tmp.17 = lgetv %opts.1;
-        symbol [ opts %tmp.17 109 36 40 ];
+        symbol [ opts %tmp.17 122 36 40 ];
         %tmp.18 = lgetv %value;
-        symbol [ value %tmp.18 109 41 46 ];
+        symbol [ value %tmp.18 122 41 46 ];
         %tmp.19 = agetv %tmp.17 %tmp.18;
         %tmp.20 = invoke %tmp.15 %tmp.16(%tmp.19);
         ret %tmp.20;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_104_38_110_4_stop:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_117_38_123_4_stop:
     }
-    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 112; @symbol_functiondef = [buildMain,112,13,22]; ]
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 125; @symbol_functiondef = [buildMain,125,13,22]; ]
     function buildMain() {
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_112_25_121_4_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 113 8 ]
-        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_112_25_121_4_start" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_112_25_121_4_stop" ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_125_25_135_4_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 126 8 ]
+        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_125_25_135_4_start" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_125_25_135_4_stop" ]
         %menu.1 = local;
-        symbol [ menu %menu.1 113 12 16 ];
-        symbol [ WatchUi %tmp.3 113 23 30 ];
+        symbol [ menu %menu.1 126 12 16 ];
+        symbol [ WatchUi %tmp.3 126 23 30 ];
         %tmp.3 = getm $.Toybox.WatchUi;
-        symbol [ Menu2 %tmp.4 113 31 36 ];
+        symbol [ Menu2 %tmp.4 126 31 36 ];
         %tmp.4 = getv function ? %tmp.3 :Menu2;
         %tmp.5 = newd 1;
         %tmp.7 = const :title;
-        symbol [ title %tmp.7 113 39 44 const ];
-        symbol [ Rez %tmp.9 113 48 51 ];
+        symbol [ title %tmp.7 126 39 44 const ];
+        symbol [ Rez %tmp.9 126 48 51 ];
         %tmp.9 = getv ? :Rez;
-        symbol [ Strings %tmp.10 113 52 59 ];
+        symbol [ Strings %tmp.10 126 52 59 ];
         %tmp.10 = getv %tmp.9 :Strings;
-        symbol [ AppName %tmp.11 113 60 67 ];
+        symbol [ AppName %tmp.11 126 60 67 ];
         %tmp.11 = getv %tmp.10 :AppName;
         %tmp.12 = dup %tmp.5;
         %tmp.13 = aputv %tmp.12 %tmp.7 %tmp.11;
         %tmp.1 = newc %tmp.4 (%tmp.13);
         lputv %menu.1 %tmp.1;
-        symbol [ menu %menu.1 113 12 16 ];
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 114 8 ]
-        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_112_25_121_4_start" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_112_25_121_4_stop" ]
+        symbol [ menu %menu.1 126 12 16 ];
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 127 8 ]
+        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_125_25_135_4_start" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_125_25_135_4_stop" ]
         %list.2 = local;
-        symbol [ list %list.2 114 12 16 ];
+        symbol [ list %list.2 127 12 16 ];
         %tmp.14 = self;
-        symbol [ all %tmp.15 114 19 22 ];
+        symbol [ all %tmp.15 127 19 22 ];
         %tmp.15 = getv function %tmp.14 :all;
         %tmp.16 = invoke %tmp.14 %tmp.15();
         lputv %list.2 %tmp.16;
-        symbol [ list %list.2 114 12 16 ];
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 115 8 ]
-        for @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_115_8_119_8_for_test @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_115_8_119_8_for_incr @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_115_8_119_8_for_end;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_115_8_119_8_for_init:
-        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_115_8_119_8_for_begin" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_115_8_119_8_for_end" ]
+        symbol [ list %list.2 127 12 16 ];
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 128 8 ]
+        for @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_128_8_133_8_for_test @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_128_8_133_8_for_incr @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_128_8_133_8_for_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_128_8_133_8_for_init:
+        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_128_8_133_8_for_begin" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_128_8_133_8_for_end" ]
         %i.3 = local;
-        symbol [ i %i.3 115 17 18 ];
+        symbol [ i %i.3 128 17 18 ];
         %tmp.17 = 0;
         lputv %i.3 %tmp.17;
-        symbol [ i %i.3 115 17 18 ];
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_115_8_119_8_for_test:
+        symbol [ i %i.3 128 17 18 ];
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_128_8_133_8_for_test:
         %tmp.18 = lgetv %i.3;
-        symbol [ i %tmp.18 115 24 25 ];
+        symbol [ i %tmp.18 128 24 25 ];
         %tmp.19 = lgetv %list.2;
-        symbol [ list %tmp.19 115 28 32 ];
-        symbol [ size %tmp.20 115 33 37 ];
+        symbol [ list %tmp.19 128 28 32 ];
+        symbol [ size %tmp.20 128 33 37 ];
         %tmp.20 = getv function %tmp.19 :size;
         %tmp.21 = invoke %tmp.19 %tmp.20();
         %tmp.22 = lt %tmp.18 %tmp.21;
-        bf %tmp.22 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_115_8_119_8_for_end;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_115_8_119_8_for_begin:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_115_46_119_8_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 116 12 ]
-        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_115_46_119_8_start" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_115_46_119_8_stop" ]
+        bf %tmp.22 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_128_8_133_8_for_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_128_8_133_8_for_begin:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_128_46_133_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 129 12 ]
+        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_128_46_133_8_start" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_128_46_133_8_stop" ]
         %s.4 = local;
-        symbol [ s %s.4 116 16 17 ];
+        symbol [ s %s.4 129 16 17 ];
         %tmp.23 = lgetv %list.2;
-        symbol [ list %tmp.23 116 20 24 ];
+        symbol [ list %tmp.23 129 20 24 ];
         %tmp.24 = lgetv %i.3;
-        symbol [ i %tmp.24 116 25 26 ];
+        symbol [ i %tmp.24 129 25 26 ];
         %tmp.25 = agetv %tmp.23 %tmp.24;
         lputv %s.4 %tmp.25;
-        symbol [ s %s.4 116 16 17 ];
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 117 12 ]
+        symbol [ s %s.4 129 16 17 ];
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 130 12 ]
         %tmp.26 = lgetv %menu.1;
-        symbol [ menu %tmp.26 117 12 16 ];
-        symbol [ addItem %tmp.27 117 17 24 ];
+        symbol [ menu %tmp.26 130 12 16 ];
+        symbol [ addItem %tmp.27 130 17 24 ];
         %tmp.27 = getv function %tmp.26 :addItem;
-        symbol [ WatchUi %tmp.30 117 29 36 ];
+        symbol [ WatchUi %tmp.30 130 29 36 ];
         %tmp.30 = getm $.Toybox.WatchUi;
-        symbol [ MenuItem %tmp.31 117 37 45 ];
+        symbol [ MenuItem %tmp.31 130 37 45 ];
         %tmp.31 = getv function ? %tmp.30 :MenuItem;
-        symbol [ WatchUi %tmp.32 118 16 23 ];
+        symbol [ WatchUi %tmp.32 131 16 23 ];
         %tmp.32 = getm $.Toybox.WatchUi;
-        symbol [ loadResource %tmp.33 118 24 36 ];
+        symbol [ loadResource %tmp.33 131 24 36 ];
         %tmp.33 = getv function %tmp.32 :loadResource;
         %tmp.34 = lgetv %s.4;
-        symbol [ s %tmp.34 118 37 38 ];
+        symbol [ s %tmp.34 131 37 38 ];
         %tmp.35 = 1;
         %tmp.36 = agetv %tmp.34 %tmp.35;
         %tmp.37 = invoke %tmp.32 %tmp.33(%tmp.36);
         %tmp.38 = self;
-        symbol [ optionName %tmp.39 118 44 54 ];
+        symbol [ optionName %tmp.39 131 44 54 ];
         %tmp.39 = getv function %tmp.38 :optionName;
         %tmp.40 = lgetv %s.4;
-        symbol [ s %tmp.40 118 55 56 ];
+        symbol [ s %tmp.40 131 55 56 ];
         %tmp.41 = 2;
         %tmp.42 = agetv %tmp.40 %tmp.41;
         %tmp.43 = self;
-        symbol [ get %tmp.44 118 61 64 ];
+        symbol [ get %tmp.44 131 61 64 ];
         %tmp.44 = getv function %tmp.43 :get;
         %tmp.45 = lgetv %s.4;
-        symbol [ s %tmp.45 118 65 66 ];
+        symbol [ s %tmp.45 131 65 66 ];
         %tmp.46 = 0;
         %tmp.47 = agetv %tmp.45 %tmp.46;
         %tmp.48 = 0;
         %tmp.49 = invoke %tmp.43 %tmp.44(%tmp.47, %tmp.48);
         %tmp.50 = invoke %tmp.38 %tmp.39(%tmp.42, %tmp.49);
         %tmp.51 = lgetv %i.3;
-        symbol [ i %tmp.51 118 76 77 ];
-        %tmp.52 = null;
-        %tmp.28 = newc %tmp.31 (%tmp.37, %tmp.50, %tmp.51, %tmp.52);
+        symbol [ i %tmp.51 131 76 77 ];
+        %tmp.52 = newd 1;
+        %tmp.54 = const :icon;
+        symbol [ icon %tmp.54 132 18 22 const ];
+        symbol [ MenuIcon %tmp.58 132 30 38 ];
+        %tmp.58 = getv ? :MenuIcon;
+        %tmp.59 = lgetv %s.4;
+        symbol [ s %tmp.59 132 39 40 ];
+        %tmp.60 = 3;
+        %tmp.61 = agetv %tmp.59 %tmp.60;
+        %tmp.55 = newc %tmp.58 (%tmp.61);
+        %tmp.62 = dup %tmp.52;
+        %tmp.63 = aputv %tmp.62 %tmp.54 %tmp.55;
+        %tmp.28 = newc %tmp.31 (%tmp.37, %tmp.50, %tmp.51, %tmp.63);
         invoke %tmp.26 %tmp.27(%tmp.28);
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_115_46_119_8_stop:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_115_8_119_8_for_incr:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 115 ]
-        %tmp.55 = lgetv %i.3;
-        symbol [ i %tmp.55 115 41 42 ];
-        %tmp.56 = add %tmp.55 1;
-        lputv %i.3 %tmp.56;
-        symbol [ i %i.3 115 41 42 ];
-        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_115_8_119_8_for_test;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_115_8_119_8_for_end:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 120 8 ]
-        %tmp.57 = lgetv %menu.1;
-        symbol [ menu %tmp.57 120 15 19 ];
-        ret %tmp.57;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_112_25_121_4_stop:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_128_46_133_8_stop:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_128_8_133_8_for_incr:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 128 ]
+        %tmp.66 = lgetv %i.3;
+        symbol [ i %tmp.66 128 41 42 ];
+        %tmp.67 = add %tmp.66 1;
+        lputv %i.3 %tmp.67;
+        symbol [ i %i.3 128 41 42 ];
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_128_8_133_8_for_test;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_128_8_133_8_for_end:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 134 8 ]
+        %tmp.68 = lgetv %menu.1;
+        symbol [ menu %tmp.68 134 15 19 ];
+        ret %tmp.68;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_125_25_135_4_stop:
     }
 }
-[ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 124; @symbol_classdef = [SettingsMainDelegate,124,6,26]; @symbol_extends<0> = [WatchUi,124,35,42]; @symbol_extends<1> = [Menu2InputDelegate,124,43,61]; ]
+[ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 138; @symbol_classdef = [SettingsMainDelegate,138,6,26]; @symbol_extends<0> = [WatchUi,138,35,42]; @symbol_extends<1> = [Menu2InputDelegate,138,43,61]; ]
 class SettingsMainDelegate extends WatchUi.Menu2InputDelegate {
-    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 124; ]
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 138; ]
     <init> {
     }
-    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 124; ]
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 138; ]
     static
     <init> {
     }
-    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 125; @symbol_functiondef = [initialize,125,13,23]; ]
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 139; @symbol_functiondef = [initialize,139,13,23]; ]
     function initialize() as Void {
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_125_26_127_4_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 126 8 ]
-        symbol [ Menu2InputDelegate %tmp.2 126 8 26 ];
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_139_26_141_4_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 140 8 ]
+        symbol [ Menu2InputDelegate %tmp.2 140 8 26 ];
         %tmp.2 = getv ? :Menu2InputDelegate;
-        symbol [ initialize %tmp.3 126 27 37 ];
+        symbol [ initialize %tmp.3 140 27 37 ];
         %tmp.3 = getv function %tmp.2 :initialize;
         invoke %tmp.2 %tmp.3();
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_125_26_127_4_stop:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_139_26_141_4_stop:
     }
-    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 129; @symbol_functiondef = [onSelect,129,13,21]; @symbol_param<0> = [item,129,22,26]; ]
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 143; @symbol_functiondef = [onSelect,143,13,21]; @symbol_param<0> = [item,143,22,26]; ]
     function onSelect(item) {
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_129_28_138_4_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 130 8 ]
-        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_129_28_138_4_start" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_129_28_138_4_stop" ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_143_28_153_4_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 144 8 ]
+        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_143_28_153_4_start" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_143_28_153_4_stop" ]
         %s.1 = local;
-        symbol [ s %s.1 130 12 13 ];
-        symbol [ Settings %tmp.2 130 16 24 ];
+        symbol [ s %s.1 144 12 13 ];
+        symbol [ Settings %tmp.2 144 16 24 ];
         %tmp.2 = getv ? :Settings;
-        symbol [ all %tmp.3 130 25 28 ];
+        symbol [ all %tmp.3 144 25 28 ];
         %tmp.3 = getv function %tmp.2 :all;
         %tmp.4 = invoke %tmp.2 %tmp.3();
         %tmp.5 = lgetv %item;
-        symbol [ item %tmp.5 130 31 35 ];
-        symbol [ getId %tmp.6 130 36 41 ];
+        symbol [ item %tmp.5 144 31 35 ];
+        symbol [ getId %tmp.6 144 36 41 ];
         %tmp.6 = getv function %tmp.5 :getId;
         %tmp.7 = invoke %tmp.5 %tmp.6();
         %tmp.8 = agetv %tmp.4 %tmp.7;
         lputv %s.1 %tmp.8;
-        symbol [ s %s.1 130 12 13 ];
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 131 8 ]
-        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_129_28_138_4_start" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_129_28_138_4_stop" ]
+        symbol [ s %s.1 144 12 13 ];
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 145 8 ]
+        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_143_28_153_4_start" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_143_28_153_4_stop" ]
         %current.2 = local;
-        symbol [ current %current.2 131 12 19 ];
-        symbol [ Settings %tmp.10 131 22 30 ];
+        symbol [ current %current.2 145 12 19 ];
+        symbol [ Settings %tmp.10 145 22 30 ];
         %tmp.10 = getv ? :Settings;
-        symbol [ get %tmp.11 131 31 34 ];
+        symbol [ get %tmp.11 145 31 34 ];
         %tmp.11 = getv function %tmp.10 :get;
         %tmp.12 = lgetv %s.1;
-        symbol [ s %tmp.12 131 35 36 ];
+        symbol [ s %tmp.12 145 35 36 ];
         %tmp.13 = 0;
         %tmp.14 = agetv %tmp.12 %tmp.13;
         %tmp.15 = 0;
         %tmp.16 = invoke %tmp.10 %tmp.11(%tmp.14, %tmp.15);
         lputv %current.2 %tmp.16;
-        symbol [ current %current.2 131 12 19 ];
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 132 8 ]
-        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_129_28_138_4_start" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_129_28_138_4_stop" ]
+        symbol [ current %current.2 145 12 19 ];
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 146 8 ]
+        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_143_28_153_4_start" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_143_28_153_4_stop" ]
         %opts.3 = local;
-        symbol [ opts %opts.3 132 12 16 ];
-        symbol [ Settings %tmp.18 132 19 27 ];
+        symbol [ opts %opts.3 146 12 16 ];
+        symbol [ Settings %tmp.18 146 19 27 ];
         %tmp.18 = getv ? :Settings;
-        symbol [ options %tmp.19 132 28 35 ];
+        symbol [ options %tmp.19 146 28 35 ];
         %tmp.19 = getv function %tmp.18 :options;
         %tmp.20 = lgetv %s.1;
-        symbol [ s %tmp.20 132 36 37 ];
+        symbol [ s %tmp.20 146 36 37 ];
         %tmp.21 = 2;
         %tmp.22 = agetv %tmp.20 %tmp.21;
         %tmp.23 = invoke %tmp.18 %tmp.19(%tmp.22);
         lputv %opts.3 %tmp.23;
-        symbol [ opts %opts.3 132 12 16 ];
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 133 8 ]
-        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_129_28_138_4_start" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_129_28_138_4_stop" ]
+        symbol [ opts %opts.3 146 12 16 ];
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 147 8 ]
+        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_143_28_153_4_start" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_143_28_153_4_stop" ]
         %menu.4 = local;
-        symbol [ menu %menu.4 133 12 16 ];
-        symbol [ WatchUi %tmp.26 133 23 30 ];
+        symbol [ menu %menu.4 147 12 16 ];
+        symbol [ WatchUi %tmp.26 147 23 30 ];
         %tmp.26 = getm $.Toybox.WatchUi;
-        symbol [ Menu2 %tmp.27 133 31 36 ];
+        symbol [ Menu2 %tmp.27 147 31 36 ];
         %tmp.27 = getv function ? %tmp.26 :Menu2;
         %tmp.28 = newd 2;
         %tmp.30 = const :title;
-        symbol [ title %tmp.30 133 39 44 const ];
+        symbol [ title %tmp.30 147 39 44 const ];
         %tmp.31 = lgetv %s.1;
-        symbol [ s %tmp.31 133 48 49 ];
+        symbol [ s %tmp.31 147 48 49 ];
         %tmp.32 = 1;
         %tmp.33 = agetv %tmp.31 %tmp.32;
         %tmp.34 = dup %tmp.28;
         %tmp.35 = aputv %tmp.34 %tmp.30 %tmp.33;
         %tmp.37 = const :focus;
-        symbol [ focus %tmp.37 133 55 60 const ];
+        symbol [ focus %tmp.37 147 55 60 const ];
         %tmp.38 = lgetv %current.2;
-        symbol [ current %tmp.38 133 64 71 ];
+        symbol [ current %tmp.38 147 64 71 ];
         %tmp.39 = dup %tmp.35;
         %tmp.40 = aputv %tmp.39 %tmp.37 %tmp.38;
         %tmp.24 = newc %tmp.27 (%tmp.40);
         lputv %menu.4 %tmp.24;
-        symbol [ menu %menu.4 133 12 16 ];
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 134 8 ]
-        for @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_134_8_136_8_for_test @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_134_8_136_8_for_incr @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_134_8_136_8_for_end;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_134_8_136_8_for_init:
-        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_134_8_136_8_for_begin" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_134_8_136_8_for_end" ]
+        symbol [ menu %menu.4 147 12 16 ];
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 148 8 ]
+        for @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_148_8_151_8_for_test @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_148_8_151_8_for_incr @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_148_8_151_8_for_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_148_8_151_8_for_init:
+        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_148_8_151_8_for_begin" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_148_8_151_8_for_end" ]
         %i.5 = local;
-        symbol [ i %i.5 134 17 18 ];
+        symbol [ i %i.5 148 17 18 ];
         %tmp.41 = 0;
         lputv %i.5 %tmp.41;
-        symbol [ i %i.5 134 17 18 ];
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_134_8_136_8_for_test:
+        symbol [ i %i.5 148 17 18 ];
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_148_8_151_8_for_test:
         %tmp.42 = lgetv %i.5;
-        symbol [ i %tmp.42 134 24 25 ];
+        symbol [ i %tmp.42 148 24 25 ];
         %tmp.43 = lgetv %opts.3;
-        symbol [ opts %tmp.43 134 28 32 ];
-        symbol [ size %tmp.44 134 33 37 ];
+        symbol [ opts %tmp.43 148 28 32 ];
+        symbol [ size %tmp.44 148 33 37 ];
         %tmp.44 = getv function %tmp.43 :size;
         %tmp.45 = invoke %tmp.43 %tmp.44();
         %tmp.46 = lt %tmp.42 %tmp.45;
-        bf %tmp.46 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_134_8_136_8_for_end;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_134_8_136_8_for_begin:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_134_46_136_8_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 135 12 ]
+        bf %tmp.46 @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_148_8_151_8_for_end;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_148_8_151_8_for_begin:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_148_46_151_8_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 149 12 ]
         %tmp.47 = lgetv %menu.4;
-        symbol [ menu %tmp.47 135 12 16 ];
-        symbol [ addItem %tmp.48 135 17 24 ];
+        symbol [ menu %tmp.47 149 12 16 ];
+        symbol [ addItem %tmp.48 149 17 24 ];
         %tmp.48 = getv function %tmp.47 :addItem;
-        symbol [ WatchUi %tmp.51 135 29 36 ];
+        symbol [ WatchUi %tmp.51 149 29 36 ];
         %tmp.51 = getm $.Toybox.WatchUi;
-        symbol [ MenuItem %tmp.52 135 37 45 ];
+        symbol [ MenuItem %tmp.52 149 37 45 ];
         %tmp.52 = getv function ? %tmp.51 :MenuItem;
-        symbol [ WatchUi %tmp.53 135 46 53 ];
+        symbol [ WatchUi %tmp.53 149 46 53 ];
         %tmp.53 = getm $.Toybox.WatchUi;
-        symbol [ loadResource %tmp.54 135 54 66 ];
+        symbol [ loadResource %tmp.54 149 54 66 ];
         %tmp.54 = getv function %tmp.53 :loadResource;
         %tmp.55 = lgetv %opts.3;
-        symbol [ opts %tmp.55 135 67 71 ];
+        symbol [ opts %tmp.55 149 67 71 ];
         %tmp.56 = lgetv %i.5;
-        symbol [ i %tmp.56 135 72 73 ];
+        symbol [ i %tmp.56 149 72 73 ];
         %tmp.57 = agetv %tmp.55 %tmp.56;
         %tmp.58 = invoke %tmp.53 %tmp.54(%tmp.57);
         %tmp.59 = null;
         %tmp.60 = lgetv %i.5;
-        symbol [ i %tmp.60 135 83 84 ];
-        %tmp.61 = null;
-        %tmp.49 = newc %tmp.52 (%tmp.58, %tmp.59, %tmp.60, %tmp.61);
+        symbol [ i %tmp.60 149 83 84 ];
+        %tmp.61 = newd 1;
+        %tmp.63 = const :icon;
+        symbol [ icon %tmp.63 150 18 22 const ];
+        symbol [ MenuIcon %tmp.67 150 30 38 ];
+        %tmp.67 = getv ? :MenuIcon;
+        symbol [ Icons %tmp.69 150 39 44 ];
+        %tmp.69 = getv ? :Icons;
+        symbol [ option %tmp.70 150 45 51 ];
+        %tmp.70 = getv function %tmp.69 :option;
+        %tmp.71 = lgetv %s.1;
+        symbol [ s %tmp.71 150 52 53 ];
+        %tmp.72 = 2;
+        %tmp.73 = agetv %tmp.71 %tmp.72;
+        %tmp.74 = lgetv %i.5;
+        symbol [ i %tmp.74 150 58 59 ];
+        %tmp.75 = lgetv %s.1;
+        symbol [ s %tmp.75 150 61 62 ];
+        %tmp.76 = 3;
+        %tmp.77 = agetv %tmp.75 %tmp.76;
+        %tmp.78 = invoke %tmp.69 %tmp.70(%tmp.73, %tmp.74, %tmp.77);
+        %tmp.64 = newc %tmp.67 (%tmp.78);
+        %tmp.79 = dup %tmp.61;
+        %tmp.80 = aputv %tmp.79 %tmp.63 %tmp.64;
+        %tmp.49 = newc %tmp.52 (%tmp.58, %tmp.59, %tmp.60, %tmp.80);
         invoke %tmp.47 %tmp.48(%tmp.49);
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_134_46_136_8_stop:
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_134_8_136_8_for_incr:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 134 ]
-        %tmp.64 = lgetv %i.5;
-        symbol [ i %tmp.64 134 41 42 ];
-        %tmp.65 = add %tmp.64 1;
-        lputv %i.5 %tmp.65;
-        symbol [ i %i.5 134 41 42 ];
-        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_134_8_136_8_for_test;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_134_8_136_8_for_end:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 137 8 ]
-        symbol [ WatchUi %tmp.66 137 8 15 ];
-        %tmp.66 = getm $.Toybox.WatchUi;
-        symbol [ pushView %tmp.67 137 16 24 ];
-        %tmp.67 = getv function %tmp.66 :pushView;
-        %tmp.68 = lgetv %menu.4;
-        symbol [ menu %tmp.68 137 25 29 ];
-        symbol [ SettingsOptionDelegate %tmp.72 137 35 57 ];
-        %tmp.72 = getv ? :SettingsOptionDelegate;
-        %tmp.73 = lgetv %s.1;
-        symbol [ s %tmp.73 137 58 59 ];
-        %tmp.74 = lgetv %item;
-        symbol [ item %tmp.74 137 61 65 ];
-        %tmp.69 = newc %tmp.72 (%tmp.73, %tmp.74);
-        symbol [ WatchUi %tmp.75 137 68 75 ];
-        %tmp.75 = getm $.Toybox.WatchUi;
-        symbol [ SLIDE_LEFT %tmp.76 137 76 86 ];
-        %tmp.76 = getv %tmp.75 :SLIDE_LEFT;
-        invoke %tmp.66 %tmp.67(%tmp.68, %tmp.69, %tmp.76);
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_129_28_138_4_stop:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_148_46_151_8_stop:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_148_8_151_8_for_incr:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 148 ]
+        %tmp.83 = lgetv %i.5;
+        symbol [ i %tmp.83 148 41 42 ];
+        %tmp.84 = add %tmp.83 1;
+        lputv %i.5 %tmp.84;
+        symbol [ i %i.5 148 41 42 ];
+        goto @_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_148_8_151_8_for_test;
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_148_8_151_8_for_end:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 152 8 ]
+        symbol [ WatchUi %tmp.85 152 8 15 ];
+        %tmp.85 = getm $.Toybox.WatchUi;
+        symbol [ pushView %tmp.86 152 16 24 ];
+        %tmp.86 = getv function %tmp.85 :pushView;
+        %tmp.87 = lgetv %menu.4;
+        symbol [ menu %tmp.87 152 25 29 ];
+        symbol [ SettingsOptionDelegate %tmp.91 152 35 57 ];
+        %tmp.91 = getv ? :SettingsOptionDelegate;
+        %tmp.92 = lgetv %s.1;
+        symbol [ s %tmp.92 152 58 59 ];
+        %tmp.93 = lgetv %item;
+        symbol [ item %tmp.93 152 61 65 ];
+        %tmp.88 = newc %tmp.91 (%tmp.92, %tmp.93);
+        symbol [ WatchUi %tmp.94 152 68 75 ];
+        %tmp.94 = getm $.Toybox.WatchUi;
+        symbol [ SLIDE_LEFT %tmp.95 152 76 86 ];
+        %tmp.95 = getv %tmp.94 :SLIDE_LEFT;
+        invoke %tmp.85 %tmp.86(%tmp.87, %tmp.88, %tmp.95);
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_143_28_153_4_stop:
     }
-    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 140; @symbol_functiondef = [onBack,140,13,19]; ]
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 155; @symbol_functiondef = [onBack,155,13,19]; ]
     function onBack() {
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_140_22_142_4_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 141 8 ]
-        symbol [ WatchUi %tmp.1 141 8 15 ];
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_155_22_157_4_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 156 8 ]
+        symbol [ WatchUi %tmp.1 156 8 15 ];
         %tmp.1 = getm $.Toybox.WatchUi;
-        symbol [ popView %tmp.2 141 16 23 ];
+        symbol [ popView %tmp.2 156 16 23 ];
         %tmp.2 = getv function %tmp.1 :popView;
-        symbol [ WatchUi %tmp.3 141 24 31 ];
+        symbol [ WatchUi %tmp.3 156 24 31 ];
         %tmp.3 = getm $.Toybox.WatchUi;
-        symbol [ SLIDE_RIGHT %tmp.4 141 32 43 ];
+        symbol [ SLIDE_RIGHT %tmp.4 156 32 43 ];
         %tmp.4 = getv %tmp.3 :SLIDE_RIGHT;
         invoke %tmp.1 %tmp.2(%tmp.4);
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_140_22_142_4_stop:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_155_22_157_4_stop:
     }
 }
-[ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 145; @symbol_classdef = [SettingsOptionDelegate,145,6,28]; @symbol_extends<0> = [WatchUi,145,37,44]; @symbol_extends<1> = [Menu2InputDelegate,145,45,63]; ]
+[ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 160; @symbol_classdef = [SettingsOptionDelegate,160,6,28]; @symbol_extends<0> = [WatchUi,160,37,44]; @symbol_extends<1> = [Menu2InputDelegate,160,45,63]; ]
 class SettingsOptionDelegate extends WatchUi.Menu2InputDelegate {
-    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 145; ]
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 160; ]
     <init> {
     }
-    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 145; ]
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 160; ]
     static
     <init> {
     }
-    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 146; @position = 8; @symbol_vardef = [mSetting,146,8,16]; ]
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 161; @position = 8; @symbol_vardef = [mSetting,161,8,16]; ]
     var mSetting;
-    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 147; @position = 8; @symbol_vardef = [mParent,147,8,15]; ]
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 162; @position = 8; @symbol_vardef = [mParent,162,8,15]; ]
     var mParent;
-    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 149; @symbol_functiondef = [initialize,149,13,23]; @symbol_param<0> = [setting,149,24,31]; @symbol_param<1> = [parent,149,33,39]; ]
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 164; @symbol_functiondef = [initialize,164,13,23]; @symbol_param<0> = [setting,164,24,31]; @symbol_param<1> = [parent,164,33,39]; ]
     function initialize(setting, parent) as Void {
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_149_41_153_4_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 150 8 ]
-        symbol [ Menu2InputDelegate %tmp.2 150 8 26 ];
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_164_41_168_4_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 165 8 ]
+        symbol [ Menu2InputDelegate %tmp.2 165 8 26 ];
         %tmp.2 = getv ? :Menu2InputDelegate;
-        symbol [ initialize %tmp.3 150 27 37 ];
+        symbol [ initialize %tmp.3 165 27 37 ];
         %tmp.3 = getv function %tmp.2 :initialize;
         invoke %tmp.2 %tmp.3();
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 151 8 ]
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 166 8 ]
         %tmp.4 = lgetv %setting;
-        symbol [ setting %tmp.4 151 19 26 ];
-        symbol [ mSetting ? 151 8 16 ];
+        symbol [ setting %tmp.4 166 19 26 ];
+        symbol [ mSetting ? 166 8 16 ];
         putv self :mSetting %tmp.4;
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 152 8 ]
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 167 8 ]
         %tmp.5 = lgetv %parent;
-        symbol [ parent %tmp.5 152 18 24 ];
-        symbol [ mParent ? 152 8 15 ];
+        symbol [ parent %tmp.5 167 18 24 ];
+        symbol [ mParent ? 167 8 15 ];
         putv self :mParent %tmp.5;
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_149_41_153_4_stop:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_164_41_168_4_stop:
     }
-    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 155; @symbol_functiondef = [onSelect,155,13,21]; @symbol_param<0> = [item,155,22,26]; ]
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 170; @symbol_functiondef = [onSelect,170,13,21]; @symbol_param<0> = [item,170,22,26]; ]
     function onSelect(item) {
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_155_28_161_4_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 156 8 ]
-        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_155_28_161_4_start" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_155_28_161_4_stop" ]
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_170_28_176_4_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 171 8 ]
+        [ "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_170_28_176_4_start" "_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_170_28_176_4_stop" ]
         %value.1 = local;
-        symbol [ value %value.1 156 12 17 ];
+        symbol [ value %value.1 171 12 17 ];
         %tmp.1 = lgetv %item;
-        symbol [ item %tmp.1 156 20 24 ];
-        symbol [ getId %tmp.2 156 25 30 ];
+        symbol [ item %tmp.1 171 20 24 ];
+        symbol [ getId %tmp.2 171 25 30 ];
         %tmp.2 = getv function %tmp.1 :getId;
         %tmp.3 = invoke %tmp.1 %tmp.2();
         lputv %value.1 %tmp.3;
-        symbol [ value %value.1 156 12 17 ];
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 157 8 ]
-        symbol [ Application %tmp.4 157 8 19 ];
+        symbol [ value %value.1 171 12 17 ];
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 172 8 ]
+        symbol [ Application %tmp.4 172 8 19 ];
         %tmp.4 = getm $.Toybox.Application;
-        symbol [ Properties %tmp.5 157 20 30 ];
+        symbol [ Properties %tmp.5 172 20 30 ];
         %tmp.5 = getv %tmp.4 :Properties;
-        symbol [ setValue %tmp.6 157 31 39 ];
+        symbol [ setValue %tmp.6 172 31 39 ];
         %tmp.6 = getv function %tmp.5 :setValue;
-        symbol [ mSetting %tmp.8 157 40 48 ];
+        symbol [ mSetting %tmp.8 172 40 48 ];
         %tmp.8 = getv ? :mSetting;
         %tmp.9 = 0;
         %tmp.10 = agetv %tmp.8 %tmp.9;
         %tmp.11 = lgetv %value.1;
-        symbol [ value %tmp.11 157 53 58 ];
+        symbol [ value %tmp.11 172 53 58 ];
         invoke %tmp.5 %tmp.6(%tmp.10, %tmp.11);
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 158 8 ]
-        symbol [ mParent %tmp.13 158 8 15 ];
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 173 8 ]
+        symbol [ mParent %tmp.13 173 8 15 ];
         %tmp.13 = getv ? :mParent;
-        symbol [ setSubLabel %tmp.14 158 16 27 ];
+        symbol [ setSubLabel %tmp.14 173 16 27 ];
         %tmp.14 = getv function %tmp.13 :setSubLabel;
-        symbol [ Settings %tmp.16 158 28 36 ];
+        symbol [ Settings %tmp.16 173 28 36 ];
         %tmp.16 = getv ? :Settings;
-        symbol [ optionName %tmp.17 158 37 47 ];
+        symbol [ optionName %tmp.17 173 37 47 ];
         %tmp.17 = getv function %tmp.16 :optionName;
-        symbol [ mSetting %tmp.19 158 48 56 ];
+        symbol [ mSetting %tmp.19 173 48 56 ];
         %tmp.19 = getv ? :mSetting;
         %tmp.20 = 2;
         %tmp.21 = agetv %tmp.19 %tmp.20;
         %tmp.22 = lgetv %value.1;
-        symbol [ value %tmp.22 158 61 66 ];
+        symbol [ value %tmp.22 173 61 66 ];
         %tmp.23 = invoke %tmp.16 %tmp.17(%tmp.21, %tmp.22);
         invoke %tmp.13 %tmp.14(%tmp.23);
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 159 8 ]
-        symbol [ Application %tmp.24 159 8 19 ];
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 174 8 ]
+        symbol [ Application %tmp.24 174 8 19 ];
         %tmp.24 = getm $.Toybox.Application;
-        symbol [ getApp %tmp.25 159 20 26 ];
+        symbol [ getApp %tmp.25 174 20 26 ];
         %tmp.25 = getv function %tmp.24 :getApp;
         %tmp.26 = invoke %tmp.24 %tmp.25();
-        symbol [ refresh %tmp.27 159 29 36 ];
+        symbol [ refresh %tmp.27 174 29 36 ];
         %tmp.27 = getv function %tmp.26 :refresh;
         invoke %tmp.26 %tmp.27();
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 160 8 ]
-        symbol [ WatchUi %tmp.28 160 8 15 ];
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 175 8 ]
+        symbol [ WatchUi %tmp.28 175 8 15 ];
         %tmp.28 = getm $.Toybox.WatchUi;
-        symbol [ popView %tmp.29 160 16 23 ];
+        symbol [ popView %tmp.29 175 16 23 ];
         %tmp.29 = getv function %tmp.28 :popView;
-        symbol [ WatchUi %tmp.30 160 24 31 ];
+        symbol [ WatchUi %tmp.30 175 24 31 ];
         %tmp.30 = getm $.Toybox.WatchUi;
-        symbol [ SLIDE_RIGHT %tmp.31 160 32 43 ];
+        symbol [ SLIDE_RIGHT %tmp.31 175 32 43 ];
         %tmp.31 = getv %tmp.30 :SLIDE_RIGHT;
         invoke %tmp.28 %tmp.29(%tmp.31);
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_155_28_161_4_stop:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_170_28_176_4_stop:
     }
-    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 163; @symbol_functiondef = [onBack,163,13,19]; ]
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 178; @symbol_functiondef = [onBack,178,13,19]; ]
     function onBack() {
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_163_22_165_4_start:
-[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 164 8 ]
-        symbol [ WatchUi %tmp.1 164 8 15 ];
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_178_22_180_4_start:
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" 179 8 ]
+        symbol [ WatchUi %tmp.1 179 8 15 ];
         %tmp.1 = getm $.Toybox.WatchUi;
-        symbol [ popView %tmp.2 164 16 23 ];
+        symbol [ popView %tmp.2 179 16 23 ];
         %tmp.2 = getv function %tmp.1 :popView;
-        symbol [ WatchUi %tmp.3 164 24 31 ];
+        symbol [ WatchUi %tmp.3 179 24 31 ];
         %tmp.3 = getm $.Toybox.WatchUi;
-        symbol [ SLIDE_RIGHT %tmp.4 164 32 43 ];
+        symbol [ SLIDE_RIGHT %tmp.4 179 32 43 ];
         %tmp.4 = getv %tmp.3 :SLIDE_RIGHT;
         invoke %tmp.1 %tmp.2(%tmp.4);
-_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_163_22_165_4_stop:
+_Users_daniel_morohoschi_Developer_RetroGrid_source_Settings_mc_178_22_180_4_stop:
     }
 }
 [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc"; @line = 1; ]

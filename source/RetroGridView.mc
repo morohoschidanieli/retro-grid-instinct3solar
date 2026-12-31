@@ -536,7 +536,7 @@ class RetroGridView extends WatchUi.WatchFace {
     }
 
     function ringValue() {
-        var ids = [0, 12, 6, 20, 11, 10, 21, 14, 27, 52, 37];
+        var ids = Settings.RING_FIELDS;
         if (mRing <= 0 || mRing >= ids.size()) {
             return null;
         }
