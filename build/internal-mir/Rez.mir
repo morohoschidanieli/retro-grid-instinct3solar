@@ -1,0 +1,1842 @@
+[ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 1; @symbol_importdef<0> = [Toybox,1,7,13]; @symbol_importdef<1> = [Lang,1,14,18]; ]
+import Toybox.Lang;
+[ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 2; @symbol_usingdef<0> = [Toybox,2,6,12]; @symbol_usingdef<1> = [WatchUi,2,13,20]; ]
+using Toybox.WatchUi;
+[ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 3; @symbol_usingdef<0> = [Toybox,3,6,12]; @symbol_usingdef<1> = [WatchUi,3,13,20]; @symbol_usingAlias = [Ui,3,24,26]; ]
+using Toybox.WatchUi as :Ui;
+[ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 4; @symbol_usingdef<0> = [Toybox,4,6,12]; @symbol_usingdef<1> = [Graphics,4,13,21]; ]
+using Toybox.Graphics;
+[ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 5; @symbol_usingdef<0> = [Toybox,5,6,12]; @symbol_usingdef<1> = [Graphics,5,13,21]; @symbol_usingAlias = [Gfx,5,25,28]; ]
+using Toybox.Graphics as :Gfx;
+[ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 7; @symbol_moduledef = [Rez,7,7,10]; ]
+module Rez {
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 7; ]
+    <init> {
+    }
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 8; @symbol_moduledef = [Drawables,8,11,20]; ]
+    module Drawables {
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 8; ]
+        <init> {
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 9; @position = 27; initialized = true; @symbol_vardef = [LauncherIcon,9,27,39]; @symbol_type<0> = [ResourceId,9,43,53]; ]
+        var LauncherIcon as ResourceId;
+    }
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 12; @symbol_moduledef = [Fonts,12,11,16]; ]
+    module Fonts {
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 12; ]
+        <init> {
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 13; @position = 27; initialized = true; @symbol_vardef = [FontS,13,27,32]; @symbol_type<0> = [ResourceId,13,36,46]; ]
+        var FontS as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 14; @position = 27; initialized = true; @symbol_vardef = [FontM,14,27,32]; @symbol_type<0> = [ResourceId,14,36,46]; ]
+        var FontM as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 15; @position = 27; initialized = true; @symbol_vardef = [FontL,15,27,32]; @symbol_type<0> = [ResourceId,15,36,46]; ]
+        var FontL as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 16; @position = 27; initialized = true; @symbol_vardef = [FontX,16,27,32]; @symbol_type<0> = [ResourceId,16,36,46]; ]
+        var FontX as ResourceId;
+    }
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 19; @symbol_moduledef = [Strings,19,11,18]; ]
+    module Strings {
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 19; ]
+        <init> {
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 20; @position = 27; initialized = true; @symbol_vardef = [Z18,20,27,30]; @symbol_type<0> = [ResourceId,20,34,44]; ]
+        var Z18 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 21; @position = 27; initialized = true; @symbol_vardef = [Z17,21,27,30]; @symbol_type<0> = [ResourceId,21,34,44]; ]
+        var Z17 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 22; @position = 27; initialized = true; @symbol_vardef = [Z19,22,27,30]; @symbol_type<0> = [ResourceId,22,34,44]; ]
+        var Z19 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 23; @position = 27; initialized = true; @symbol_vardef = [F21,23,27,30]; @symbol_type<0> = [ResourceId,23,34,44]; ]
+        var F21 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 24; @position = 27; initialized = true; @symbol_vardef = [F20,24,27,30]; @symbol_type<0> = [ResourceId,24,34,44]; ]
+        var F20 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 25; @position = 27; initialized = true; @symbol_vardef = [F23,25,27,30]; @symbol_type<0> = [ResourceId,25,34,44]; ]
+        var F23 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 26; @position = 27; initialized = true; @symbol_vardef = [F22,26,27,30]; @symbol_type<0> = [ResourceId,26,34,44]; ]
+        var F22 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 27; @position = 27; initialized = true; @symbol_vardef = [I0,27,27,29]; @symbol_type<0> = [ResourceId,27,33,43]; ]
+        var I0 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 28; @position = 27; initialized = true; @symbol_vardef = [F25,28,27,30]; @symbol_type<0> = [ResourceId,28,34,44]; ]
+        var F25 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 29; @position = 27; initialized = true; @symbol_vardef = [I1,29,27,29]; @symbol_type<0> = [ResourceId,29,33,43]; ]
+        var I1 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 30; @position = 27; initialized = true; @symbol_vardef = [F24,30,27,30]; @symbol_type<0> = [ResourceId,30,34,44]; ]
+        var F24 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 31; @position = 27; initialized = true; @symbol_vardef = [F27,31,27,30]; @symbol_type<0> = [ResourceId,31,34,44]; ]
+        var F27 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 32; @position = 27; initialized = true; @symbol_vardef = [F26,32,27,30]; @symbol_type<0> = [ResourceId,32,34,44]; ]
+        var F26 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 33; @position = 27; initialized = true; @symbol_vardef = [F29,33,27,30]; @symbol_type<0> = [ResourceId,33,34,44]; ]
+        var F29 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 34; @position = 27; initialized = true; @symbol_vardef = [F28,34,27,30]; @symbol_type<0> = [ResourceId,34,34,44]; ]
+        var F28 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 35; @position = 27; initialized = true; @symbol_vardef = [A0,35,27,29]; @symbol_type<0> = [ResourceId,35,33,43]; ]
+        var A0 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 36; @position = 27; initialized = true; @symbol_vardef = [A1,36,27,29]; @symbol_type<0> = [ResourceId,36,33,43]; ]
+        var A1 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 37; @position = 27; initialized = true; @symbol_vardef = [A2,37,27,29]; @symbol_type<0> = [ResourceId,37,33,43]; ]
+        var A2 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 38; @position = 27; initialized = true; @symbol_vardef = [A3,38,27,29]; @symbol_type<0> = [ResourceId,38,33,43]; ]
+        var A3 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 39; @position = 27; initialized = true; @symbol_vardef = [A4,39,27,29]; @symbol_type<0> = [ResourceId,39,33,43]; ]
+        var A4 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 40; @position = 27; initialized = true; @symbol_vardef = [Z0,40,27,29]; @symbol_type<0> = [ResourceId,40,33,43]; ]
+        var Z0 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 41; @position = 27; initialized = true; @symbol_vardef = [Z1,41,27,29]; @symbol_type<0> = [ResourceId,41,33,43]; ]
+        var Z1 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 42; @position = 27; initialized = true; @symbol_vardef = [Z2,42,27,29]; @symbol_type<0> = [ResourceId,42,33,43]; ]
+        var Z2 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 43; @position = 27; initialized = true; @symbol_vardef = [Z21,43,27,30]; @symbol_type<0> = [ResourceId,43,34,44]; ]
+        var Z21 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 44; @position = 27; initialized = true; @symbol_vardef = [Z3,44,27,29]; @symbol_type<0> = [ResourceId,44,33,43]; ]
+        var Z3 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 45; @position = 27; initialized = true; @symbol_vardef = [Z20,45,27,30]; @symbol_type<0> = [ResourceId,45,34,44]; ]
+        var Z20 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 46; @position = 27; initialized = true; @symbol_vardef = [Z4,46,27,29]; @symbol_type<0> = [ResourceId,46,33,43]; ]
+        var Z4 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 47; @position = 27; initialized = true; @symbol_vardef = [Z23,47,27,30]; @symbol_type<0> = [ResourceId,47,34,44]; ]
+        var Z23 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 48; @position = 27; initialized = true; @symbol_vardef = [Z5,48,27,29]; @symbol_type<0> = [ResourceId,48,33,43]; ]
+        var Z5 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 49; @position = 27; initialized = true; @symbol_vardef = [Z22,49,27,30]; @symbol_type<0> = [ResourceId,49,34,44]; ]
+        var Z22 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 50; @position = 27; initialized = true; @symbol_vardef = [Z6,50,27,29]; @symbol_type<0> = [ResourceId,50,33,43]; ]
+        var Z6 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 51; @position = 27; initialized = true; @symbol_vardef = [Z25,51,27,30]; @symbol_type<0> = [ResourceId,51,34,44]; ]
+        var Z25 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 52; @position = 27; initialized = true; @symbol_vardef = [Z7,52,27,29]; @symbol_type<0> = [ResourceId,52,33,43]; ]
+        var Z7 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 53; @position = 27; initialized = true; @symbol_vardef = [Z24,53,27,30]; @symbol_type<0> = [ResourceId,53,34,44]; ]
+        var Z24 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 54; @position = 27; initialized = true; @symbol_vardef = [R0,54,27,29]; @symbol_type<0> = [ResourceId,54,33,43]; ]
+        var R0 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 55; @position = 27; initialized = true; @symbol_vardef = [Z8,55,27,29]; @symbol_type<0> = [ResourceId,55,33,43]; ]
+        var Z8 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 56; @position = 27; initialized = true; @symbol_vardef = [R1,56,27,29]; @symbol_type<0> = [ResourceId,56,33,43]; ]
+        var R1 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 57; @position = 27; initialized = true; @symbol_vardef = [Z9,57,27,29]; @symbol_type<0> = [ResourceId,57,33,43]; ]
+        var Z9 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 58; @position = 27; initialized = true; @symbol_vardef = [Z26,58,27,30]; @symbol_type<0> = [ResourceId,58,34,44]; ]
+        var Z26 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 59; @position = 27; initialized = true; @symbol_vardef = [R2,59,27,29]; @symbol_type<0> = [ResourceId,59,33,43]; ]
+        var R2 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 60; @position = 27; initialized = true; @symbol_vardef = [R3,60,27,29]; @symbol_type<0> = [ResourceId,60,33,43]; ]
+        var R3 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 61; @position = 27; initialized = true; @symbol_vardef = [F30,61,27,30]; @symbol_type<0> = [ResourceId,61,34,44]; ]
+        var F30 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 62; @position = 27; initialized = true; @symbol_vardef = [R4,62,27,29]; @symbol_type<0> = [ResourceId,62,33,43]; ]
+        var R4 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 63; @position = 27; initialized = true; @symbol_vardef = [R5,63,27,29]; @symbol_type<0> = [ResourceId,63,33,43]; ]
+        var R5 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 64; @position = 27; initialized = true; @symbol_vardef = [F32,64,27,30]; @symbol_type<0> = [ResourceId,64,34,44]; ]
+        var F32 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 65; @position = 27; initialized = true; @symbol_vardef = [R6,65,27,29]; @symbol_type<0> = [ResourceId,65,33,43]; ]
+        var R6 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 66; @position = 27; initialized = true; @symbol_vardef = [F31,66,27,30]; @symbol_type<0> = [ResourceId,66,34,44]; ]
+        var F31 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 67; @position = 27; initialized = true; @symbol_vardef = [R7,67,27,29]; @symbol_type<0> = [ResourceId,67,33,43]; ]
+        var R7 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 68; @position = 27; initialized = true; @symbol_vardef = [F34,68,27,30]; @symbol_type<0> = [ResourceId,68,34,44]; ]
+        var F34 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 69; @position = 27; initialized = true; @symbol_vardef = [R8,69,27,29]; @symbol_type<0> = [ResourceId,69,33,43]; ]
+        var R8 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 70; @position = 27; initialized = true; @symbol_vardef = [F33,70,27,30]; @symbol_type<0> = [ResourceId,70,34,44]; ]
+        var F33 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 71; @position = 27; initialized = true; @symbol_vardef = [R9,71,27,29]; @symbol_type<0> = [ResourceId,71,33,43]; ]
+        var R9 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 72; @position = 27; initialized = true; @symbol_vardef = [F36,72,27,30]; @symbol_type<0> = [ResourceId,72,34,44]; ]
+        var F36 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 73; @position = 27; initialized = true; @symbol_vardef = [F35,73,27,30]; @symbol_type<0> = [ResourceId,73,34,44]; ]
+        var F35 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 74; @position = 27; initialized = true; @symbol_vardef = [Labels,74,27,33]; @symbol_type<0> = [ResourceId,74,37,47]; ]
+        var Labels as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 75; @position = 27; initialized = true; @symbol_vardef = [Lang,75,27,31]; @symbol_type<0> = [ResourceId,75,35,45]; ]
+        var Lang as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 76; @position = 27; initialized = true; @symbol_vardef = [F38,76,27,30]; @symbol_type<0> = [ResourceId,76,34,44]; ]
+        var F38 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 77; @position = 27; initialized = true; @symbol_vardef = [F37,77,27,30]; @symbol_type<0> = [ResourceId,77,34,44]; ]
+        var F37 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 78; @position = 27; initialized = true; @symbol_vardef = [F39,78,27,30]; @symbol_type<0> = [ResourceId,78,34,44]; ]
+        var F39 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 79; @position = 27; initialized = true; @symbol_vardef = [Cell3,79,27,32]; @symbol_type<0> = [ResourceId,79,36,46]; ]
+        var Cell3 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 80; @position = 27; initialized = true; @symbol_vardef = [Cell2,80,27,32]; @symbol_type<0> = [ResourceId,80,36,46]; ]
+        var Cell2 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 81; @position = 27; initialized = true; @symbol_vardef = [Cell1,81,27,32]; @symbol_type<0> = [ResourceId,81,36,46]; ]
+        var Cell1 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 82; @position = 27; initialized = true; @symbol_vardef = [Details,82,27,34]; @symbol_type<0> = [ResourceId,82,38,48]; ]
+        var Details as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 83; @position = 27; initialized = true; @symbol_vardef = [S0,83,27,29]; @symbol_type<0> = [ResourceId,83,33,43]; ]
+        var S0 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 84; @position = 27; initialized = true; @symbol_vardef = [S1,84,27,29]; @symbol_type<0> = [ResourceId,84,33,43]; ]
+        var S1 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 85; @position = 27; initialized = true; @symbol_vardef = [S2,85,27,29]; @symbol_type<0> = [ResourceId,85,33,43]; ]
+        var S2 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 86; @position = 27; initialized = true; @symbol_vardef = [F41,86,27,30]; @symbol_type<0> = [ResourceId,86,34,44]; ]
+        var F41 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 87; @position = 27; initialized = true; @symbol_vardef = [F40,87,27,30]; @symbol_type<0> = [ResourceId,87,34,44]; ]
+        var F40 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 88; @position = 27; initialized = true; @symbol_vardef = [F43,88,27,30]; @symbol_type<0> = [ResourceId,88,34,44]; ]
+        var F43 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 89; @position = 27; initialized = true; @symbol_vardef = [F42,89,27,30]; @symbol_type<0> = [ResourceId,89,34,44]; ]
+        var F42 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 90; @position = 27; initialized = true; @symbol_vardef = [K0,90,27,29]; @symbol_type<0> = [ResourceId,90,33,43]; ]
+        var K0 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 91; @position = 27; initialized = true; @symbol_vardef = [F45,91,27,30]; @symbol_type<0> = [ResourceId,91,34,44]; ]
+        var F45 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 92; @position = 27; initialized = true; @symbol_vardef = [K1,92,27,29]; @symbol_type<0> = [ResourceId,92,33,43]; ]
+        var K1 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 93; @position = 27; initialized = true; @symbol_vardef = [F44,93,27,30]; @symbol_type<0> = [ResourceId,93,34,44]; ]
+        var F44 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 94; @position = 27; initialized = true; @symbol_vardef = [K2,94,27,29]; @symbol_type<0> = [ResourceId,94,33,43]; ]
+        var K2 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 95; @position = 27; initialized = true; @symbol_vardef = [F47,95,27,30]; @symbol_type<0> = [ResourceId,95,34,44]; ]
+        var F47 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 96; @position = 27; initialized = true; @symbol_vardef = [F46,96,27,30]; @symbol_type<0> = [ResourceId,96,34,44]; ]
+        var F46 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 97; @position = 27; initialized = true; @symbol_vardef = [F49,97,27,30]; @symbol_type<0> = [ResourceId,97,34,44]; ]
+        var F49 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 98; @position = 27; initialized = true; @symbol_vardef = [F48,98,27,30]; @symbol_type<0> = [ResourceId,98,34,44]; ]
+        var F48 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 99; @position = 27; initialized = true; @symbol_vardef = [C0,99,27,29]; @symbol_type<0> = [ResourceId,99,33,43]; ]
+        var C0 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 100; @position = 27; initialized = true; @symbol_vardef = [C1,100,27,29]; @symbol_type<0> = [ResourceId,100,33,43]; ]
+        var C1 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 101; @position = 27; initialized = true; @symbol_vardef = [T0,101,27,29]; @symbol_type<0> = [ResourceId,101,33,43]; ]
+        var T0 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 102; @position = 27; initialized = true; @symbol_vardef = [T1,102,27,29]; @symbol_type<0> = [ResourceId,102,33,43]; ]
+        var T1 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 103; @position = 27; initialized = true; @symbol_vardef = [F50,103,27,30]; @symbol_type<0> = [ResourceId,103,34,44]; ]
+        var F50 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 104; @position = 27; initialized = true; @symbol_vardef = [F52,104,27,30]; @symbol_type<0> = [ResourceId,104,34,44]; ]
+        var F52 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 105; @position = 27; initialized = true; @symbol_vardef = [F51,105,27,30]; @symbol_type<0> = [ResourceId,105,34,44]; ]
+        var F51 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 106; @position = 27; initialized = true; @symbol_vardef = [F54,106,27,30]; @symbol_type<0> = [ResourceId,106,34,44]; ]
+        var F54 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 107; @position = 27; initialized = true; @symbol_vardef = [L0,107,27,29]; @symbol_type<0> = [ResourceId,107,33,43]; ]
+        var L0 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 108; @position = 27; initialized = true; @symbol_vardef = [F53,108,27,30]; @symbol_type<0> = [ResourceId,108,34,44]; ]
+        var F53 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 109; @position = 27; initialized = true; @symbol_vardef = [L1,109,27,29]; @symbol_type<0> = [ResourceId,109,33,43]; ]
+        var L1 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 110; @position = 27; initialized = true; @symbol_vardef = [F56,110,27,30]; @symbol_type<0> = [ResourceId,110,34,44]; ]
+        var F56 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 111; @position = 27; initialized = true; @symbol_vardef = [F55,111,27,30]; @symbol_type<0> = [ResourceId,111,34,44]; ]
+        var F55 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 112; @position = 27; initialized = true; @symbol_vardef = [F58,112,27,30]; @symbol_type<0> = [ResourceId,112,34,44]; ]
+        var F58 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 113; @position = 27; initialized = true; @symbol_vardef = [F57,113,27,30]; @symbol_type<0> = [ResourceId,113,34,44]; ]
+        var F57 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 114; @position = 27; initialized = true; @symbol_vardef = [CircleTheme,114,27,38]; @symbol_type<0> = [ResourceId,114,42,52]; ]
+        var CircleTheme as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 115; @position = 27; initialized = true; @symbol_vardef = [F59,115,27,30]; @symbol_type<0> = [ResourceId,115,34,44]; ]
+        var F59 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 116; @position = 27; initialized = true; @symbol_vardef = [Eco,116,27,30]; @symbol_type<0> = [ResourceId,116,34,44]; ]
+        var Eco as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 117; @position = 27; initialized = true; @symbol_vardef = [Layout,117,27,33]; @symbol_type<0> = [ResourceId,117,37,47]; ]
+        var Layout as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 118; @position = 27; initialized = true; @symbol_vardef = [Ring,118,27,31]; @symbol_type<0> = [ResourceId,118,35,45]; ]
+        var Ring as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 119; @position = 27; initialized = true; @symbol_vardef = [Ghost,119,27,32]; @symbol_type<0> = [ResourceId,119,36,46]; ]
+        var Ghost as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 120; @position = 27; initialized = true; @symbol_vardef = [Theme,120,27,32]; @symbol_type<0> = [ResourceId,120,36,46]; ]
+        var Theme as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 121; @position = 27; initialized = true; @symbol_vardef = [F61,121,27,30]; @symbol_type<0> = [ResourceId,121,34,44]; ]
+        var F61 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 122; @position = 27; initialized = true; @symbol_vardef = [F60,122,27,30]; @symbol_type<0> = [ResourceId,122,34,44]; ]
+        var F60 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 123; @position = 27; initialized = true; @symbol_vardef = [E0,123,27,29]; @symbol_type<0> = [ResourceId,123,33,43]; ]
+        var E0 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 124; @position = 27; initialized = true; @symbol_vardef = [E1,124,27,29]; @symbol_type<0> = [ResourceId,124,33,43]; ]
+        var E1 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 125; @position = 27; initialized = true; @symbol_vardef = [E2,125,27,29]; @symbol_type<0> = [ResourceId,125,33,43]; ]
+        var E2 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 126; @position = 27; initialized = true; @symbol_vardef = [Circle,126,27,33]; @symbol_type<0> = [ResourceId,126,37,47]; ]
+        var Circle as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 127; @position = 27; initialized = true; @symbol_vardef = [F0,127,27,29]; @symbol_type<0> = [ResourceId,127,33,43]; ]
+        var F0 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 128; @position = 27; initialized = true; @symbol_vardef = [F1,128,27,29]; @symbol_type<0> = [ResourceId,128,33,43]; ]
+        var F1 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 129; @position = 27; initialized = true; @symbol_vardef = [F2,129,27,29]; @symbol_type<0> = [ResourceId,129,33,43]; ]
+        var F2 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 130; @position = 27; initialized = true; @symbol_vardef = [Thick,130,27,32]; @symbol_type<0> = [ResourceId,130,36,46]; ]
+        var Thick as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 131; @position = 27; initialized = true; @symbol_vardef = [F3,131,27,29]; @symbol_type<0> = [ResourceId,131,33,43]; ]
+        var F3 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 132; @position = 27; initialized = true; @symbol_vardef = [F4,132,27,29]; @symbol_type<0> = [ResourceId,132,33,43]; ]
+        var F4 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 133; @position = 27; initialized = true; @symbol_vardef = [F5,133,27,29]; @symbol_type<0> = [ResourceId,133,33,43]; ]
+        var F5 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 134; @position = 27; initialized = true; @symbol_vardef = [F6,134,27,29]; @symbol_type<0> = [ResourceId,134,33,43]; ]
+        var F6 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 135; @position = 27; initialized = true; @symbol_vardef = [F7,135,27,29]; @symbol_type<0> = [ResourceId,135,33,43]; ]
+        var F7 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 136; @position = 27; initialized = true; @symbol_vardef = [F8,136,27,29]; @symbol_type<0> = [ResourceId,136,33,43]; ]
+        var F8 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 137; @position = 27; initialized = true; @symbol_vardef = [F9,137,27,29]; @symbol_type<0> = [ResourceId,137,33,43]; ]
+        var F9 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 138; @position = 27; initialized = true; @symbol_vardef = [Top3,138,27,31]; @symbol_type<0> = [ResourceId,138,35,45]; ]
+        var Top3 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 139; @position = 27; initialized = true; @symbol_vardef = [Top2,139,27,31]; @symbol_type<0> = [ResourceId,139,35,45]; ]
+        var Top2 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 140; @position = 27; initialized = true; @symbol_vardef = [Top1,140,27,31]; @symbol_type<0> = [ResourceId,140,35,45]; ]
+        var Top1 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 141; @position = 27; initialized = true; @symbol_vardef = [Lines,141,27,32]; @symbol_type<0> = [ResourceId,141,36,46]; ]
+        var Lines as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 142; @position = 27; initialized = true; @symbol_vardef = [Hours,142,27,32]; @symbol_type<0> = [ResourceId,142,36,46]; ]
+        var Hours as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 143; @position = 27; initialized = true; @symbol_vardef = [Yes,143,27,30]; @symbol_type<0> = [ResourceId,143,34,44]; ]
+        var Yes as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 144; @position = 27; initialized = true; @symbol_vardef = [AppName,144,27,34]; @symbol_type<0> = [ResourceId,144,38,48]; ]
+        var AppName as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 145; @position = 27; initialized = true; @symbol_vardef = [No,145,27,29]; @symbol_type<0> = [ResourceId,145,33,43]; ]
+        var No as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 146; @position = 27; initialized = true; @symbol_vardef = [Zero,146,27,31]; @symbol_type<0> = [ResourceId,146,35,45]; ]
+        var Zero as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 147; @position = 27; initialized = true; @symbol_vardef = [F10,147,27,30]; @symbol_type<0> = [ResourceId,147,34,44]; ]
+        var F10 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 148; @position = 27; initialized = true; @symbol_vardef = [Zone,148,27,31]; @symbol_type<0> = [ResourceId,148,35,45]; ]
+        var Zone as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 149; @position = 27; initialized = true; @symbol_vardef = [F12,149,27,30]; @symbol_type<0> = [ResourceId,149,34,44]; ]
+        var F12 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 150; @position = 27; initialized = true; @symbol_vardef = [F11,150,27,30]; @symbol_type<0> = [ResourceId,150,34,44]; ]
+        var F11 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 151; @position = 27; initialized = true; @symbol_vardef = [F14,151,27,30]; @symbol_type<0> = [ResourceId,151,34,44]; ]
+        var F14 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 152; @position = 27; initialized = true; @symbol_vardef = [H0,152,27,29]; @symbol_type<0> = [ResourceId,152,33,43]; ]
+        var H0 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 153; @position = 27; initialized = true; @symbol_vardef = [F13,153,27,30]; @symbol_type<0> = [ResourceId,153,34,44]; ]
+        var F13 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 154; @position = 27; initialized = true; @symbol_vardef = [H1,154,27,29]; @symbol_type<0> = [ResourceId,154,33,43]; ]
+        var H1 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 155; @position = 27; initialized = true; @symbol_vardef = [F16,155,27,30]; @symbol_type<0> = [ResourceId,155,34,44]; ]
+        var F16 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 156; @position = 27; initialized = true; @symbol_vardef = [H2,156,27,29]; @symbol_type<0> = [ResourceId,156,33,43]; ]
+        var H2 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 157; @position = 27; initialized = true; @symbol_vardef = [F15,157,27,30]; @symbol_type<0> = [ResourceId,157,34,44]; ]
+        var F15 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 158; @position = 27; initialized = true; @symbol_vardef = [F18,158,27,30]; @symbol_type<0> = [ResourceId,158,34,44]; ]
+        var F18 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 159; @position = 27; initialized = true; @symbol_vardef = [F17,159,27,30]; @symbol_type<0> = [ResourceId,159,34,44]; ]
+        var F17 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 160; @position = 27; initialized = true; @symbol_vardef = [F19,160,27,30]; @symbol_type<0> = [ResourceId,160,34,44]; ]
+        var F19 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 161; @position = 27; initialized = true; @symbol_vardef = [R10,161,27,30]; @symbol_type<0> = [ResourceId,161,34,44]; ]
+        var R10 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 162; @position = 27; initialized = true; @symbol_vardef = [Z10,162,27,30]; @symbol_type<0> = [ResourceId,162,34,44]; ]
+        var Z10 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 163; @position = 27; initialized = true; @symbol_vardef = [Seconds,163,27,34]; @symbol_type<0> = [ResourceId,163,38,48]; ]
+        var Seconds as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 164; @position = 27; initialized = true; @symbol_vardef = [Z12,164,27,30]; @symbol_type<0> = [ResourceId,164,34,44]; ]
+        var Z12 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 165; @position = 27; initialized = true; @symbol_vardef = [Z11,165,27,30]; @symbol_type<0> = [ResourceId,165,34,44]; ]
+        var Z11 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 166; @position = 27; initialized = true; @symbol_vardef = [Z14,166,27,30]; @symbol_type<0> = [ResourceId,166,34,44]; ]
+        var Z14 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 167; @position = 27; initialized = true; @symbol_vardef = [Z13,167,27,30]; @symbol_type<0> = [ResourceId,167,34,44]; ]
+        var Z13 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 168; @position = 27; initialized = true; @symbol_vardef = [Z16,168,27,30]; @symbol_type<0> = [ResourceId,168,34,44]; ]
+        var Z16 as ResourceId;
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 169; @position = 27; initialized = true; @symbol_vardef = [Z15,169,27,30]; @symbol_type<0> = [ResourceId,169,34,44]; ]
+        var Z15 as ResourceId;
+    }
+    [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 172; @symbol_moduledef = [Styles,172,11,17]; ]
+    module Styles {
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 172; ]
+        <init> {
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 173; @symbol_moduledef = [prompt_font_enhanced_readability__body_with_title,173,15,64]; ]
+        module prompt_font_enhanced_readability__body_with_title {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 173; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 174; @position = 18; @symbol_constdef = [exclude,174,18,25]; @symbol_type<0> = [Boolean,174,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 177; @symbol_moduledef = [system_size__menu_header,177,15,39]; ]
+        module system_size__menu_header {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 177; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 178; @position = 18; @symbol_constdef = [width,178,18,23]; @symbol_type<0> = [Number,178,27,33]; ]
+            const width as Number = 175;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 179; @position = 18; @symbol_constdef = [height,179,18,24]; @symbol_type<0> = [Number,179,28,34]; ]
+            const height as Number = 62;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 182; @symbol_moduledef = [system_loc__hint_button_left_bottom,182,15,50]; ]
+        module system_loc__hint_button_left_bottom {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 182; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 183; @position = 18; @symbol_constdef = [exclude,183,18,25]; @symbol_type<0> = [Boolean,183,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 186; @symbol_moduledef = [prompt_font_enhanced_readability__body_no_title,186,15,62]; ]
+        module prompt_font_enhanced_readability__body_no_title {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 186; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 187; @position = 18; @symbol_constdef = [exclude,187,18,25]; @symbol_type<0> = [Boolean,187,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 190; @symbol_moduledef = [prompt_loc__body_no_title,190,15,40]; ]
+        module prompt_loc__body_no_title {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 190; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 191; @position = 18; @symbol_constdef = [x,191,18,19]; @symbol_type<0> = [Number,191,23,29]; ]
+            const x as Number = 5;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 192; @position = 18; @symbol_constdef = [y,192,18,19]; @symbol_type<0> = [Number,192,23,29]; ]
+            const y as Number = 77;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 195; @symbol_moduledef = [system_icon_dark__about,195,15,38]; ]
+        module system_icon_dark__about {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 195; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 196; @position = 18; @symbol_constdef = [filename,196,18,26]; @symbol_type<0> = [String,196,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__about.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 197; @position = 18; @symbol_constdef = [disableTransparency,197,18,37]; @symbol_type<0> = [Boolean,197,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 198; @position = 18; @symbol_constdef = [dithering,198,18,27]; @symbol_type<0> = [String,198,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 199; @position = 18; @symbol_constdef = [automaticPalette,199,18,34]; @symbol_type<0> = [Boolean,199,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 202; @symbol_moduledef = [system_icon_light__question,202,15,42]; ]
+        module system_icon_light__question {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 202; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 203; @position = 18; @symbol_constdef = [filename,203,18,26]; @symbol_type<0> = [String,203,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__question.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 204; @position = 18; @symbol_constdef = [disableTransparency,204,18,37]; @symbol_type<0> = [Boolean,204,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 205; @position = 18; @symbol_constdef = [dithering,205,18,27]; @symbol_type<0> = [String,205,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 206; @position = 18; @symbol_constdef = [automaticPalette,206,18,34]; @symbol_type<0> = [Boolean,206,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 209; @symbol_moduledef = [system_loc__hint_button_left_top,209,15,47]; ]
+        module system_loc__hint_button_left_top {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 209; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 210; @position = 18; @symbol_constdef = [exclude,210,18,25]; @symbol_type<0> = [Boolean,210,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 213; @symbol_moduledef = [prompt_font__title,213,15,33]; ]
+        module prompt_font__title {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 213; ]
+            <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 214 18 ]
+                symbol [ Graphics %tmp.1 214 34 42 ];
+                %tmp.1 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_RIGHT %tmp.2 214 43 61 ];
+                %tmp.2 = getv %tmp.1 :TEXT_JUSTIFY_RIGHT;
+                symbol [ Graphics %tmp.3 214 62 70 ];
+                %tmp.3 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_VCENTER %tmp.4 214 71 91 ];
+                %tmp.4 = getv %tmp.3 :TEXT_JUSTIFY_VCENTER;
+                %tmp.5 = bitor %tmp.2 %tmp.4;
+                putv self :justification %tmp.5;
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 215 18 ]
+                symbol [ Graphics %tmp.6 215 25 33 ];
+                %tmp.6 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.7 215 34 43 ];
+                %tmp.7 = getv %tmp.6 :FONT_TINY;
+                putv self :font %tmp.7;
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 214; @position = 18; @symbol_constdef = [justification,214,18,31]; ]
+            const justification;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 215; @position = 18; @symbol_constdef = [font,215,18,22]; ]
+            const font;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 218; @symbol_moduledef = [system_icon_dark__discard,218,15,40]; ]
+        module system_icon_dark__discard {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 218; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 219; @position = 18; @symbol_constdef = [filename,219,18,26]; @symbol_type<0> = [String,219,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__discard.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 220; @position = 18; @symbol_constdef = [disableTransparency,220,18,37]; @symbol_type<0> = [Boolean,220,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 221; @position = 18; @symbol_constdef = [dithering,221,18,27]; @symbol_type<0> = [String,221,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 222; @position = 18; @symbol_constdef = [automaticPalette,222,18,34]; @symbol_type<0> = [Boolean,222,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 225; @symbol_moduledef = [system_size__menu_item,225,15,37]; ]
+        module system_size__menu_item {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 225; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 226; @position = 18; @symbol_constdef = [width,226,18,23]; @symbol_type<0> = [Number,226,27,33]; ]
+            const width as Number = 175;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 227; @position = 18; @symbol_constdef = [height,227,18,24]; @symbol_type<0> = [Number,227,28,34]; ]
+            const height as Number = 58;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 230; @symbol_moduledef = [system_color_dark__text,230,15,38]; ]
+        module system_color_dark__text {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 230; ]
+            <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 232 18 ]
+                symbol [ Graphics %tmp.8 232 31 39 ];
+                %tmp.8 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.9 232 40 57 ];
+                %tmp.9 = getv %tmp.8 :COLOR_TRANSPARENT;
+                putv self :background %tmp.9;
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 231; @position = 18; @symbol_constdef = [color,231,18,23]; @symbol_type<0> = [Number,231,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 232; @position = 18; @symbol_constdef = [background,232,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 235; @symbol_moduledef = [system_icon_destructive__discard,235,15,47]; ]
+        module system_icon_destructive__discard {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 235; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 236; @position = 18; @symbol_constdef = [filename,236,18,26]; @symbol_type<0> = [String,236,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__discard.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 237; @position = 18; @symbol_constdef = [disableTransparency,237,18,37]; @symbol_type<0> = [Boolean,237,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 238; @position = 18; @symbol_constdef = [dithering,238,18,27]; @symbol_type<0> = [String,238,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 239; @position = 18; @symbol_constdef = [automaticPalette,239,18,34]; @symbol_type<0> = [Boolean,239,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 242; @symbol_moduledef = [system_icon_dark__hint_action_menu,242,15,49]; ]
+        module system_icon_dark__hint_action_menu {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 242; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 243; @position = 18; @symbol_constdef = [filename,243,18,26]; @symbol_type<0> = [String,243,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__hint_button_right_top.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 244; @position = 18; @symbol_constdef = [disableTransparency,244,18,37]; @symbol_type<0> = [Boolean,244,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 245; @position = 18; @symbol_constdef = [dithering,245,18,27]; @symbol_type<0> = [String,245,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 246; @position = 18; @symbol_constdef = [automaticPalette,246,18,34]; @symbol_type<0> = [Boolean,246,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 249; @symbol_moduledef = [prompt_size__title,249,15,33]; ]
+        module prompt_size__title {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 249; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 250; @position = 18; @symbol_constdef = [width,250,18,23]; @symbol_type<0> = [Number,250,27,33]; ]
+            const width as Number = 67;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 251; @position = 18; @symbol_constdef = [height,251,18,24]; @symbol_type<0> = [Number,251,28,34]; ]
+            const height as Number = 60;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 254; @symbol_moduledef = [confirmation_font__body,254,15,38]; ]
+        module confirmation_font__body {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 254; ]
+            <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 255 18 ]
+                symbol [ Graphics %tmp.10 255 34 42 ];
+                %tmp.10 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.11 255 43 62 ];
+                %tmp.11 = getv %tmp.10 :TEXT_JUSTIFY_CENTER;
+                putv self :justification %tmp.11;
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 256 18 ]
+                symbol [ Graphics %tmp.12 256 25 33 ];
+                %tmp.12 = getm $.Toybox.Graphics;
+                symbol [ FONT_XTINY %tmp.13 256 34 44 ];
+                %tmp.13 = getv %tmp.12 :FONT_XTINY;
+                putv self :font %tmp.13;
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 255; @position = 18; @symbol_constdef = [justification,255,18,31]; ]
+            const justification;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 256; @position = 18; @symbol_constdef = [font,256,18,22]; ]
+            const font;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 259; @symbol_moduledef = [system_color_dark__background,259,15,44]; ]
+        module system_color_dark__background {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 259; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 260; @position = 18; @symbol_constdef = [color,260,18,23]; @symbol_type<0> = [Number,260,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 261; @position = 18; @symbol_constdef = [background,261,18,28]; @symbol_type<0> = [Number,261,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 264; @symbol_moduledef = [system_icon_destructive__hint_button_left_top,264,15,60]; ]
+        module system_icon_destructive__hint_button_left_top {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 264; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 265; @position = 18; @symbol_constdef = [exclude,265,18,25]; @symbol_type<0> = [Boolean,265,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 268; @symbol_moduledef = [system_size__launch_icon,268,15,39]; ]
+        module system_size__launch_icon {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 268; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 269; @position = 18; @symbol_constdef = [scaleX,269,18,24]; @symbol_type<0> = [Number,269,28,34]; ]
+            const scaleX as Number = 62;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 270; @position = 18; @symbol_constdef = [scaleY,270,18,24]; @symbol_type<0> = [Number,270,28,34]; ]
+            const scaleY as Number = 62;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 271; @position = 18; @symbol_constdef = [scaleRelativeTo,271,18,33]; @symbol_type<0> = [String,271,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 274; @symbol_moduledef = [confirmation_input__confirm,274,15,42]; ]
+        module confirmation_input__confirm {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 274; ]
+            <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 275 18 ]
+                symbol [ WatchUi %tmp.14 275 27 34 ];
+                %tmp.14 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.15 275 35 44 ];
+                %tmp.15 = getv %tmp.14 :KEY_ENTER;
+                putv self :button %tmp.15;
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 275; @position = 18; @symbol_constdef = [button,275,18,24]; ]
+            const button;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 278; @symbol_moduledef = [prompt_font__body_with_title,278,15,43]; ]
+        module prompt_font__body_with_title {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 278; ]
+            <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 279 18 ]
+                symbol [ Graphics %tmp.16 279 34 42 ];
+                %tmp.16 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.17 279 43 62 ];
+                %tmp.17 = getv %tmp.16 :TEXT_JUSTIFY_CENTER;
+                putv self :justification %tmp.17;
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 280 18 ]
+                symbol [ Graphics %tmp.18 280 25 33 ];
+                %tmp.18 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.19 280 34 43 ];
+                %tmp.19 = getv %tmp.18 :FONT_TINY;
+                putv self :font %tmp.19;
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 279; @position = 18; @symbol_constdef = [justification,279,18,31]; ]
+            const justification;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 280; @position = 18; @symbol_constdef = [font,280,18,22]; ]
+            const font;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 283; @symbol_moduledef = [confirmation_loc__body,283,15,37]; ]
+        module confirmation_loc__body {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 283; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 284; @position = 18; @symbol_constdef = [x,284,18,19]; @symbol_type<0> = [Number,284,23,29]; ]
+            const x as Number = 2;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 285; @position = 18; @symbol_constdef = [y,285,18,19]; @symbol_type<0> = [Number,285,23,29]; ]
+            const y as Number = 81;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 288; @symbol_moduledef = [system_icon_destructive__hint_button_left_bottom,288,15,63]; ]
+        module system_icon_destructive__hint_button_left_bottom {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 288; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 289; @position = 18; @symbol_constdef = [exclude,289,18,25]; @symbol_type<0> = [Boolean,289,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 292; @symbol_moduledef = [prompt_color_dark__background,292,15,44]; ]
+        module prompt_color_dark__background {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 292; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 293; @position = 18; @symbol_constdef = [background,293,18,28]; @symbol_type<0> = [Number,293,32,38]; ]
+            const background as Number = 0x000000;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 296; @symbol_moduledef = [system_icon_destructive__hint_action_menu,296,15,56]; ]
+        module system_icon_destructive__hint_action_menu {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 296; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 297; @position = 18; @symbol_constdef = [filename,297,18,26]; @symbol_type<0> = [String,297,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_destructive__hint_button_right_top.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 298; @position = 18; @symbol_constdef = [disableTransparency,298,18,37]; @symbol_type<0> = [Boolean,298,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 299; @position = 18; @symbol_constdef = [dithering,299,18,27]; @symbol_type<0> = [String,299,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 300; @position = 18; @symbol_constdef = [automaticPalette,300,18,34]; @symbol_type<0> = [Boolean,300,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 303; @symbol_moduledef = [system_loc__hint_action_menu,303,15,43]; ]
+        module system_loc__hint_action_menu {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 303; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 304; @position = 18; @symbol_constdef = [x,304,18,19]; @symbol_type<0> = [Number,304,23,29]; ]
+            const x as Number = 166;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 305; @position = 18; @symbol_constdef = [y,305,18,19]; @symbol_type<0> = [Number,305,23,29]; ]
+            const y as Number = 31;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 306; @position = 18; @symbol_constdef = [horizontalJustification,306,18,41]; @symbol_type<0> = [String,306,45,51]; ]
+            const horizontalJustification as String = "center";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 307; @position = 18; @symbol_constdef = [verticalJustification,307,18,39]; @symbol_type<0> = [String,307,43,49]; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 310; @symbol_moduledef = [confirmation_icon__hint_confirm,310,15,46]; ]
+        module confirmation_icon__hint_confirm {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 310; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 311; @position = 18; @symbol_constdef = [filename,311,18,26]; @symbol_type<0> = [String,311,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_completion.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 312; @position = 18; @symbol_constdef = [disableTransparency,312,18,37]; @symbol_type<0> = [Boolean,312,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 313; @position = 18; @symbol_constdef = [dithering,313,18,27]; @symbol_type<0> = [String,313,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 314; @position = 18; @symbol_constdef = [automaticPalette,314,18,34]; @symbol_type<0> = [Boolean,314,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 317; @symbol_moduledef = [system_loc__hint_button_left_middle,317,15,50]; ]
+        module system_loc__hint_button_left_middle {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 317; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 318; @position = 18; @symbol_constdef = [exclude,318,18,25]; @symbol_type<0> = [Boolean,318,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 321; @symbol_moduledef = [prompt_size__body_no_title,321,15,41]; ]
+        module prompt_size__body_no_title {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 321; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 322; @position = 18; @symbol_constdef = [width,322,18,23]; @symbol_type<0> = [Number,322,27,33]; ]
+            const width as Number = 166;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 323; @position = 18; @symbol_constdef = [height,323,18,24]; @symbol_type<0> = [Number,323,28,34]; ]
+            const height as Number = 99;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 326; @symbol_moduledef = [system_icon_light__hint_button_left_top,326,15,54]; ]
+        module system_icon_light__hint_button_left_top {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 326; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 327; @position = 18; @symbol_constdef = [exclude,327,18,25]; @symbol_type<0> = [Boolean,327,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 330; @symbol_moduledef = [prompt_color_light__background,330,15,45]; ]
+        module prompt_color_light__background {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 330; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 331; @position = 18; @symbol_constdef = [background,331,18,28]; @symbol_type<0> = [Number,331,32,38]; ]
+            const background as Number = 0xFFFFFF;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 334; @symbol_moduledef = [confirmation_input__delete,334,15,41]; ]
+        module confirmation_input__delete {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 334; ]
+            <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 335 18 ]
+                symbol [ WatchUi %tmp.20 335 27 34 ];
+                %tmp.20 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.21 335 35 44 ];
+                %tmp.21 = getv %tmp.20 :KEY_ENTER;
+                putv self :button %tmp.21;
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 335; @position = 18; @symbol_constdef = [button,335,18,24]; ]
+            const button;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 338; @symbol_moduledef = [system_icon_dark__hint_button_left_top,338,15,53]; ]
+        module system_icon_dark__hint_button_left_top {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 338; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 339; @position = 18; @symbol_constdef = [exclude,339,18,25]; @symbol_type<0> = [Boolean,339,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 342; @symbol_moduledef = [system_input__action_menu,342,15,40]; ]
+        module system_input__action_menu {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 342; ]
+            <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 343 18 ]
+                symbol [ WatchUi %tmp.22 343 27 34 ];
+                %tmp.22 = getm $.Toybox.WatchUi;
+                symbol [ KEY_ENTER %tmp.23 343 35 44 ];
+                %tmp.23 = getv %tmp.22 :KEY_ENTER;
+                putv self :button %tmp.23;
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 343; @position = 18; @symbol_constdef = [button,343,18,24]; ]
+            const button;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 346; @symbol_moduledef = [system_icon_light__save,346,15,38]; ]
+        module system_icon_light__save {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 346; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 347; @position = 18; @symbol_constdef = [filename,347,18,26]; @symbol_type<0> = [String,347,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__save.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 348; @position = 18; @symbol_constdef = [disableTransparency,348,18,37]; @symbol_type<0> = [Boolean,348,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 349; @position = 18; @symbol_constdef = [dithering,349,18,27]; @symbol_type<0> = [String,349,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 350; @position = 18; @symbol_constdef = [automaticPalette,350,18,34]; @symbol_type<0> = [Boolean,350,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 353; @symbol_moduledef = [prompt_color_light__body,353,15,39]; ]
+        module prompt_color_light__body {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 353; ]
+            <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 355 18 ]
+                symbol [ Graphics %tmp.24 355 31 39 ];
+                %tmp.24 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.25 355 40 57 ];
+                %tmp.25 = getv %tmp.24 :COLOR_TRANSPARENT;
+                putv self :background %tmp.25;
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 354; @position = 18; @symbol_constdef = [color,354,18,23]; @symbol_type<0> = [Number,354,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 355; @position = 18; @symbol_constdef = [background,355,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 358; @symbol_moduledef = [system_loc__subwindow,358,15,36]; ]
+        module system_loc__subwindow {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 358; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 359; @position = 18; @symbol_constdef = [x,359,18,19]; @symbol_type<0> = [Number,359,23,29]; ]
+            const x as Number = 114;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 360; @position = 18; @symbol_constdef = [y,360,18,19]; @symbol_type<0> = [Number,360,23,29]; ]
+            const y as Number = 0;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 363; @symbol_moduledef = [system_icon_light__warning,363,15,41]; ]
+        module system_icon_light__warning {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 363; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 364; @position = 18; @symbol_constdef = [filename,364,18,26]; @symbol_type<0> = [String,364,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__warning.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 365; @position = 18; @symbol_constdef = [disableTransparency,365,18,37]; @symbol_type<0> = [Boolean,365,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 366; @position = 18; @symbol_constdef = [dithering,366,18,27]; @symbol_type<0> = [String,366,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 367; @position = 18; @symbol_constdef = [automaticPalette,367,18,34]; @symbol_type<0> = [Boolean,367,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 370; @symbol_moduledef = [confirmation_color_light__body,370,15,45]; ]
+        module confirmation_color_light__body {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 370; ]
+            <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 372 18 ]
+                symbol [ Graphics %tmp.26 372 31 39 ];
+                %tmp.26 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.27 372 40 57 ];
+                %tmp.27 = getv %tmp.26 :COLOR_TRANSPARENT;
+                putv self :background %tmp.27;
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 371; @position = 18; @symbol_constdef = [color,371,18,23]; @symbol_type<0> = [Number,371,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 372; @position = 18; @symbol_constdef = [background,372,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 375; @symbol_moduledef = [confirmation_icon_light__hint_keep,375,15,49]; ]
+        module confirmation_icon_light__hint_keep {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 375; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 376; @position = 18; @symbol_constdef = [filename,376,18,26]; @symbol_type<0> = [String,376,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_keep.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 377; @position = 18; @symbol_constdef = [disableTransparency,377,18,37]; @symbol_type<0> = [Boolean,377,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 378; @position = 18; @symbol_constdef = [dithering,378,18,27]; @symbol_type<0> = [String,378,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 379; @position = 18; @symbol_constdef = [automaticPalette,379,18,34]; @symbol_type<0> = [Boolean,379,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 382; @symbol_moduledef = [activity_color_light__background,382,15,47]; ]
+        module activity_color_light__background {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 382; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 383; @position = 18; @symbol_constdef = [color,383,18,23]; @symbol_type<0> = [Number,383,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 384; @position = 18; @symbol_constdef = [background,384,18,28]; @symbol_type<0> = [Number,384,32,38]; ]
+            const background as Number = 0xFFFFFF;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 387; @symbol_moduledef = [system_icon_positive__hint_button_right_top,387,15,58]; ]
+        module system_icon_positive__hint_button_right_top {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 387; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 388; @position = 18; @symbol_constdef = [filename,388,18,26]; @symbol_type<0> = [String,388,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_positive__hint_button_right_top.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 389; @position = 18; @symbol_constdef = [disableTransparency,389,18,37]; @symbol_type<0> = [Boolean,389,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 390; @position = 18; @symbol_constdef = [dithering,390,18,27]; @symbol_type<0> = [String,390,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 391; @position = 18; @symbol_constdef = [automaticPalette,391,18,34]; @symbol_type<0> = [Boolean,391,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 394; @symbol_moduledef = [system_size__screen,394,15,34]; ]
+        module system_size__screen {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 394; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 395; @position = 18; @symbol_constdef = [width,395,18,23]; @symbol_type<0> = [Number,395,27,33]; ]
+            const width as Number = 176;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 396; @position = 18; @symbol_constdef = [height,396,18,24]; @symbol_type<0> = [Number,396,28,34]; ]
+            const height as Number = 176;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 399; @symbol_moduledef = [system_icon_destructive__hint_button_right_bottom,399,15,64]; ]
+        module system_icon_destructive__hint_button_right_bottom {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 399; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 400; @position = 18; @symbol_constdef = [exclude,400,18,25]; @symbol_type<0> = [Boolean,400,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 403; @symbol_moduledef = [system_color_light__background,403,15,45]; ]
+        module system_color_light__background {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 403; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 404; @position = 18; @symbol_constdef = [color,404,18,23]; @symbol_type<0> = [Number,404,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 405; @position = 18; @symbol_constdef = [background,405,18,28]; @symbol_type<0> = [Number,405,32,38]; ]
+            const background as Number = 0xFFFFFF;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 408; @symbol_moduledef = [system_icon_destructive__hint_button_right_top,408,15,61]; ]
+        module system_icon_destructive__hint_button_right_top {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 408; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 409; @position = 18; @symbol_constdef = [filename,409,18,26]; @symbol_type<0> = [String,409,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_destructive__hint_button_right_top.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 410; @position = 18; @symbol_constdef = [disableTransparency,410,18,37]; @symbol_type<0> = [Boolean,410,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 411; @position = 18; @symbol_constdef = [dithering,411,18,27]; @symbol_type<0> = [String,411,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 412; @position = 18; @symbol_constdef = [automaticPalette,412,18,34]; @symbol_type<0> = [Boolean,412,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 415; @symbol_moduledef = [confirmation_loc__hint_confirm,415,15,45]; ]
+        module confirmation_loc__hint_confirm {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 415; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 416; @position = 18; @symbol_constdef = [x,416,18,19]; @symbol_type<0> = [Number,416,23,29]; ]
+            const x as Number = 113;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 417; @position = 18; @symbol_constdef = [y,417,18,19]; @symbol_type<0> = [Number,417,23,29]; ]
+            const y as Number = 1;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 420; @symbol_moduledef = [activity_color_dark__text,420,15,40]; ]
+        module activity_color_dark__text {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 420; ]
+            <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 422 18 ]
+                symbol [ Graphics %tmp.28 422 31 39 ];
+                %tmp.28 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.29 422 40 57 ];
+                %tmp.29 = getv %tmp.28 :COLOR_TRANSPARENT;
+                putv self :background %tmp.29;
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 421; @position = 18; @symbol_constdef = [color,421,18,23]; @symbol_type<0> = [Number,421,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 422; @position = 18; @symbol_constdef = [background,422,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 425; @symbol_moduledef = [confirmation_input__keep,425,15,39]; ]
+        module confirmation_input__keep {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 425; ]
+            <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 426 18 ]
+                symbol [ WatchUi %tmp.30 426 27 34 ];
+                %tmp.30 = getm $.Toybox.WatchUi;
+                symbol [ KEY_DOWN %tmp.31 426 35 43 ];
+                %tmp.31 = getv %tmp.30 :KEY_DOWN;
+                putv self :button %tmp.31;
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 426; @position = 18; @symbol_constdef = [button,426,18,24]; ]
+            const button;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 429; @symbol_moduledef = [prompt_loc__body_with_title,429,15,42]; ]
+        module prompt_loc__body_with_title {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 429; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 430; @position = 18; @symbol_constdef = [x,430,18,19]; @symbol_type<0> = [Number,430,23,29]; ]
+            const x as Number = 5;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 431; @position = 18; @symbol_constdef = [y,431,18,19]; @symbol_type<0> = [Number,431,23,29]; ]
+            const y as Number = 77;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 434; @symbol_moduledef = [system_icon_dark__search,434,15,39]; ]
+        module system_icon_dark__search {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 434; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 435; @position = 18; @symbol_constdef = [filename,435,18,26]; @symbol_type<0> = [String,435,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__search.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 436; @position = 18; @symbol_constdef = [disableTransparency,436,18,37]; @symbol_type<0> = [Boolean,436,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 437; @position = 18; @symbol_constdef = [dithering,437,18,27]; @symbol_type<0> = [String,437,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 438; @position = 18; @symbol_constdef = [automaticPalette,438,18,34]; @symbol_type<0> = [Boolean,438,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 441; @symbol_moduledef = [activity_color_light__text,441,15,41]; ]
+        module activity_color_light__text {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 441; ]
+            <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 443 18 ]
+                symbol [ Graphics %tmp.32 443 31 39 ];
+                %tmp.32 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.33 443 40 57 ];
+                %tmp.33 = getv %tmp.32 :COLOR_TRANSPARENT;
+                putv self :background %tmp.33;
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 442; @position = 18; @symbol_constdef = [color,442,18,23]; @symbol_type<0> = [Number,442,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 443; @position = 18; @symbol_constdef = [background,443,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 446; @symbol_moduledef = [confirmation_icon__hint_keep,446,15,43]; ]
+        module confirmation_icon__hint_keep {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 446; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 447; @position = 18; @symbol_constdef = [filename,447,18,26]; @symbol_type<0> = [String,447,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_keep.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 448; @position = 18; @symbol_constdef = [disableTransparency,448,18,37]; @symbol_type<0> = [Boolean,448,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 449; @position = 18; @symbol_constdef = [dithering,449,18,27]; @symbol_type<0> = [String,449,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 450; @position = 18; @symbol_constdef = [automaticPalette,450,18,34]; @symbol_type<0> = [Boolean,450,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 453; @symbol_moduledef = [system_icon_dark__save,453,15,37]; ]
+        module system_icon_dark__save {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 453; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 454; @position = 18; @symbol_constdef = [filename,454,18,26]; @symbol_type<0> = [String,454,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__save.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 455; @position = 18; @symbol_constdef = [disableTransparency,455,18,37]; @symbol_type<0> = [Boolean,455,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 456; @position = 18; @symbol_constdef = [dithering,456,18,27]; @symbol_type<0> = [String,456,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 457; @position = 18; @symbol_constdef = [automaticPalette,457,18,34]; @symbol_type<0> = [Boolean,457,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 460; @symbol_moduledef = [system_icon_destructive__hint_button_left_middle,460,15,63]; ]
+        module system_icon_destructive__hint_button_left_middle {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 460; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 461; @position = 18; @symbol_constdef = [exclude,461,18,25]; @symbol_type<0> = [Boolean,461,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 464; @symbol_moduledef = [system_icon_light__search,464,15,40]; ]
+        module system_icon_light__search {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 464; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 465; @position = 18; @symbol_constdef = [filename,465,18,26]; @symbol_type<0> = [String,465,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__search.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 466; @position = 18; @symbol_constdef = [disableTransparency,466,18,37]; @symbol_type<0> = [Boolean,466,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 467; @position = 18; @symbol_constdef = [dithering,467,18,27]; @symbol_type<0> = [String,467,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 468; @position = 18; @symbol_constdef = [automaticPalette,468,18,34]; @symbol_type<0> = [Boolean,468,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 471; @symbol_moduledef = [system_icon_dark__hint_button_left_bottom,471,15,56]; ]
+        module system_icon_dark__hint_button_left_bottom {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 471; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 472; @position = 18; @symbol_constdef = [exclude,472,18,25]; @symbol_type<0> = [Boolean,472,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 475; @symbol_moduledef = [system_icon_positive__hint_button_left_top,475,15,57]; ]
+        module system_icon_positive__hint_button_left_top {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 475; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 476; @position = 18; @symbol_constdef = [exclude,476,18,25]; @symbol_type<0> = [Boolean,476,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 479; @symbol_moduledef = [system_loc__hint_button_right_bottom,479,15,51]; ]
+        module system_loc__hint_button_right_bottom {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 479; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 480; @position = 18; @symbol_constdef = [exclude,480,18,25]; @symbol_type<0> = [Boolean,480,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 483; @symbol_moduledef = [confirmation_icon_dark__hint_reject,483,15,50]; ]
+        module confirmation_icon_dark__hint_reject {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 483; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 484; @position = 18; @symbol_constdef = [filename,484,18,26]; @symbol_type<0> = [String,484,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_reject.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 485; @position = 18; @symbol_constdef = [disableTransparency,485,18,37]; @symbol_type<0> = [Boolean,485,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 486; @position = 18; @symbol_constdef = [dithering,486,18,27]; @symbol_type<0> = [String,486,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 487; @position = 18; @symbol_constdef = [automaticPalette,487,18,34]; @symbol_type<0> = [Boolean,487,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 490; @symbol_moduledef = [confirmation_color_dark__body,490,15,44]; ]
+        module confirmation_color_dark__body {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 490; ]
+            <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 492 18 ]
+                symbol [ Graphics %tmp.34 492 31 39 ];
+                %tmp.34 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.35 492 40 57 ];
+                %tmp.35 = getv %tmp.34 :COLOR_TRANSPARENT;
+                putv self :background %tmp.35;
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 491; @position = 18; @symbol_constdef = [color,491,18,23]; @symbol_type<0> = [Number,491,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 492; @position = 18; @symbol_constdef = [background,492,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 495; @symbol_moduledef = [confirmation_icon_light__hint_confirm,495,15,52]; ]
+        module confirmation_icon_light__hint_confirm {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 495; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 496; @position = 18; @symbol_constdef = [filename,496,18,26]; @symbol_type<0> = [String,496,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_completion.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 497; @position = 18; @symbol_constdef = [disableTransparency,497,18,37]; @symbol_type<0> = [Boolean,497,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 498; @position = 18; @symbol_constdef = [dithering,498,18,27]; @symbol_type<0> = [String,498,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 499; @position = 18; @symbol_constdef = [automaticPalette,499,18,34]; @symbol_type<0> = [Boolean,499,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 502; @symbol_moduledef = [prompt_color_dark__title,502,15,39]; ]
+        module prompt_color_dark__title {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 502; ]
+            <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 504 18 ]
+                symbol [ Graphics %tmp.36 504 31 39 ];
+                %tmp.36 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.37 504 40 57 ];
+                %tmp.37 = getv %tmp.36 :COLOR_TRANSPARENT;
+                putv self :background %tmp.37;
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 503; @position = 18; @symbol_constdef = [color,503,18,23]; @symbol_type<0> = [Number,503,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 504; @position = 18; @symbol_constdef = [background,504,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 507; @symbol_moduledef = [system_icon_destructive__cancel,507,15,46]; ]
+        module system_icon_destructive__cancel {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 507; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 508; @position = 18; @symbol_constdef = [filename,508,18,26]; @symbol_type<0> = [String,508,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__cancel.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 509; @position = 18; @symbol_constdef = [disableTransparency,509,18,37]; @symbol_type<0> = [Boolean,509,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 510; @position = 18; @symbol_constdef = [dithering,510,18,27]; @symbol_type<0> = [String,510,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 511; @position = 18; @symbol_constdef = [automaticPalette,511,18,34]; @symbol_type<0> = [Boolean,511,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 514; @symbol_moduledef = [system_icon_light__hint_button_right_bottom,514,15,58]; ]
+        module system_icon_light__hint_button_right_bottom {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 514; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 515; @position = 18; @symbol_constdef = [exclude,515,18,25]; @symbol_type<0> = [Boolean,515,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 518; @symbol_moduledef = [prompt_loc__title,518,15,32]; ]
+        module prompt_loc__title {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 518; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 519; @position = 18; @symbol_constdef = [x,519,18,19]; @symbol_type<0> = [Number,519,23,29]; ]
+            const x as Number = 25;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 520; @position = 18; @symbol_constdef = [y,520,18,19]; @symbol_type<0> = [Number,520,23,29]; ]
+            const y as Number = 9;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 523; @symbol_moduledef = [confirmation_font_enhanced_readability__body,523,15,59]; ]
+        module confirmation_font_enhanced_readability__body {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 523; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 524; @position = 18; @symbol_constdef = [exclude,524,18,25]; @symbol_type<0> = [Boolean,524,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 527; @symbol_moduledef = [prompt_color_light__title,527,15,40]; ]
+        module prompt_color_light__title {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 527; ]
+            <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 529 18 ]
+                symbol [ Graphics %tmp.38 529 31 39 ];
+                %tmp.38 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.39 529 40 57 ];
+                %tmp.39 = getv %tmp.38 :COLOR_TRANSPARENT;
+                putv self :background %tmp.39;
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 528; @position = 18; @symbol_constdef = [color,528,18,23]; @symbol_type<0> = [Number,528,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 529; @position = 18; @symbol_constdef = [background,529,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 532; @symbol_moduledef = [system_icon_dark__hint_button_right_top,532,15,54]; ]
+        module system_icon_dark__hint_button_right_top {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 532; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 533; @position = 18; @symbol_constdef = [filename,533,18,26]; @symbol_type<0> = [String,533,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__hint_button_right_top.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 534; @position = 18; @symbol_constdef = [disableTransparency,534,18,37]; @symbol_type<0> = [Boolean,534,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 535; @position = 18; @symbol_constdef = [dithering,535,18,27]; @symbol_type<0> = [String,535,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 536; @position = 18; @symbol_constdef = [automaticPalette,536,18,34]; @symbol_type<0> = [Boolean,536,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 539; @symbol_moduledef = [system_icon_dark__hint_button_left_middle,539,15,56]; ]
+        module system_icon_dark__hint_button_left_middle {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 539; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 540; @position = 18; @symbol_constdef = [exclude,540,18,25]; @symbol_type<0> = [Boolean,540,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 543; @symbol_moduledef = [confirmation_icon_dark__hint_keep,543,15,48]; ]
+        module confirmation_icon_dark__hint_keep {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 543; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 544; @position = 18; @symbol_constdef = [filename,544,18,26]; @symbol_type<0> = [String,544,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_keep.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 545; @position = 18; @symbol_constdef = [disableTransparency,545,18,37]; @symbol_type<0> = [Boolean,545,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 546; @position = 18; @symbol_constdef = [dithering,546,18,27]; @symbol_type<0> = [String,546,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 547; @position = 18; @symbol_constdef = [automaticPalette,547,18,34]; @symbol_type<0> = [Boolean,547,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 550; @symbol_moduledef = [system_icon_light__cancel,550,15,40]; ]
+        module system_icon_light__cancel {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 550; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 551; @position = 18; @symbol_constdef = [filename,551,18,26]; @symbol_type<0> = [String,551,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__cancel.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 552; @position = 18; @symbol_constdef = [disableTransparency,552,18,37]; @symbol_type<0> = [Boolean,552,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 553; @position = 18; @symbol_constdef = [dithering,553,18,27]; @symbol_type<0> = [String,553,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 554; @position = 18; @symbol_constdef = [automaticPalette,554,18,34]; @symbol_type<0> = [Boolean,554,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 557; @symbol_moduledef = [confirmation_icon_light__hint_reject,557,15,51]; ]
+        module confirmation_icon_light__hint_reject {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 557; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 558; @position = 18; @symbol_constdef = [filename,558,18,26]; @symbol_type<0> = [String,558,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_reject.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 559; @position = 18; @symbol_constdef = [disableTransparency,559,18,37]; @symbol_type<0> = [Boolean,559,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 560; @position = 18; @symbol_constdef = [dithering,560,18,27]; @symbol_type<0> = [String,560,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 561; @position = 18; @symbol_constdef = [automaticPalette,561,18,34]; @symbol_type<0> = [Boolean,561,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 564; @symbol_moduledef = [system_icon_light__about,564,15,39]; ]
+        module system_icon_light__about {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 564; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 565; @position = 18; @symbol_constdef = [filename,565,18,26]; @symbol_type<0> = [String,565,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__about.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 566; @position = 18; @symbol_constdef = [disableTransparency,566,18,37]; @symbol_type<0> = [Boolean,566,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 567; @position = 18; @symbol_constdef = [dithering,567,18,27]; @symbol_type<0> = [String,567,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 568; @position = 18; @symbol_constdef = [automaticPalette,568,18,34]; @symbol_type<0> = [Boolean,568,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 571; @symbol_moduledef = [system_size__toast_icon,571,15,38]; ]
+        module system_size__toast_icon {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 571; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 572; @position = 18; @symbol_constdef = [width,572,18,23]; @symbol_type<0> = [Number,572,27,33]; ]
+            const width as Number = 44;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 573; @position = 18; @symbol_constdef = [scaleRelativeTo,573,18,33]; @symbol_type<0> = [String,573,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 576; @symbol_moduledef = [system_icon_dark__hint_button_right_middle,576,15,57]; ]
+        module system_icon_dark__hint_button_right_middle {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 576; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 577; @position = 18; @symbol_constdef = [exclude,577,18,25]; @symbol_type<0> = [Boolean,577,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 580; @symbol_moduledef = [confirmation_icon__hint_reject,580,15,45]; ]
+        module confirmation_icon__hint_reject {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 580; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 581; @position = 18; @symbol_constdef = [filename,581,18,26]; @symbol_type<0> = [String,581,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_reject.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 582; @position = 18; @symbol_constdef = [disableTransparency,582,18,37]; @symbol_type<0> = [Boolean,582,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 583; @position = 18; @symbol_constdef = [dithering,583,18,27]; @symbol_type<0> = [String,583,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 584; @position = 18; @symbol_constdef = [automaticPalette,584,18,34]; @symbol_type<0> = [Boolean,584,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 587; @symbol_moduledef = [system_icon_light__hint_action_menu,587,15,50]; ]
+        module system_icon_light__hint_action_menu {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 587; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 588; @position = 18; @symbol_constdef = [filename,588,18,26]; @symbol_type<0> = [String,588,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__hint_button_right_top.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 589; @position = 18; @symbol_constdef = [disableTransparency,589,18,37]; @symbol_type<0> = [Boolean,589,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 590; @position = 18; @symbol_constdef = [dithering,590,18,27]; @symbol_type<0> = [String,590,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 591; @position = 18; @symbol_constdef = [automaticPalette,591,18,34]; @symbol_type<0> = [Boolean,591,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 594; @symbol_moduledef = [system_icon_light__hint_button_right_middle,594,15,58]; ]
+        module system_icon_light__hint_button_right_middle {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 594; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 595; @position = 18; @symbol_constdef = [exclude,595,18,25]; @symbol_type<0> = [Boolean,595,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 598; @symbol_moduledef = [system_icon_destructive__hint_button_right_middle,598,15,64]; ]
+        module system_icon_destructive__hint_button_right_middle {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 598; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 599; @position = 18; @symbol_constdef = [exclude,599,18,25]; @symbol_type<0> = [Boolean,599,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 602; @symbol_moduledef = [confirmation_loc__hint_reject,602,15,44]; ]
+        module confirmation_loc__hint_reject {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 602; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 603; @position = 18; @symbol_constdef = [x,603,18,19]; @symbol_type<0> = [Number,603,23,29]; ]
+            const x as Number = 0;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 604; @position = 18; @symbol_constdef = [y,604,18,19]; @symbol_type<0> = [Number,604,23,29]; ]
+            const y as Number = 138;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 607; @symbol_moduledef = [confirmation_icon_dark__hint_delete,607,15,50]; ]
+        module confirmation_icon_dark__hint_delete {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 607; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 608; @position = 18; @symbol_constdef = [filename,608,18,26]; @symbol_type<0> = [String,608,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_delete.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 609; @position = 18; @symbol_constdef = [disableTransparency,609,18,37]; @symbol_type<0> = [Boolean,609,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 610; @position = 18; @symbol_constdef = [dithering,610,18,27]; @symbol_type<0> = [String,610,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 611; @position = 18; @symbol_constdef = [automaticPalette,611,18,34]; @symbol_type<0> = [Boolean,611,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 614; @symbol_moduledef = [activity_color_dark__background,614,15,46]; ]
+        module activity_color_dark__background {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 614; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 615; @position = 18; @symbol_constdef = [color,615,18,23]; @symbol_type<0> = [Number,615,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 616; @position = 18; @symbol_constdef = [background,616,18,28]; @symbol_type<0> = [Number,616,32,38]; ]
+            const background as Number = 0xFFFFFF;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 619; @symbol_moduledef = [system_icon_light__hint_button_left_bottom,619,15,57]; ]
+        module system_icon_light__hint_button_left_bottom {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 619; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 620; @position = 18; @symbol_constdef = [exclude,620,18,25]; @symbol_type<0> = [Boolean,620,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 623; @symbol_moduledef = [system_icon_positive__hint_button_left_middle,623,15,60]; ]
+        module system_icon_positive__hint_button_left_middle {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 623; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 624; @position = 18; @symbol_constdef = [exclude,624,18,25]; @symbol_type<0> = [Boolean,624,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 627; @symbol_moduledef = [system_size__menu_icon,627,15,37]; ]
+        module system_size__menu_icon {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 627; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 628; @position = 18; @symbol_constdef = [scaleX,628,18,24]; @symbol_type<0> = [Number,628,28,34]; ]
+            const scaleX as Number = 38;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 629; @position = 18; @symbol_constdef = [scaleY,629,18,24]; @symbol_type<0> = [Number,629,28,34]; ]
+            const scaleY as Number = 38;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 630; @position = 18; @symbol_constdef = [scaleRelativeTo,630,18,33]; @symbol_type<0> = [String,630,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 633; @symbol_moduledef = [system_icon_destructive__warning,633,15,47]; ]
+        module system_icon_destructive__warning {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 633; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 634; @position = 18; @symbol_constdef = [filename,634,18,26]; @symbol_type<0> = [String,634,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__warning.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 635; @position = 18; @symbol_constdef = [disableTransparency,635,18,37]; @symbol_type<0> = [Boolean,635,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 636; @position = 18; @symbol_constdef = [dithering,636,18,27]; @symbol_type<0> = [String,636,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 637; @position = 18; @symbol_constdef = [automaticPalette,637,18,34]; @symbol_type<0> = [Boolean,637,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 640; @symbol_moduledef = [system_loc__hint_button_right_middle,640,15,51]; ]
+        module system_loc__hint_button_right_middle {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 640; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 641; @position = 18; @symbol_constdef = [exclude,641,18,25]; @symbol_type<0> = [Boolean,641,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 644; @symbol_moduledef = [system_icon_dark__cancel,644,15,39]; ]
+        module system_icon_dark__cancel {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 644; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 645; @position = 18; @symbol_constdef = [filename,645,18,26]; @symbol_type<0> = [String,645,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__cancel.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 646; @position = 18; @symbol_constdef = [disableTransparency,646,18,37]; @symbol_type<0> = [Boolean,646,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 647; @position = 18; @symbol_constdef = [dithering,647,18,27]; @symbol_type<0> = [String,647,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 648; @position = 18; @symbol_constdef = [automaticPalette,648,18,34]; @symbol_type<0> = [Boolean,648,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 651; @symbol_moduledef = [prompt_size__body_with_title,651,15,43]; ]
+        module prompt_size__body_with_title {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 651; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 652; @position = 18; @symbol_constdef = [width,652,18,23]; @symbol_type<0> = [Number,652,27,33]; ]
+            const width as Number = 166;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 653; @position = 18; @symbol_constdef = [height,653,18,24]; @symbol_type<0> = [Number,653,28,34]; ]
+            const height as Number = 99;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 656; @symbol_moduledef = [system_loc__hint_button_right_top,656,15,48]; ]
+        module system_loc__hint_button_right_top {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 656; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 657; @position = 18; @symbol_constdef = [x,657,18,19]; @symbol_type<0> = [Number,657,23,29]; ]
+            const x as Number = 166;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 658; @position = 18; @symbol_constdef = [y,658,18,19]; @symbol_type<0> = [Number,658,23,29]; ]
+            const y as Number = 31;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 659; @position = 18; @symbol_constdef = [horizontalJustification,659,18,41]; @symbol_type<0> = [String,659,45,51]; ]
+            const horizontalJustification as String = "center";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 660; @position = 18; @symbol_constdef = [verticalJustification,660,18,39]; @symbol_type<0> = [String,660,43,49]; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 663; @symbol_moduledef = [system_color_light__text,663,15,39]; ]
+        module system_color_light__text {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 663; ]
+            <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 665 18 ]
+                symbol [ Graphics %tmp.40 665 31 39 ];
+                %tmp.40 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.41 665 40 57 ];
+                %tmp.41 = getv %tmp.40 :COLOR_TRANSPARENT;
+                putv self :background %tmp.41;
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 664; @position = 18; @symbol_constdef = [color,664,18,23]; @symbol_type<0> = [Number,664,27,33]; ]
+            const color as Number = 0x000000;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 665; @position = 18; @symbol_constdef = [background,665,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 668; @symbol_moduledef = [system_icon_light__check,668,15,39]; ]
+        module system_icon_light__check {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 668; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 669; @position = 18; @symbol_constdef = [filename,669,18,26]; @symbol_type<0> = [String,669,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__check.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 670; @position = 18; @symbol_constdef = [disableTransparency,670,18,37]; @symbol_type<0> = [Boolean,670,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 671; @position = 18; @symbol_constdef = [dithering,671,18,27]; @symbol_type<0> = [String,671,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 672; @position = 18; @symbol_constdef = [automaticPalette,672,18,34]; @symbol_type<0> = [Boolean,672,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 675; @symbol_moduledef = [confirmation_input__reject,675,15,41]; ]
+        module confirmation_input__reject {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 675; ]
+            <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 676 18 ]
+                symbol [ WatchUi %tmp.42 676 27 34 ];
+                %tmp.42 = getm $.Toybox.WatchUi;
+                symbol [ KEY_DOWN %tmp.43 676 35 43 ];
+                %tmp.43 = getv %tmp.42 :KEY_DOWN;
+                putv self :button %tmp.43;
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 676; @position = 18; @symbol_constdef = [button,676,18,24]; ]
+            const button;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 679; @symbol_moduledef = [system_icon_light__revert,679,15,40]; ]
+        module system_icon_light__revert {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 679; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 680; @position = 18; @symbol_constdef = [filename,680,18,26]; @symbol_type<0> = [String,680,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__revert.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 681; @position = 18; @symbol_constdef = [disableTransparency,681,18,37]; @symbol_type<0> = [Boolean,681,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 682; @position = 18; @symbol_constdef = [dithering,682,18,27]; @symbol_type<0> = [String,682,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 683; @position = 18; @symbol_constdef = [automaticPalette,683,18,34]; @symbol_type<0> = [Boolean,683,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 686; @symbol_moduledef = [system_size__subwindow,686,15,37]; ]
+        module system_size__subwindow {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 686; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 687; @position = 18; @symbol_constdef = [width,687,18,23]; @symbol_type<0> = [Number,687,27,33]; ]
+            const width as Number = 62;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 688; @position = 18; @symbol_constdef = [height,688,18,24]; @symbol_type<0> = [Number,688,28,34]; ]
+            const height as Number = 62;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 691; @symbol_moduledef = [system_icon_positive__hint_button_left_bottom,691,15,60]; ]
+        module system_icon_positive__hint_button_left_bottom {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 691; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 692; @position = 18; @symbol_constdef = [exclude,692,18,25]; @symbol_type<0> = [Boolean,692,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 695; @symbol_moduledef = [system_icon_dark__check,695,15,38]; ]
+        module system_icon_dark__check {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 695; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 696; @position = 18; @symbol_constdef = [filename,696,18,26]; @symbol_type<0> = [String,696,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__check.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 697; @position = 18; @symbol_constdef = [disableTransparency,697,18,37]; @symbol_type<0> = [Boolean,697,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 698; @position = 18; @symbol_constdef = [dithering,698,18,27]; @symbol_type<0> = [String,698,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 699; @position = 18; @symbol_constdef = [automaticPalette,699,18,34]; @symbol_type<0> = [Boolean,699,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 702; @symbol_moduledef = [confirmation_loc__hint_keep,702,15,42]; ]
+        module confirmation_loc__hint_keep {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 702; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 703; @position = 18; @symbol_constdef = [x,703,18,19]; @symbol_type<0> = [Number,703,23,29]; ]
+            const x as Number = 0;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 704; @position = 18; @symbol_constdef = [y,704,18,19]; @symbol_type<0> = [Number,704,23,29]; ]
+            const y as Number = 138;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 707; @symbol_moduledef = [confirmation_loc__hint_delete,707,15,44]; ]
+        module confirmation_loc__hint_delete {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 707; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 708; @position = 18; @symbol_constdef = [verticallJustification,708,18,40]; @symbol_type<0> = [String,708,44,50]; ]
+            const verticallJustification as String = "center";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 709; @position = 18; @symbol_constdef = [x,709,18,19]; @symbol_type<0> = [Number,709,23,29]; ]
+            const x as Number = 146;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 710; @position = 18; @symbol_constdef = [y,710,18,19]; @symbol_type<0> = [Number,710,23,29]; ]
+            const y as Number = 15;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 711; @position = 18; @symbol_constdef = [horizontalJustification,711,18,41]; @symbol_type<0> = [String,711,45,51]; ]
+            const horizontalJustification as String = "center";
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 714; @symbol_moduledef = [system_icon_positive__hint_action_menu,714,15,53]; ]
+        module system_icon_positive__hint_action_menu {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 714; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 715; @position = 18; @symbol_constdef = [filename,715,18,26]; @symbol_type<0> = [String,715,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_positive__hint_button_right_top.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 716; @position = 18; @symbol_constdef = [disableTransparency,716,18,37]; @symbol_type<0> = [Boolean,716,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 717; @position = 18; @symbol_constdef = [dithering,717,18,27]; @symbol_type<0> = [String,717,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 718; @position = 18; @symbol_constdef = [automaticPalette,718,18,34]; @symbol_type<0> = [Boolean,718,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 721; @symbol_moduledef = [system_icon_positive__hint_button_right_middle,721,15,61]; ]
+        module system_icon_positive__hint_button_right_middle {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 721; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 722; @position = 18; @symbol_constdef = [exclude,722,18,25]; @symbol_type<0> = [Boolean,722,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 725; @symbol_moduledef = [system_icon_light__hint_button_left_middle,725,15,57]; ]
+        module system_icon_light__hint_button_left_middle {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 725; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 726; @position = 18; @symbol_constdef = [exclude,726,18,25]; @symbol_type<0> = [Boolean,726,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 729; @symbol_moduledef = [system_icon_dark__hint_button_right_bottom,729,15,57]; ]
+        module system_icon_dark__hint_button_right_bottom {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 729; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 730; @position = 18; @symbol_constdef = [exclude,730,18,25]; @symbol_type<0> = [Boolean,730,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 733; @symbol_moduledef = [system_icon_positive__hint_button_right_bottom,733,15,61]; ]
+        module system_icon_positive__hint_button_right_bottom {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 733; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 734; @position = 18; @symbol_constdef = [exclude,734,18,25]; @symbol_type<0> = [Boolean,734,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 737; @symbol_moduledef = [system_icon_dark__revert,737,15,39]; ]
+        module system_icon_dark__revert {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 737; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 738; @position = 18; @symbol_constdef = [filename,738,18,26]; @symbol_type<0> = [String,738,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__revert.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 739; @position = 18; @symbol_constdef = [disableTransparency,739,18,37]; @symbol_type<0> = [Boolean,739,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 740; @position = 18; @symbol_constdef = [dithering,740,18,27]; @symbol_type<0> = [String,740,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 741; @position = 18; @symbol_constdef = [automaticPalette,741,18,34]; @symbol_type<0> = [Boolean,741,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 744; @symbol_moduledef = [confirmation_icon_light__hint_delete,744,15,51]; ]
+        module confirmation_icon_light__hint_delete {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 744; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 745; @position = 18; @symbol_constdef = [filename,745,18,26]; @symbol_type<0> = [String,745,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_delete.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 746; @position = 18; @symbol_constdef = [disableTransparency,746,18,37]; @symbol_type<0> = [Boolean,746,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 747; @position = 18; @symbol_constdef = [dithering,747,18,27]; @symbol_type<0> = [String,747,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 748; @position = 18; @symbol_constdef = [automaticPalette,748,18,34]; @symbol_type<0> = [Boolean,748,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 751; @symbol_moduledef = [system_icon_dark__question,751,15,41]; ]
+        module system_icon_dark__question {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 751; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 752; @position = 18; @symbol_constdef = [filename,752,18,26]; @symbol_type<0> = [String,752,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__question.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 753; @position = 18; @symbol_constdef = [disableTransparency,753,18,37]; @symbol_type<0> = [Boolean,753,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 754; @position = 18; @symbol_constdef = [dithering,754,18,27]; @symbol_type<0> = [String,754,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 755; @position = 18; @symbol_constdef = [automaticPalette,755,18,34]; @symbol_type<0> = [Boolean,755,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 758; @symbol_moduledef = [system_icon_light__discard,758,15,41]; ]
+        module system_icon_light__discard {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 758; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 759; @position = 18; @symbol_constdef = [filename,759,18,26]; @symbol_type<0> = [String,759,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__discard.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 760; @position = 18; @symbol_constdef = [disableTransparency,760,18,37]; @symbol_type<0> = [Boolean,760,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 761; @position = 18; @symbol_constdef = [dithering,761,18,27]; @symbol_type<0> = [String,761,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 762; @position = 18; @symbol_constdef = [automaticPalette,762,18,34]; @symbol_type<0> = [Boolean,762,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 765; @symbol_moduledef = [device_info,765,15,26]; ]
+        module device_info {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 765; ]
+            <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 767 18 ]
+                symbol [ Toybox %tmp.45 767 32 38 ];
+                %tmp.45 = getv ? :Toybox;
+                symbol [ System %tmp.46 767 39 45 ];
+                %tmp.46 = getv %tmp.45 :System;
+                symbol [ SCREEN_SHAPE_SEMI_OCTAGON %tmp.47 767 46 71 ];
+                %tmp.47 = getv %tmp.46 :SCREEN_SHAPE_SEMI_OCTAGON;
+                putv self :screenShape %tmp.47;
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 766; @position = 18; @symbol_constdef = [screenWidth,766,18,29]; @symbol_type<0> = [Number,766,33,39]; ]
+            const screenWidth as Number = 176;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 767; @position = 18; @symbol_constdef = [screenShape,767,18,29]; ]
+            const screenShape;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 768; @position = 18; @symbol_constdef = [hasNightMode,768,18,30]; @symbol_type<0> = [Boolean,768,34,41]; ]
+            const hasNightMode as Boolean = false;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 769; @position = 18; @symbol_constdef = [hasGpu,769,18,24]; @symbol_type<0> = [Boolean,769,28,35]; ]
+            const hasGpu as Boolean = false;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 770; @position = 18; @symbol_constdef = [screenHeight,770,18,30]; @symbol_type<0> = [Number,770,34,40]; ]
+            const screenHeight as Number = 176;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 771; @position = 18; @symbol_constdef = [hasTouchScreen,771,18,32]; @symbol_type<0> = [Boolean,771,36,43]; ]
+            const hasTouchScreen as Boolean = false;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 772; @position = 18; @symbol_constdef = [hasEnhancedReadabilityMode,772,18,44]; @symbol_type<0> = [Boolean,772,48,55]; ]
+            const hasEnhancedReadabilityMode as Boolean = false;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 775; @symbol_moduledef = [confirmation_icon_dark__hint_confirm,775,15,51]; ]
+        module confirmation_icon_dark__hint_confirm {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 775; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 776; @position = 18; @symbol_constdef = [filename,776,18,26]; @symbol_type<0> = [String,776,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_completion.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 777; @position = 18; @symbol_constdef = [disableTransparency,777,18,37]; @symbol_type<0> = [Boolean,777,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 778; @position = 18; @symbol_constdef = [dithering,778,18,27]; @symbol_type<0> = [String,778,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 779; @position = 18; @symbol_constdef = [automaticPalette,779,18,34]; @symbol_type<0> = [Boolean,779,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 782; @symbol_moduledef = [prompt_font__body_no_title,782,15,41]; ]
+        module prompt_font__body_no_title {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 782; ]
+            <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 783 18 ]
+                symbol [ Graphics %tmp.48 783 34 42 ];
+                %tmp.48 = getm $.Toybox.Graphics;
+                symbol [ TEXT_JUSTIFY_CENTER %tmp.49 783 43 62 ];
+                %tmp.49 = getv %tmp.48 :TEXT_JUSTIFY_CENTER;
+                putv self :justification %tmp.49;
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 784 18 ]
+                symbol [ Graphics %tmp.50 784 25 33 ];
+                %tmp.50 = getm $.Toybox.Graphics;
+                symbol [ FONT_TINY %tmp.51 784 34 43 ];
+                %tmp.51 = getv %tmp.50 :FONT_TINY;
+                putv self :font %tmp.51;
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 783; @position = 18; @symbol_constdef = [justification,783,18,31]; ]
+            const justification;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 784; @position = 18; @symbol_constdef = [font,784,18,22]; ]
+            const font;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 787; @symbol_moduledef = [prompt_size__title_icon,787,15,38]; ]
+        module prompt_size__title_icon {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 787; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 788; @position = 18; @symbol_constdef = [scaleX,788,18,24]; @symbol_type<0> = [Number,788,28,34]; ]
+            const scaleX as Number = 38;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 789; @position = 18; @symbol_constdef = [scaleY,789,18,24]; @symbol_type<0> = [Number,789,28,34]; ]
+            const scaleY as Number = 38;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 790; @position = 18; @symbol_constdef = [scaleRelativeTo,790,18,33]; @symbol_type<0> = [String,790,37,43]; ]
+            const scaleRelativeTo as String = "screen";
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 793; @symbol_moduledef = [system_icon_dark__warning,793,15,40]; ]
+        module system_icon_dark__warning {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 793; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 794; @position = 18; @symbol_constdef = [filename,794,18,26]; @symbol_type<0> = [String,794,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__warning.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 795; @position = 18; @symbol_constdef = [disableTransparency,795,18,37]; @symbol_type<0> = [Boolean,795,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 796; @position = 18; @symbol_constdef = [dithering,796,18,27]; @symbol_type<0> = [String,796,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 797; @position = 18; @symbol_constdef = [automaticPalette,797,18,34]; @symbol_type<0> = [Boolean,797,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 800; @symbol_moduledef = [prompt_loc__title_icon,800,15,37]; ]
+        module prompt_loc__title_icon {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 800; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 801; @position = 18; @symbol_constdef = [x,801,18,19]; @symbol_type<0> = [Number,801,23,29]; ]
+            const x as Number = 145;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 802; @position = 18; @symbol_constdef = [y,802,18,19]; @symbol_type<0> = [Number,802,23,29]; ]
+            const y as Number = 31;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 803; @position = 18; @symbol_constdef = [horizontalJustification,803,18,41]; @symbol_type<0> = [String,803,45,51]; ]
+            const horizontalJustification as String = "center";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 804; @position = 18; @symbol_constdef = [verticalJustification,804,18,39]; @symbol_type<0> = [String,804,43,49]; ]
+            const verticalJustification as String = "center";
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 807; @symbol_moduledef = [prompt_font_enhanced_readability__title,807,15,54]; ]
+        module prompt_font_enhanced_readability__title {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 807; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 808; @position = 18; @symbol_constdef = [exclude,808,18,25]; @symbol_type<0> = [Boolean,808,29,36]; ]
+            const exclude as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 811; @symbol_moduledef = [prompt_color_dark__body,811,15,38]; ]
+        module prompt_color_dark__body {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 811; ]
+            <init> {
+[ "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen" 813 18 ]
+                symbol [ Graphics %tmp.52 813 31 39 ];
+                %tmp.52 = getm $.Toybox.Graphics;
+                symbol [ COLOR_TRANSPARENT %tmp.53 813 40 57 ];
+                %tmp.53 = getv %tmp.52 :COLOR_TRANSPARENT;
+                putv self :background %tmp.53;
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 812; @position = 18; @symbol_constdef = [color,812,18,23]; @symbol_type<0> = [Number,812,27,33]; ]
+            const color as Number = 0xFFFFFF;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 813; @position = 18; @symbol_constdef = [background,813,18,28]; ]
+            const background;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 816; @symbol_moduledef = [confirmation_icon__hint_delete,816,15,45]; ]
+        module confirmation_icon__hint_delete {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 816; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 817; @position = 18; @symbol_constdef = [filename,817,18,26]; @symbol_type<0> = [String,817,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_delete.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 818; @position = 18; @symbol_constdef = [disableTransparency,818,18,37]; @symbol_type<0> = [Boolean,818,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 819; @position = 18; @symbol_constdef = [dithering,819,18,27]; @symbol_type<0> = [String,819,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 820; @position = 18; @symbol_constdef = [automaticPalette,820,18,34]; @symbol_type<0> = [Boolean,820,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 823; @symbol_moduledef = [system_icon_light__hint_button_right_top,823,15,55]; ]
+        module system_icon_light__hint_button_right_top {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 823; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 824; @position = 18; @symbol_constdef = [filename,824,18,26]; @symbol_type<0> = [String,824,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__hint_button_right_top.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 825; @position = 18; @symbol_constdef = [disableTransparency,825,18,37]; @symbol_type<0> = [Boolean,825,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 826; @position = 18; @symbol_constdef = [dithering,826,18,27]; @symbol_type<0> = [String,826,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 827; @position = 18; @symbol_constdef = [automaticPalette,827,18,34]; @symbol_type<0> = [Boolean,827,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 830; @symbol_moduledef = [confirmation_size__body,830,15,38]; ]
+        module confirmation_size__body {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 830; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 831; @position = 18; @symbol_constdef = [width,831,18,23]; @symbol_type<0> = [Number,831,27,33]; ]
+            const width as Number = 173;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 832; @position = 18; @symbol_constdef = [height,832,18,24]; @symbol_type<0> = [Number,832,28,34]; ]
+            const height as Number = 63;
+        }
+        [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 835; @symbol_moduledef = [system_icon_positive__check,835,15,42]; ]
+        module system_icon_positive__check {
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 835; ]
+            <init> {
+            }
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 836; @position = 18; @symbol_constdef = [filename,836,18,26]; @symbol_type<0> = [String,836,30,36]; ]
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__check.svg";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 837; @position = 18; @symbol_constdef = [disableTransparency,837,18,37]; @symbol_type<0> = [Boolean,837,41,48]; ]
+            const disableTransparency as Boolean = true;
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 838; @position = 18; @symbol_constdef = [dithering,838,18,27]; @symbol_type<0> = [String,838,31,37]; ]
+            const dithering as String = "none";
+            [ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 839; @position = 18; @symbol_constdef = [automaticPalette,839,18,34]; @symbol_type<0> = [Boolean,839,38,45]; ]
+            const automaticPalette as Boolean = true;
+        }
+    }
+}
+[ @file = "/Users/daniel-morohoschi/Developer/RetroGrid/build/gen/006-B4585-00/source/Rez.mcgen"; @line = 1; ]
+<init> {
+}

@@ -1,0 +1,842 @@
+import Toybox.Lang;
+using Toybox.WatchUi;
+using Toybox.WatchUi as Ui;
+using Toybox.Graphics;
+using Toybox.Graphics as Gfx;
+
+module Rez {
+    module Drawables {
+        (:initialized) var LauncherIcon as ResourceId;
+    } // Drawables
+
+    module Fonts {
+        (:initialized) var FontS as ResourceId;
+        (:initialized) var FontM as ResourceId;
+        (:initialized) var FontL as ResourceId;
+        (:initialized) var FontX as ResourceId;
+    } // Fonts
+
+    module Strings {
+        (:initialized) var Z18 as ResourceId;
+        (:initialized) var Z17 as ResourceId;
+        (:initialized) var Z19 as ResourceId;
+        (:initialized) var F21 as ResourceId;
+        (:initialized) var F20 as ResourceId;
+        (:initialized) var F23 as ResourceId;
+        (:initialized) var F22 as ResourceId;
+        (:initialized) var I0 as ResourceId;
+        (:initialized) var F25 as ResourceId;
+        (:initialized) var I1 as ResourceId;
+        (:initialized) var F24 as ResourceId;
+        (:initialized) var F27 as ResourceId;
+        (:initialized) var F26 as ResourceId;
+        (:initialized) var F29 as ResourceId;
+        (:initialized) var F28 as ResourceId;
+        (:initialized) var A0 as ResourceId;
+        (:initialized) var A1 as ResourceId;
+        (:initialized) var A2 as ResourceId;
+        (:initialized) var A3 as ResourceId;
+        (:initialized) var A4 as ResourceId;
+        (:initialized) var Z0 as ResourceId;
+        (:initialized) var Z1 as ResourceId;
+        (:initialized) var Z2 as ResourceId;
+        (:initialized) var Z21 as ResourceId;
+        (:initialized) var Z3 as ResourceId;
+        (:initialized) var Z20 as ResourceId;
+        (:initialized) var Z4 as ResourceId;
+        (:initialized) var Z23 as ResourceId;
+        (:initialized) var Z5 as ResourceId;
+        (:initialized) var Z22 as ResourceId;
+        (:initialized) var Z6 as ResourceId;
+        (:initialized) var Z25 as ResourceId;
+        (:initialized) var Z7 as ResourceId;
+        (:initialized) var Z24 as ResourceId;
+        (:initialized) var R0 as ResourceId;
+        (:initialized) var Z8 as ResourceId;
+        (:initialized) var R1 as ResourceId;
+        (:initialized) var Z9 as ResourceId;
+        (:initialized) var Z26 as ResourceId;
+        (:initialized) var R2 as ResourceId;
+        (:initialized) var R3 as ResourceId;
+        (:initialized) var F30 as ResourceId;
+        (:initialized) var R4 as ResourceId;
+        (:initialized) var R5 as ResourceId;
+        (:initialized) var F32 as ResourceId;
+        (:initialized) var R6 as ResourceId;
+        (:initialized) var F31 as ResourceId;
+        (:initialized) var R7 as ResourceId;
+        (:initialized) var F34 as ResourceId;
+        (:initialized) var R8 as ResourceId;
+        (:initialized) var F33 as ResourceId;
+        (:initialized) var R9 as ResourceId;
+        (:initialized) var F36 as ResourceId;
+        (:initialized) var F35 as ResourceId;
+        (:initialized) var Labels as ResourceId;
+        (:initialized) var Lang as ResourceId;
+        (:initialized) var F38 as ResourceId;
+        (:initialized) var F37 as ResourceId;
+        (:initialized) var F39 as ResourceId;
+        (:initialized) var Cell3 as ResourceId;
+        (:initialized) var Cell2 as ResourceId;
+        (:initialized) var Cell1 as ResourceId;
+        (:initialized) var Details as ResourceId;
+        (:initialized) var S0 as ResourceId;
+        (:initialized) var S1 as ResourceId;
+        (:initialized) var S2 as ResourceId;
+        (:initialized) var F41 as ResourceId;
+        (:initialized) var F40 as ResourceId;
+        (:initialized) var F43 as ResourceId;
+        (:initialized) var F42 as ResourceId;
+        (:initialized) var K0 as ResourceId;
+        (:initialized) var F45 as ResourceId;
+        (:initialized) var K1 as ResourceId;
+        (:initialized) var F44 as ResourceId;
+        (:initialized) var K2 as ResourceId;
+        (:initialized) var F47 as ResourceId;
+        (:initialized) var F46 as ResourceId;
+        (:initialized) var F49 as ResourceId;
+        (:initialized) var F48 as ResourceId;
+        (:initialized) var C0 as ResourceId;
+        (:initialized) var C1 as ResourceId;
+        (:initialized) var T0 as ResourceId;
+        (:initialized) var T1 as ResourceId;
+        (:initialized) var F50 as ResourceId;
+        (:initialized) var F52 as ResourceId;
+        (:initialized) var F51 as ResourceId;
+        (:initialized) var F54 as ResourceId;
+        (:initialized) var L0 as ResourceId;
+        (:initialized) var F53 as ResourceId;
+        (:initialized) var L1 as ResourceId;
+        (:initialized) var F56 as ResourceId;
+        (:initialized) var F55 as ResourceId;
+        (:initialized) var F58 as ResourceId;
+        (:initialized) var F57 as ResourceId;
+        (:initialized) var CircleTheme as ResourceId;
+        (:initialized) var F59 as ResourceId;
+        (:initialized) var Eco as ResourceId;
+        (:initialized) var Layout as ResourceId;
+        (:initialized) var Ring as ResourceId;
+        (:initialized) var Ghost as ResourceId;
+        (:initialized) var Theme as ResourceId;
+        (:initialized) var F61 as ResourceId;
+        (:initialized) var F60 as ResourceId;
+        (:initialized) var E0 as ResourceId;
+        (:initialized) var E1 as ResourceId;
+        (:initialized) var E2 as ResourceId;
+        (:initialized) var Circle as ResourceId;
+        (:initialized) var F0 as ResourceId;
+        (:initialized) var F1 as ResourceId;
+        (:initialized) var F2 as ResourceId;
+        (:initialized) var Thick as ResourceId;
+        (:initialized) var F3 as ResourceId;
+        (:initialized) var F4 as ResourceId;
+        (:initialized) var F5 as ResourceId;
+        (:initialized) var F6 as ResourceId;
+        (:initialized) var F7 as ResourceId;
+        (:initialized) var F8 as ResourceId;
+        (:initialized) var F9 as ResourceId;
+        (:initialized) var Top3 as ResourceId;
+        (:initialized) var Top2 as ResourceId;
+        (:initialized) var Top1 as ResourceId;
+        (:initialized) var Lines as ResourceId;
+        (:initialized) var Hours as ResourceId;
+        (:initialized) var Yes as ResourceId;
+        (:initialized) var AppName as ResourceId;
+        (:initialized) var No as ResourceId;
+        (:initialized) var Zero as ResourceId;
+        (:initialized) var F10 as ResourceId;
+        (:initialized) var Zone as ResourceId;
+        (:initialized) var F12 as ResourceId;
+        (:initialized) var F11 as ResourceId;
+        (:initialized) var F14 as ResourceId;
+        (:initialized) var H0 as ResourceId;
+        (:initialized) var F13 as ResourceId;
+        (:initialized) var H1 as ResourceId;
+        (:initialized) var F16 as ResourceId;
+        (:initialized) var H2 as ResourceId;
+        (:initialized) var F15 as ResourceId;
+        (:initialized) var F18 as ResourceId;
+        (:initialized) var F17 as ResourceId;
+        (:initialized) var F19 as ResourceId;
+        (:initialized) var R10 as ResourceId;
+        (:initialized) var Z10 as ResourceId;
+        (:initialized) var Seconds as ResourceId;
+        (:initialized) var Z12 as ResourceId;
+        (:initialized) var Z11 as ResourceId;
+        (:initialized) var Z14 as ResourceId;
+        (:initialized) var Z13 as ResourceId;
+        (:initialized) var Z16 as ResourceId;
+        (:initialized) var Z15 as ResourceId;
+    } // Strings
+
+    module Styles {
+        module prompt_font_enhanced_readability__body_with_title {
+            const exclude as Boolean = true;
+        } // prompt_font_enhanced_readability__body_with_title
+
+        module system_size__menu_header {
+            const width as Number = 175;
+            const height as Number = 62;
+        } // system_size__menu_header
+
+        module system_loc__hint_button_left_bottom {
+            const exclude as Boolean = true;
+        } // system_loc__hint_button_left_bottom
+
+        module prompt_font_enhanced_readability__body_no_title {
+            const exclude as Boolean = true;
+        } // prompt_font_enhanced_readability__body_no_title
+
+        module prompt_loc__body_no_title {
+            const x as Number = 5;
+            const y as Number = 77;
+        } // prompt_loc__body_no_title
+
+        module system_icon_dark__about {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__about.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_dark__about
+
+        module system_icon_light__question {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__question.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_light__question
+
+        module system_loc__hint_button_left_top {
+            const exclude as Boolean = true;
+        } // system_loc__hint_button_left_top
+
+        module prompt_font__title {
+            const justification = Graphics.TEXT_JUSTIFY_RIGHT|Graphics.TEXT_JUSTIFY_VCENTER;
+            const font = Graphics.FONT_TINY;
+        } // prompt_font__title
+
+        module system_icon_dark__discard {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__discard.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_dark__discard
+
+        module system_size__menu_item {
+            const width as Number = 175;
+            const height as Number = 58;
+        } // system_size__menu_item
+
+        module system_color_dark__text {
+            const color as Number = 0xFFFFFF;
+            const background = Graphics.COLOR_TRANSPARENT;
+        } // system_color_dark__text
+
+        module system_icon_destructive__discard {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__discard.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_destructive__discard
+
+        module system_icon_dark__hint_action_menu {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__hint_button_right_top.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_dark__hint_action_menu
+
+        module prompt_size__title {
+            const width as Number = 67;
+            const height as Number = 60;
+        } // prompt_size__title
+
+        module confirmation_font__body {
+            const justification = Graphics.TEXT_JUSTIFY_CENTER;
+            const font = Graphics.FONT_XTINY;
+        } // confirmation_font__body
+
+        module system_color_dark__background {
+            const color as Number = 0x000000;
+            const background as Number = 0x000000;
+        } // system_color_dark__background
+
+        module system_icon_destructive__hint_button_left_top {
+            const exclude as Boolean = true;
+        } // system_icon_destructive__hint_button_left_top
+
+        module system_size__launch_icon {
+            const scaleX as Number = 62;
+            const scaleY as Number = 62;
+            const scaleRelativeTo as String = "screen";
+        } // system_size__launch_icon
+
+        module confirmation_input__confirm {
+            const button = WatchUi.KEY_ENTER;
+        } // confirmation_input__confirm
+
+        module prompt_font__body_with_title {
+            const justification = Graphics.TEXT_JUSTIFY_CENTER;
+            const font = Graphics.FONT_TINY;
+        } // prompt_font__body_with_title
+
+        module confirmation_loc__body {
+            const x as Number = 2;
+            const y as Number = 81;
+        } // confirmation_loc__body
+
+        module system_icon_destructive__hint_button_left_bottom {
+            const exclude as Boolean = true;
+        } // system_icon_destructive__hint_button_left_bottom
+
+        module prompt_color_dark__background {
+            const background as Number = 0x000000;
+        } // prompt_color_dark__background
+
+        module system_icon_destructive__hint_action_menu {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_destructive__hint_button_right_top.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_destructive__hint_action_menu
+
+        module system_loc__hint_action_menu {
+            const x as Number = 166;
+            const y as Number = 31;
+            const horizontalJustification as String = "center";
+            const verticalJustification as String = "center";
+        } // system_loc__hint_action_menu
+
+        module confirmation_icon__hint_confirm {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_completion.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // confirmation_icon__hint_confirm
+
+        module system_loc__hint_button_left_middle {
+            const exclude as Boolean = true;
+        } // system_loc__hint_button_left_middle
+
+        module prompt_size__body_no_title {
+            const width as Number = 166;
+            const height as Number = 99;
+        } // prompt_size__body_no_title
+
+        module system_icon_light__hint_button_left_top {
+            const exclude as Boolean = true;
+        } // system_icon_light__hint_button_left_top
+
+        module prompt_color_light__background {
+            const background as Number = 0xFFFFFF;
+        } // prompt_color_light__background
+
+        module confirmation_input__delete {
+            const button = WatchUi.KEY_ENTER;
+        } // confirmation_input__delete
+
+        module system_icon_dark__hint_button_left_top {
+            const exclude as Boolean = true;
+        } // system_icon_dark__hint_button_left_top
+
+        module system_input__action_menu {
+            const button = WatchUi.KEY_ENTER;
+        } // system_input__action_menu
+
+        module system_icon_light__save {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__save.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_light__save
+
+        module prompt_color_light__body {
+            const color as Number = 0x000000;
+            const background = Graphics.COLOR_TRANSPARENT;
+        } // prompt_color_light__body
+
+        module system_loc__subwindow {
+            const x as Number = 114;
+            const y as Number = 0;
+        } // system_loc__subwindow
+
+        module system_icon_light__warning {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__warning.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_light__warning
+
+        module confirmation_color_light__body {
+            const color as Number = 0x000000;
+            const background = Graphics.COLOR_TRANSPARENT;
+        } // confirmation_color_light__body
+
+        module confirmation_icon_light__hint_keep {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_keep.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // confirmation_icon_light__hint_keep
+
+        module activity_color_light__background {
+            const color as Number = 0xFFFFFF;
+            const background as Number = 0xFFFFFF;
+        } // activity_color_light__background
+
+        module system_icon_positive__hint_button_right_top {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_positive__hint_button_right_top.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_positive__hint_button_right_top
+
+        module system_size__screen {
+            const width as Number = 176;
+            const height as Number = 176;
+        } // system_size__screen
+
+        module system_icon_destructive__hint_button_right_bottom {
+            const exclude as Boolean = true;
+        } // system_icon_destructive__hint_button_right_bottom
+
+        module system_color_light__background {
+            const color as Number = 0xFFFFFF;
+            const background as Number = 0xFFFFFF;
+        } // system_color_light__background
+
+        module system_icon_destructive__hint_button_right_top {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_destructive__hint_button_right_top.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_destructive__hint_button_right_top
+
+        module confirmation_loc__hint_confirm {
+            const x as Number = 113;
+            const y as Number = 1;
+        } // confirmation_loc__hint_confirm
+
+        module activity_color_dark__text {
+            const color as Number = 0x000000;
+            const background = Graphics.COLOR_TRANSPARENT;
+        } // activity_color_dark__text
+
+        module confirmation_input__keep {
+            const button = WatchUi.KEY_DOWN;
+        } // confirmation_input__keep
+
+        module prompt_loc__body_with_title {
+            const x as Number = 5;
+            const y as Number = 77;
+        } // prompt_loc__body_with_title
+
+        module system_icon_dark__search {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__search.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_dark__search
+
+        module activity_color_light__text {
+            const color as Number = 0x000000;
+            const background = Graphics.COLOR_TRANSPARENT;
+        } // activity_color_light__text
+
+        module confirmation_icon__hint_keep {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_keep.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // confirmation_icon__hint_keep
+
+        module system_icon_dark__save {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__save.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_dark__save
+
+        module system_icon_destructive__hint_button_left_middle {
+            const exclude as Boolean = true;
+        } // system_icon_destructive__hint_button_left_middle
+
+        module system_icon_light__search {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__search.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_light__search
+
+        module system_icon_dark__hint_button_left_bottom {
+            const exclude as Boolean = true;
+        } // system_icon_dark__hint_button_left_bottom
+
+        module system_icon_positive__hint_button_left_top {
+            const exclude as Boolean = true;
+        } // system_icon_positive__hint_button_left_top
+
+        module system_loc__hint_button_right_bottom {
+            const exclude as Boolean = true;
+        } // system_loc__hint_button_right_bottom
+
+        module confirmation_icon_dark__hint_reject {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_reject.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // confirmation_icon_dark__hint_reject
+
+        module confirmation_color_dark__body {
+            const color as Number = 0xFFFFFF;
+            const background = Graphics.COLOR_TRANSPARENT;
+        } // confirmation_color_dark__body
+
+        module confirmation_icon_light__hint_confirm {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_completion.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // confirmation_icon_light__hint_confirm
+
+        module prompt_color_dark__title {
+            const color as Number = 0xFFFFFF;
+            const background = Graphics.COLOR_TRANSPARENT;
+        } // prompt_color_dark__title
+
+        module system_icon_destructive__cancel {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__cancel.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_destructive__cancel
+
+        module system_icon_light__hint_button_right_bottom {
+            const exclude as Boolean = true;
+        } // system_icon_light__hint_button_right_bottom
+
+        module prompt_loc__title {
+            const x as Number = 25;
+            const y as Number = 9;
+        } // prompt_loc__title
+
+        module confirmation_font_enhanced_readability__body {
+            const exclude as Boolean = true;
+        } // confirmation_font_enhanced_readability__body
+
+        module prompt_color_light__title {
+            const color as Number = 0x000000;
+            const background = Graphics.COLOR_TRANSPARENT;
+        } // prompt_color_light__title
+
+        module system_icon_dark__hint_button_right_top {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__hint_button_right_top.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_dark__hint_button_right_top
+
+        module system_icon_dark__hint_button_left_middle {
+            const exclude as Boolean = true;
+        } // system_icon_dark__hint_button_left_middle
+
+        module confirmation_icon_dark__hint_keep {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_keep.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // confirmation_icon_dark__hint_keep
+
+        module system_icon_light__cancel {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__cancel.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_light__cancel
+
+        module confirmation_icon_light__hint_reject {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_reject.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // confirmation_icon_light__hint_reject
+
+        module system_icon_light__about {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__about.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_light__about
+
+        module system_size__toast_icon {
+            const width as Number = 44;
+            const scaleRelativeTo as String = "screen";
+        } // system_size__toast_icon
+
+        module system_icon_dark__hint_button_right_middle {
+            const exclude as Boolean = true;
+        } // system_icon_dark__hint_button_right_middle
+
+        module confirmation_icon__hint_reject {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_reject.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // confirmation_icon__hint_reject
+
+        module system_icon_light__hint_action_menu {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__hint_button_right_top.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_light__hint_action_menu
+
+        module system_icon_light__hint_button_right_middle {
+            const exclude as Boolean = true;
+        } // system_icon_light__hint_button_right_middle
+
+        module system_icon_destructive__hint_button_right_middle {
+            const exclude as Boolean = true;
+        } // system_icon_destructive__hint_button_right_middle
+
+        module confirmation_loc__hint_reject {
+            const x as Number = 0;
+            const y as Number = 138;
+        } // confirmation_loc__hint_reject
+
+        module confirmation_icon_dark__hint_delete {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_delete.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // confirmation_icon_dark__hint_delete
+
+        module activity_color_dark__background {
+            const color as Number = 0xFFFFFF;
+            const background as Number = 0xFFFFFF;
+        } // activity_color_dark__background
+
+        module system_icon_light__hint_button_left_bottom {
+            const exclude as Boolean = true;
+        } // system_icon_light__hint_button_left_bottom
+
+        module system_icon_positive__hint_button_left_middle {
+            const exclude as Boolean = true;
+        } // system_icon_positive__hint_button_left_middle
+
+        module system_size__menu_icon {
+            const scaleX as Number = 38;
+            const scaleY as Number = 38;
+            const scaleRelativeTo as String = "screen";
+        } // system_size__menu_icon
+
+        module system_icon_destructive__warning {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__warning.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_destructive__warning
+
+        module system_loc__hint_button_right_middle {
+            const exclude as Boolean = true;
+        } // system_loc__hint_button_right_middle
+
+        module system_icon_dark__cancel {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__cancel.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_dark__cancel
+
+        module prompt_size__body_with_title {
+            const width as Number = 166;
+            const height as Number = 99;
+        } // prompt_size__body_with_title
+
+        module system_loc__hint_button_right_top {
+            const x as Number = 166;
+            const y as Number = 31;
+            const horizontalJustification as String = "center";
+            const verticalJustification as String = "center";
+        } // system_loc__hint_button_right_top
+
+        module system_color_light__text {
+            const color as Number = 0x000000;
+            const background = Graphics.COLOR_TRANSPARENT;
+        } // system_color_light__text
+
+        module system_icon_light__check {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__check.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_light__check
+
+        module confirmation_input__reject {
+            const button = WatchUi.KEY_DOWN;
+        } // confirmation_input__reject
+
+        module system_icon_light__revert {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__revert.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_light__revert
+
+        module system_size__subwindow {
+            const width as Number = 62;
+            const height as Number = 62;
+        } // system_size__subwindow
+
+        module system_icon_positive__hint_button_left_bottom {
+            const exclude as Boolean = true;
+        } // system_icon_positive__hint_button_left_bottom
+
+        module system_icon_dark__check {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__check.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_dark__check
+
+        module confirmation_loc__hint_keep {
+            const x as Number = 0;
+            const y as Number = 138;
+        } // confirmation_loc__hint_keep
+
+        module confirmation_loc__hint_delete {
+            const verticallJustification as String = "center";
+            const x as Number = 146;
+            const y as Number = 15;
+            const horizontalJustification as String = "center";
+        } // confirmation_loc__hint_delete
+
+        module system_icon_positive__hint_action_menu {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_positive__hint_button_right_top.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_positive__hint_action_menu
+
+        module system_icon_positive__hint_button_right_middle {
+            const exclude as Boolean = true;
+        } // system_icon_positive__hint_button_right_middle
+
+        module system_icon_light__hint_button_left_middle {
+            const exclude as Boolean = true;
+        } // system_icon_light__hint_button_left_middle
+
+        module system_icon_dark__hint_button_right_bottom {
+            const exclude as Boolean = true;
+        } // system_icon_dark__hint_button_right_bottom
+
+        module system_icon_positive__hint_button_right_bottom {
+            const exclude as Boolean = true;
+        } // system_icon_positive__hint_button_right_bottom
+
+        module system_icon_dark__revert {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__revert.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_dark__revert
+
+        module confirmation_icon_light__hint_delete {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_delete.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // confirmation_icon_light__hint_delete
+
+        module system_icon_dark__question {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__question.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_dark__question
+
+        module system_icon_light__discard {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__discard.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_light__discard
+
+        module device_info {
+            const screenWidth as Number = 176;
+            const screenShape = Toybox.System.SCREEN_SHAPE_SEMI_OCTAGON;
+            const hasNightMode as Boolean = false;
+            const hasGpu as Boolean = false;
+            const screenHeight as Number = 176;
+            const hasTouchScreen as Boolean = false;
+            const hasEnhancedReadabilityMode as Boolean = false;
+        } // device_info
+
+        module confirmation_icon_dark__hint_confirm {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_completion.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // confirmation_icon_dark__hint_confirm
+
+        module prompt_font__body_no_title {
+            const justification = Graphics.TEXT_JUSTIFY_CENTER;
+            const font = Graphics.FONT_TINY;
+        } // prompt_font__body_no_title
+
+        module prompt_size__title_icon {
+            const scaleX as Number = 38;
+            const scaleY as Number = 38;
+            const scaleRelativeTo as String = "screen";
+        } // prompt_size__title_icon
+
+        module system_icon_dark__warning {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__warning.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_dark__warning
+
+        module prompt_loc__title_icon {
+            const x as Number = 145;
+            const y as Number = 31;
+            const horizontalJustification as String = "center";
+            const verticalJustification as String = "center";
+        } // prompt_loc__title_icon
+
+        module prompt_font_enhanced_readability__title {
+            const exclude as Boolean = true;
+        } // prompt_font_enhanced_readability__title
+
+        module prompt_color_dark__body {
+            const color as Number = 0xFFFFFF;
+            const background = Graphics.COLOR_TRANSPARENT;
+        } // prompt_color_dark__body
+
+        module confirmation_icon__hint_delete {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/confirmation_icon__hint_delete.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // confirmation_icon__hint_delete
+
+        module system_icon_light__hint_button_right_top {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_light__hint_button_right_top.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_light__hint_button_right_top
+
+        module confirmation_size__body {
+            const width as Number = 173;
+            const height as Number = 63;
+        } // confirmation_size__body
+
+        module system_icon_positive__check {
+            const filename as String = "/Users/daniel-morohoschi/Library/Application Support/Garmin/ConnectIQ/Devices/instinct3solar45mm/system_icon_dark__check.svg";
+            const disableTransparency as Boolean = true;
+            const dithering as String = "none";
+            const automaticPalette as Boolean = true;
+        } // system_icon_positive__check
+    } // Styles
+} // Rez

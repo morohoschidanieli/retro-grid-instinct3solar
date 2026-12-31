@@ -1,0 +1,1544 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<debugInfo>
+    <manifest filename="/Users/daniel-morohoschi/Developer/RetroGrid/manifest.xml"/>
+    <pcToLineNum>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridApp.mc" id="1" lineNum="5" parent="globals/RetroGridApp" pc="268435460" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="2" lineNum="97" parent="globals/SettingsMainDelegate" pc="268435472" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="3" lineNum="523" parent="globals/RetroGridDelegate" pc="268435484" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/bin/gen/006-B4585-00/source/Rez.mcgen" id="4" lineNum="7" parent="globals/Rez" pc="268435496" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="5" lineNum="7" parent="globals/RetroGridView" pc="268435516" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="6" lineNum="118" parent="globals/SettingsOptionDelegate" pc="268435528" symbol="&lt;init&gt;"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridApp.mc" id="7" lineNum="18" parent="globals/RetroGridApp" pc="268435540" symbol="getSettingsView"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridApp.mc" id="7" lineNum="19" parent="globals/RetroGridApp" pc="268435542" symbol="getSettingsView"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridApp.mc" id="8" lineNum="23" parent="globals/RetroGridApp" pc="268435581" symbol="onSettingsChanged"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridApp.mc" id="8" lineNum="24" parent="globals/RetroGridApp" pc="268435583" symbol="onSettingsChanged"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridApp.mc" id="9" lineNum="12" parent="globals/RetroGridApp" pc="268435591" symbol="getInitialView"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridApp.mc" id="9" lineNum="13" parent="globals/RetroGridApp" pc="268435593" symbol="getInitialView"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridApp.mc" id="9" lineNum="14" parent="globals/RetroGridApp" pc="268435618" symbol="getInitialView"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridApp.mc" id="10" lineNum="27" parent="globals/RetroGridApp" pc="268435657" symbol="refresh"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridApp.mc" id="10" lineNum="28" parent="globals/RetroGridApp" pc="268435659" symbol="refresh"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridApp.mc" id="10" lineNum="29" parent="globals/RetroGridApp" pc="268435668" symbol="refresh"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridApp.mc" id="10" lineNum="31" parent="globals/RetroGridApp" pc="268435683" symbol="refresh"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridApp.mc" id="11" lineNum="8" parent="globals/RetroGridApp" pc="268435695" symbol="initialize"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridApp.mc" id="11" lineNum="9" parent="globals/RetroGridApp" pc="268435697" symbol="initialize"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="12" lineNum="233" parent="globals/Fields" pc="268435710" symbol="altitude"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="12" lineNum="234" parent="globals/Fields" pc="268435721" symbol="altitude"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="12" lineNum="235" parent="globals/Fields" pc="268435724" symbol="altitude"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="12" lineNum="236" parent="globals/Fields" pc="268435736" symbol="altitude"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="12" lineNum="237" parent="globals/Fields" pc="268435742" symbol="altitude"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="12" lineNum="239" parent="globals/Fields" pc="268435754" symbol="altitude"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="12" lineNum="241" parent="globals/Fields" pc="268435790" symbol="altitude"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="12" lineNum="243" parent="globals/Fields" pc="268435828" symbol="altitude"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="12" lineNum="244" parent="globals/Fields" pc="268435848" symbol="altitude"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="12" lineNum="245" parent="globals/Fields" pc="268435859" symbol="altitude"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="12" lineNum="247" parent="globals/Fields" pc="268435872" symbol="altitude"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="13" lineNum="219" parent="globals/Fields" pc="268435914" symbol="bodyBattery"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="13" lineNum="220" parent="globals/Fields" pc="268435924" symbol="bodyBattery"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="13" lineNum="221" parent="globals/Fields" pc="268435954" symbol="bodyBattery"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="13" lineNum="223" parent="globals/Fields" pc="268435991" symbol="bodyBattery"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="14" lineNum="160" parent="globals/Fields" pc="268435993" symbol="activity"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="14" lineNum="161" parent="globals/Fields" pc="268436004" symbol="activity"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="14" lineNum="162" parent="globals/Fields" pc="268436016" symbol="activity"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="14" lineNum="163" parent="globals/Fields" pc="268436024" symbol="activity"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="14" lineNum="164" parent="globals/Fields" pc="268436095" symbol="activity"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="14" lineNum="165" parent="globals/Fields" pc="268436103" symbol="activity"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="14" lineNum="166" parent="globals/Fields" pc="268436106" symbol="activity"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="14" lineNum="167" parent="globals/Fields" pc="268436137" symbol="activity"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="14" lineNum="169" parent="globals/Fields" pc="268436158" symbol="activity"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="14" lineNum="171" parent="globals/Fields" pc="268436243" symbol="activity"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="14" lineNum="172" parent="globals/Fields" pc="268436251" symbol="activity"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="14" lineNum="173" parent="globals/Fields" pc="268436271" symbol="activity"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="14" lineNum="174" parent="globals/Fields" pc="268436312" symbol="activity"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="14" lineNum="175" parent="globals/Fields" pc="268436376" symbol="activity"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="14" lineNum="176" parent="globals/Fields" pc="268436384" symbol="activity"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="14" lineNum="177" parent="globals/Fields" pc="268436412" symbol="activity"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="14" lineNum="178" parent="globals/Fields" pc="268436420" symbol="activity"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="14" lineNum="181" parent="globals/Fields" pc="268436491" symbol="activity"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="14" lineNum="182" parent="globals/Fields" pc="268436499" symbol="activity"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="14" lineNum="183" parent="globals/Fields" pc="268436518" symbol="activity"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="15" lineNum="283" parent="globals/Fields" pc="268436578" symbol="weatherIcon"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="15" lineNum="284" parent="globals/Fields" pc="268436589" symbol="weatherIcon"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="15" lineNum="288" parent="globals/Fields" pc="268436596" symbol="weatherIcon"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="15" lineNum="289" parent="globals/Fields" pc="268436622" symbol="weatherIcon"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="15" lineNum="291" parent="globals/Fields" pc="268436631" symbol="weatherIcon"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="16" lineNum="295" parent="globals/Fields" pc="268436637" symbol="sun"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="16" lineNum="296" parent="globals/Fields" pc="268436648" symbol="sun"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="16" lineNum="297" parent="globals/Fields" pc="268436660" symbol="sun"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="16" lineNum="298" parent="globals/Fields" pc="268436679" symbol="sun"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="16" lineNum="299" parent="globals/Fields" pc="268436685" symbol="sun"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="16" lineNum="301" parent="globals/Fields" pc="268436716" symbol="sun"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="16" lineNum="302" parent="globals/Fields" pc="268436728" symbol="sun"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="16" lineNum="303" parent="globals/Fields" pc="268436746" symbol="sun"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="16" lineNum="304" parent="globals/Fields" pc="268436764" symbol="sun"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="16" lineNum="305" parent="globals/Fields" pc="268436767" symbol="sun"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="16" lineNum="306" parent="globals/Fields" pc="268436771" symbol="sun"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="16" lineNum="307" parent="globals/Fields" pc="268436796" symbol="sun"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="16" lineNum="308" parent="globals/Fields" pc="268436821" symbol="sun"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="16" lineNum="309" parent="globals/Fields" pc="268436825" symbol="sun"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="16" lineNum="311" parent="globals/Fields" pc="268436831" symbol="sun"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="16" lineNum="314" parent="globals/Fields" pc="268436885" symbol="sun"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="16" lineNum="315" parent="globals/Fields" pc="268436891" symbol="sun"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="16" lineNum="317" parent="globals/Fields" pc="268436922" symbol="sun"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="16" lineNum="318" parent="globals/Fields" pc="268436939" symbol="sun"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="16" lineNum="319" parent="globals/Fields" pc="268436985" symbol="sun"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="17" lineNum="263" parent="globals/Fields" pc="268437045" symbol="degrees"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="17" lineNum="264" parent="globals/Fields" pc="268437055" symbol="degrees"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="18" lineNum="23" parent="globals/Fields" pc="268437086" symbol="get"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="18" lineNum="25" parent="globals/Fields" pc="268437097" symbol="get"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="18" lineNum="26" parent="globals/Fields" pc="268437119" symbol="get"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="18" lineNum="27" parent="globals/Fields" pc="268437123" symbol="get"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="19" lineNum="134" parent="globals/Fields" pc="268437146" symbol="isLeap"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="19" lineNum="135" parent="globals/Fields" pc="268437156" symbol="isLeap"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="20" lineNum="250" parent="globals/Fields" pc="268437191" symbol="temperature"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="20" lineNum="251" parent="globals/Fields" pc="268437202" symbol="temperature"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="20" lineNum="252" parent="globals/Fields" pc="268437214" symbol="temperature"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="21" lineNum="268" parent="globals/Fields" pc="268437250" symbol="weather"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="21" lineNum="269" parent="globals/Fields" pc="268437261" symbol="weather"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="21" lineNum="270" parent="globals/Fields" pc="268437273" symbol="weather"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="21" lineNum="271" parent="globals/Fields" pc="268437280" symbol="weather"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="21" lineNum="272" parent="globals/Fields" pc="268437308" symbol="weather"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="21" lineNum="274" parent="globals/Fields" pc="268437350" symbol="weather"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="21" lineNum="275" parent="globals/Fields" pc="268437358" symbol="weather"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="21" lineNum="276" parent="globals/Fields" pc="268437389" symbol="weather"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="21" lineNum="278" parent="globals/Fields" pc="268437442" symbol="weather"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="22" lineNum="87" parent="globals/Fields" pc="268437475" symbol="text"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="22" lineNum="88" parent="globals/Fields" pc="268437485" symbol="text"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="23" lineNum="188" parent="globals/Fields" pc="268437514" symbol="power"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="23" lineNum="189" parent="globals/Fields" pc="268437525" symbol="power"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="23" lineNum="190" parent="globals/Fields" pc="268437537" symbol="power"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="23" lineNum="191" parent="globals/Fields" pc="268437540" symbol="power"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="23" lineNum="192" parent="globals/Fields" pc="268437551" symbol="power"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="23" lineNum="194" parent="globals/Fields" pc="268437563" symbol="power"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="23" lineNum="195" parent="globals/Fields" pc="268437608" symbol="power"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="23" lineNum="196" parent="globals/Fields" pc="268437616" symbol="power"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="23" lineNum="197" parent="globals/Fields" pc="268437670" symbol="power"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="23" lineNum="198" parent="globals/Fields" pc="268437678" symbol="power"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="23" lineNum="201" parent="globals/Fields" pc="268437746" symbol="power"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="23" lineNum="202" parent="globals/Fields" pc="268437749" symbol="power"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="23" lineNum="203" parent="globals/Fields" pc="268437760" symbol="power"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="23" lineNum="205" parent="globals/Fields" pc="268437772" symbol="power"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="23" lineNum="206" parent="globals/Fields" pc="268437785" symbol="power"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="23" lineNum="208" parent="globals/Fields" pc="268437791" symbol="power"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="24" lineNum="323" parent="globals/Fields" pc="268437853" symbol="moonPhase"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="24" lineNum="324" parent="globals/Fields" pc="268437864" symbol="moonPhase"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="24" lineNum="325" parent="globals/Fields" pc="268437888" symbol="moonPhase"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="25" lineNum="101" parent="globals/Fields" pc="268437902" symbol="calendar"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="25" lineNum="102" parent="globals/Fields" pc="268437913" symbol="calendar"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="25" lineNum="103" parent="globals/Fields" pc="268437938" symbol="calendar"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="25" lineNum="104" parent="globals/Fields" pc="268437968" symbol="calendar"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="25" lineNum="105" parent="globals/Fields" pc="268437998" symbol="calendar"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="25" lineNum="106" parent="globals/Fields" pc="268438006" symbol="calendar"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="25" lineNum="107" parent="globals/Fields" pc="268438042" symbol="calendar"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="25" lineNum="108" parent="globals/Fields" pc="268438050" symbol="calendar"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="25" lineNum="109" parent="globals/Fields" pc="268438089" symbol="calendar"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="25" lineNum="110" parent="globals/Fields" pc="268438097" symbol="calendar"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="25" lineNum="112" parent="globals/Fields" pc="268438136" symbol="calendar"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="26" lineNum="226" parent="globals/Fields" pc="268438183" symbol="stress"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="26" lineNum="227" parent="globals/Fields" pc="268438193" symbol="stress"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="26" lineNum="228" parent="globals/Fields" pc="268438223" symbol="stress"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="26" lineNum="230" parent="globals/Fields" pc="268438260" symbol="stress"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="27" lineNum="256" parent="globals/Fields" pc="268438262" symbol="temp"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="27" lineNum="257" parent="globals/Fields" pc="268438272" symbol="temp"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="27" lineNum="258" parent="globals/Fields" pc="268438299" symbol="temp"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="27" lineNum="260" parent="globals/Fields" pc="268438315" symbol="temp"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="31" parent="globals/Fields" pc="268438326" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="32" parent="globals/Fields" pc="268438337" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="33" parent="globals/Fields" pc="268438344" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="35" parent="globals/Fields" pc="268438353" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="36" parent="globals/Fields" pc="268438361" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="38" parent="globals/Fields" pc="268438377" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="39" parent="globals/Fields" pc="268438385" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="41" parent="globals/Fields" pc="268438433" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="42" parent="globals/Fields" pc="268438441" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="44" parent="globals/Fields" pc="268438457" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="45" parent="globals/Fields" pc="268438465" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="47" parent="globals/Fields" pc="268438481" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="48" parent="globals/Fields" pc="268438489" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="51" parent="globals/Fields" pc="268438546" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="52" parent="globals/Fields" pc="268438554" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="55" parent="globals/Fields" pc="268438611" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="56" parent="globals/Fields" pc="268438619" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="58" parent="globals/Fields" pc="268438629" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="59" parent="globals/Fields" pc="268438637" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="61" parent="globals/Fields" pc="268438647" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="62" parent="globals/Fields" pc="268438655" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="64" parent="globals/Fields" pc="268438669" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="65" parent="globals/Fields" pc="268438677" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="66" parent="globals/Fields" pc="268438685" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="68" parent="globals/Fields" pc="268438730" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="69" parent="globals/Fields" pc="268438738" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="70" parent="globals/Fields" pc="268438746" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="73" parent="globals/Fields" pc="268438817" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="74" parent="globals/Fields" pc="268438825" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="75" parent="globals/Fields" pc="268438833" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="77" parent="globals/Fields" pc="268438862" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="78" parent="globals/Fields" pc="268438878" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="80" parent="globals/Fields" pc="268438935" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="81" parent="globals/Fields" pc="268438943" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="83" parent="globals/Fields" pc="268438957" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="28" lineNum="84" parent="globals/Fields" pc="268438974" symbol="read"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="29" lineNum="138" parent="globals/Fields" pc="268439003" symbol="weeksIn"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="29" lineNum="139" parent="globals/Fields" pc="268439014" symbol="weeksIn"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="29" lineNum="140" parent="globals/Fields" pc="268439040" symbol="weeksIn"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="29" lineNum="141" parent="globals/Fields" pc="268439047" symbol="weeksIn"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="29" lineNum="142" parent="globals/Fields" pc="268439073" symbol="weeksIn"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="30" lineNum="214" parent="globals/Fields" pc="268439097" symbol="last"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="30" lineNum="215" parent="globals/Fields" pc="268439108" symbol="last"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="30" lineNum="216" parent="globals/Fields" pc="268439128" symbol="last"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="31" lineNum="116" parent="globals/Fields" pc="268439146" symbol="weekNumber"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="31" lineNum="117" parent="globals/Fields" pc="268439157" symbol="weekNumber"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="31" lineNum="118" parent="globals/Fields" pc="268439164" symbol="weekNumber"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="31" lineNum="119" parent="globals/Fields" pc="268439172" symbol="weekNumber"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="31" lineNum="120" parent="globals/Fields" pc="268439193" symbol="weekNumber"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="31" lineNum="121" parent="globals/Fields" pc="268439218" symbol="weekNumber"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="31" lineNum="123" parent="globals/Fields" pc="268439228" symbol="weekNumber"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="31" lineNum="124" parent="globals/Fields" pc="268439245" symbol="weekNumber"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="31" lineNum="125" parent="globals/Fields" pc="268439258" symbol="weekNumber"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="31" lineNum="126" parent="globals/Fields" pc="268439266" symbol="weekNumber"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="31" lineNum="128" parent="globals/Fields" pc="268439283" symbol="weekNumber"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="31" lineNum="129" parent="globals/Fields" pc="268439299" symbol="weekNumber"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="31" lineNum="131" parent="globals/Fields" pc="268439305" symbol="weekNumber"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="32" lineNum="147" parent="globals/Fields" pc="268439308" symbol="heartRate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="32" lineNum="148" parent="globals/Fields" pc="268439319" symbol="heartRate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="32" lineNum="149" parent="globals/Fields" pc="268439331" symbol="heartRate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="32" lineNum="150" parent="globals/Fields" pc="268439348" symbol="heartRate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="32" lineNum="152" parent="globals/Fields" pc="268439359" symbol="heartRate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="32" lineNum="153" parent="globals/Fields" pc="268439376" symbol="heartRate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="32" lineNum="154" parent="globals/Fields" pc="268439396" symbol="heartRate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="32" lineNum="155" parent="globals/Fields" pc="268439416" symbol="heartRate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="32" lineNum="157" parent="globals/Fields" pc="268439427" symbol="heartRate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="33" lineNum="91" parent="globals/Fields" pc="268439429" symbol="ratio"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="33" lineNum="92" parent="globals/Fields" pc="268439440" symbol="ratio"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="33" lineNum="93" parent="globals/Fields" pc="268439459" symbol="ratio"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="33" lineNum="95" parent="globals/Fields" pc="268439464" symbol="ratio"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Fields.mc" id="33" lineNum="96" parent="globals/Fields" pc="268439476" symbol="ratio"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="34" lineNum="113" parent="globals/SettingsMainDelegate" pc="268439495" symbol="onBack"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="34" lineNum="114" parent="globals/SettingsMainDelegate" pc="268439497" symbol="onBack"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="35" lineNum="98" parent="globals/SettingsMainDelegate" pc="268439513" symbol="initialize"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="35" lineNum="99" parent="globals/SettingsMainDelegate" pc="268439515" symbol="initialize"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="36" lineNum="102" parent="globals/SettingsMainDelegate" pc="268439528" symbol="onSelect"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="36" lineNum="103" parent="globals/SettingsMainDelegate" pc="268439531" symbol="onSelect"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="36" lineNum="104" parent="globals/SettingsMainDelegate" pc="268439551" symbol="onSelect"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="36" lineNum="105" parent="globals/SettingsMainDelegate" pc="268439570" symbol="onSelect"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="36" lineNum="106" parent="globals/SettingsMainDelegate" pc="268439589" symbol="onSelect"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="36" lineNum="107" parent="globals/SettingsMainDelegate" pc="268439637" symbol="onSelect"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="36" lineNum="108" parent="globals/SettingsMainDelegate" pc="268439653" symbol="onSelect"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="36" lineNum="110" parent="globals/SettingsMainDelegate" pc="268439716" symbol="onSelect"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="37" lineNum="526" parent="globals/RetroGridDelegate" pc="268439756" symbol="initialize"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="37" lineNum="527" parent="globals/RetroGridDelegate" pc="268439758" symbol="initialize"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="37" lineNum="528" parent="globals/RetroGridDelegate" pc="268439770" symbol="initialize"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="38" lineNum="532" parent="globals/RetroGridDelegate" pc="268439780" symbol="onPowerBudgetExceeded"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="38" lineNum="533" parent="globals/RetroGridDelegate" pc="268439782" symbol="onPowerBudgetExceeded"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="277" parent="globals/RetroGridView" pc="268439795" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="278" parent="globals/RetroGridView" pc="268439798" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="279" parent="globals/RetroGridView" pc="268439810" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="280" parent="globals/RetroGridView" pc="268439848" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="281" parent="globals/RetroGridView" pc="268439856" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="282" parent="globals/RetroGridView" pc="268439862" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="283" parent="globals/RetroGridView" pc="268439869" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="284" parent="globals/RetroGridView" pc="268439876" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="287" parent="globals/RetroGridView" pc="268439886" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="289" parent="globals/RetroGridView" pc="268439947" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="291" parent="globals/RetroGridView" pc="268439963" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="292" parent="globals/RetroGridView" pc="268439977" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="293" parent="globals/RetroGridView" pc="268439991" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="294" parent="globals/RetroGridView" pc="268440005" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="295" parent="globals/RetroGridView" pc="268440009" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="296" parent="globals/RetroGridView" pc="268440013" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="298" parent="globals/RetroGridView" pc="268440026" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="299" parent="globals/RetroGridView" pc="268440033" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="300" parent="globals/RetroGridView" pc="268440077" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="301" parent="globals/RetroGridView" pc="268440087" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="302" parent="globals/RetroGridView" pc="268440113" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="303" parent="globals/RetroGridView" pc="268440123" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="304" parent="globals/RetroGridView" pc="268440144" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="305" parent="globals/RetroGridView" pc="268440165" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="306" parent="globals/RetroGridView" pc="268440175" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="307" parent="globals/RetroGridView" pc="268440205" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="308" parent="globals/RetroGridView" pc="268440215" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="310" parent="globals/RetroGridView" pc="268440245" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="311" parent="globals/RetroGridView" pc="268440251" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="313" parent="globals/RetroGridView" pc="268440300" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="314" parent="globals/RetroGridView" pc="268440308" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="315" parent="globals/RetroGridView" pc="268440327" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="39" lineNum="316" parent="globals/RetroGridView" pc="268440346" symbol="drawTime"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="40" lineNum="400" parent="globals/RetroGridView" pc="268440367" symbol="dotSize"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="40" lineNum="401" parent="globals/RetroGridView" pc="268440370" symbol="dotSize"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="40" lineNum="402" parent="globals/RetroGridView" pc="268440377" symbol="dotSize"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="40" lineNum="403" parent="globals/RetroGridView" pc="268440385" symbol="dotSize"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="40" lineNum="405" parent="globals/RetroGridView" pc="268440395" symbol="dotSize"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="41" lineNum="262" parent="globals/RetroGridView" pc="268440411" symbol="fit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="41" lineNum="263" parent="globals/RetroGridView" pc="268440413" symbol="fit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="41" lineNum="264" parent="globals/RetroGridView" pc="268440432" symbol="fit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="41" lineNum="266" parent="globals/RetroGridView" pc="268440438" symbol="fit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="41" lineNum="267" parent="globals/RetroGridView" pc="268440471" symbol="fit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="41" lineNum="269" parent="globals/RetroGridView" pc="268440480" symbol="fit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="41" lineNum="270" parent="globals/RetroGridView" pc="268440513" symbol="fit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="41" lineNum="272" parent="globals/RetroGridView" pc="268440522" symbol="fit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="42" lineNum="382" parent="globals/RetroGridView" pc="268440528" symbol="segV"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="42" lineNum="383" parent="globals/RetroGridView" pc="268440531" symbol="segV"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="42" lineNum="384" parent="globals/RetroGridView" pc="268440538" symbol="segV"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="42" lineNum="385" parent="globals/RetroGridView" pc="268440545" symbol="segV"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="42" lineNum="386" parent="globals/RetroGridView" pc="268440552" symbol="segV"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="42" lineNum="387" parent="globals/RetroGridView" pc="268440581" symbol="segV"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="42" lineNum="389" parent="globals/RetroGridView" pc="268440585" symbol="segV"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="42" lineNum="390" parent="globals/RetroGridView" pc="268440596" symbol="segV"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="42" lineNum="391" parent="globals/RetroGridView" pc="268440615" symbol="segV"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="42" lineNum="392" parent="globals/RetroGridView" pc="268440641" symbol="segV"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="42" lineNum="393" parent="globals/RetroGridView" pc="268440667" symbol="segV"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="42" lineNum="394" parent="globals/RetroGridView" pc="268440675" symbol="segV"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="43" lineNum="413" parent="globals/RetroGridView" pc="268440719" symbol="ghostV"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="43" lineNum="414" parent="globals/RetroGridView" pc="268440722" symbol="ghostV"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="43" lineNum="415" parent="globals/RetroGridView" pc="268440732" symbol="ghostV"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="43" lineNum="416" parent="globals/RetroGridView" pc="268440745" symbol="ghostV"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="43" lineNum="417" parent="globals/RetroGridView" pc="268440755" symbol="ghostV"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="43" lineNum="418" parent="globals/RetroGridView" pc="268440778" symbol="ghostV"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="43" lineNum="419" parent="globals/RetroGridView" pc="268440801" symbol="ghostV"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="44" lineNum="206" parent="globals/RetroGridView" pc="268440852" symbol="drawBig"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="44" lineNum="207" parent="globals/RetroGridView" pc="268440855" symbol="drawBig"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="44" lineNum="208" parent="globals/RetroGridView" pc="268440876" symbol="drawBig"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="44" lineNum="209" parent="globals/RetroGridView" pc="268440892" symbol="drawBig"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="44" lineNum="211" parent="globals/RetroGridView" pc="268440896" symbol="drawBig"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="44" lineNum="212" parent="globals/RetroGridView" pc="268440934" symbol="drawBig"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="44" lineNum="213" parent="globals/RetroGridView" pc="268440968" symbol="drawBig"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="44" lineNum="214" parent="globals/RetroGridView" pc="268441010" symbol="drawBig"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="44" lineNum="215" parent="globals/RetroGridView" pc="268441064" symbol="drawBig"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="44" lineNum="216" parent="globals/RetroGridView" pc="268441069" symbol="drawBig"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="44" lineNum="217" parent="globals/RetroGridView" pc="268441093" symbol="drawBig"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="44" lineNum="218" parent="globals/RetroGridView" pc="268441098" symbol="drawBig"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="45" lineNum="492" parent="globals/RetroGridView" pc="268441128" symbol="drawRing"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="45" lineNum="493" parent="globals/RetroGridView" pc="268441131" symbol="drawRing"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="45" lineNum="494" parent="globals/RetroGridView" pc="268441150" symbol="drawRing"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="45" lineNum="495" parent="globals/RetroGridView" pc="268441161" symbol="drawRing"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="45" lineNum="496" parent="globals/RetroGridView" pc="268441174" symbol="drawRing"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="45" lineNum="497" parent="globals/RetroGridView" pc="268441199" symbol="drawRing"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="45" lineNum="499" parent="globals/RetroGridView" pc="268441234" symbol="drawRing"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="46" lineNum="257" parent="globals/RetroGridView" pc="268441247" symbol="labelFont"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="46" lineNum="258" parent="globals/RetroGridView" pc="268441249" symbol="labelFont"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="47" lineNum="74" parent="globals/RetroGridView" pc="268441295" symbol="onLayout"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="47" lineNum="75" parent="globals/RetroGridView" pc="268441297" symbol="onLayout"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="47" lineNum="76" parent="globals/RetroGridView" pc="268441335" symbol="onLayout"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="47" lineNum="77" parent="globals/RetroGridView" pc="268441373" symbol="onLayout"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="47" lineNum="78" parent="globals/RetroGridView" pc="268441411" symbol="onLayout"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="48" lineNum="251" parent="globals/RetroGridView" pc="268441450" symbol="drawText"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="48" lineNum="252" parent="globals/RetroGridView" pc="268441452" symbol="drawText"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="49" lineNum="408" parent="globals/RetroGridView" pc="268441473" symbol="ghostH"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="49" lineNum="409" parent="globals/RetroGridView" pc="268441476" symbol="ghostH"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="49" lineNum="410" parent="globals/RetroGridView" pc="268441489" symbol="ghostH"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="50" lineNum="239" parent="globals/RetroGridView" pc="268441519" symbol="drawBar"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="50" lineNum="240" parent="globals/RetroGridView" pc="268441522" symbol="drawBar"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="50" lineNum="241" parent="globals/RetroGridView" pc="268441529" symbol="drawBar"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="50" lineNum="242" parent="globals/RetroGridView" pc="268441548" symbol="drawBar"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="50" lineNum="243" parent="globals/RetroGridView" pc="268441559" symbol="drawBar"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="50" lineNum="244" parent="globals/RetroGridView" pc="268441567" symbol="drawBar"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="50" lineNum="246" parent="globals/RetroGridView" pc="268441597" symbol="drawBar"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="51" lineNum="53" parent="globals/RetroGridView" pc="268441635" symbol="loadSettings"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="51" lineNum="54" parent="globals/RetroGridView" pc="268441638" symbol="loadSettings"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="51" lineNum="55" parent="globals/RetroGridView" pc="268441715" symbol="loadSettings"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="51" lineNum="56" parent="globals/RetroGridView" pc="268441792" symbol="loadSettings"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="51" lineNum="57" parent="globals/RetroGridView" pc="268441817" symbol="loadSettings"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="51" lineNum="58" parent="globals/RetroGridView" pc="268441843" symbol="loadSettings"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="51" lineNum="59" parent="globals/RetroGridView" pc="268441869" symbol="loadSettings"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="51" lineNum="60" parent="globals/RetroGridView" pc="268441894" symbol="loadSettings"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="51" lineNum="61" parent="globals/RetroGridView" pc="268441919" symbol="loadSettings"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="51" lineNum="62" parent="globals/RetroGridView" pc="268441948" symbol="loadSettings"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="51" lineNum="63" parent="globals/RetroGridView" pc="268441971" symbol="loadSettings"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="51" lineNum="64" parent="globals/RetroGridView" pc="268441992" symbol="loadSettings"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="51" lineNum="65" parent="globals/RetroGridView" pc="268442013" symbol="loadSettings"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="51" lineNum="66" parent="globals/RetroGridView" pc="268442040" symbol="loadSettings"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="51" lineNum="67" parent="globals/RetroGridView" pc="268442066" symbol="loadSettings"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="51" lineNum="68" parent="globals/RetroGridView" pc="268442095" symbol="loadSettings"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="51" lineNum="69" parent="globals/RetroGridView" pc="268442124" symbol="loadSettings"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="51" lineNum="70" parent="globals/RetroGridView" pc="268442153" symbol="loadSettings"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="51" lineNum="71" parent="globals/RetroGridView" pc="268442180" symbol="loadSettings"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="52" lineNum="326" parent="globals/RetroGridView" pc="268442189" symbol="onPartialUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="52" lineNum="327" parent="globals/RetroGridView" pc="268442192" symbol="onPartialUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="52" lineNum="328" parent="globals/RetroGridView" pc="268442211" symbol="onPartialUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="52" lineNum="330" parent="globals/RetroGridView" pc="268442215" symbol="onPartialUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="52" lineNum="331" parent="globals/RetroGridView" pc="268442232" symbol="onPartialUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="52" lineNum="332" parent="globals/RetroGridView" pc="268442241" symbol="onPartialUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="52" lineNum="333" parent="globals/RetroGridView" pc="268442257" symbol="onPartialUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="52" lineNum="334" parent="globals/RetroGridView" pc="268442279" symbol="onPartialUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="52" lineNum="335" parent="globals/RetroGridView" pc="268442299" symbol="onPartialUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="52" lineNum="336" parent="globals/RetroGridView" pc="268442307" symbol="onPartialUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="52" lineNum="337" parent="globals/RetroGridView" pc="268442312" symbol="onPartialUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="52" lineNum="339" parent="globals/RetroGridView" pc="268442342" symbol="onPartialUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="52" lineNum="340" parent="globals/RetroGridView" pc="268442369" symbol="onPartialUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="53" lineNum="86" parent="globals/RetroGridView" pc="268442378" symbol="onEnterSleep"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="53" lineNum="87" parent="globals/RetroGridView" pc="268442380" symbol="onEnterSleep"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="53" lineNum="88" parent="globals/RetroGridView" pc="268442388" symbol="onEnterSleep"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="54" lineNum="91" parent="globals/RetroGridView" pc="268442400" symbol="stopPartial"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="54" lineNum="92" parent="globals/RetroGridView" pc="268442402" symbol="stopPartial"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="54" lineNum="93" parent="globals/RetroGridView" pc="268442410" symbol="stopPartial"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="55" lineNum="483" parent="globals/RetroGridView" pc="268442422" symbol="ringValue"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="55" lineNum="484" parent="globals/RetroGridView" pc="268442425" symbol="ringValue"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="55" lineNum="485" parent="globals/RetroGridView" pc="268442432" symbol="ringValue"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="55" lineNum="486" parent="globals/RetroGridView" pc="268442458" symbol="ringValue"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="55" lineNum="488" parent="globals/RetroGridView" pc="268442463" symbol="ringValue"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="56" lineNum="320" parent="globals/RetroGridView" pc="268442492" symbol="drawSeconds"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="56" lineNum="321" parent="globals/RetroGridView" pc="268442494" symbol="drawSeconds"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="56" lineNum="322" parent="globals/RetroGridView" pc="268442521" symbol="drawSeconds"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="57" lineNum="423" parent="globals/RetroGridView" pc="268442549" symbol="ghost"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="57" lineNum="424" parent="globals/RetroGridView" pc="268442552" symbol="ghost"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="57" lineNum="425" parent="globals/RetroGridView" pc="268442561" symbol="ghost"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="57" lineNum="427" parent="globals/RetroGridView" pc="268442565" symbol="ghost"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="57" lineNum="428" parent="globals/RetroGridView" pc="268442582" symbol="ghost"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="57" lineNum="429" parent="globals/RetroGridView" pc="268442589" symbol="ghost"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="57" lineNum="430" parent="globals/RetroGridView" pc="268442599" symbol="ghost"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="57" lineNum="431" parent="globals/RetroGridView" pc="268442615" symbol="ghost"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="57" lineNum="432" parent="globals/RetroGridView" pc="268442626" symbol="ghost"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="57" lineNum="433" parent="globals/RetroGridView" pc="268442636" symbol="ghost"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="58" lineNum="502" parent="globals/RetroGridView" pc="268442691" symbol="drawMoon"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="58" lineNum="503" parent="globals/RetroGridView" pc="268442694" symbol="drawMoon"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="58" lineNum="505" parent="globals/RetroGridView" pc="268442706" symbol="drawMoon"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="58" lineNum="506" parent="globals/RetroGridView" pc="268442736" symbol="drawMoon"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="58" lineNum="508" parent="globals/RetroGridView" pc="268442771" symbol="drawMoon"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="58" lineNum="509" parent="globals/RetroGridView" pc="268442793" symbol="drawMoon"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="58" lineNum="510" parent="globals/RetroGridView" pc="268442807" symbol="drawMoon"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="58" lineNum="511" parent="globals/RetroGridView" pc="268442832" symbol="drawMoon"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="58" lineNum="512" parent="globals/RetroGridView" pc="268442857" symbol="drawMoon"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="58" lineNum="513" parent="globals/RetroGridView" pc="268442882" symbol="drawMoon"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="58" lineNum="514" parent="globals/RetroGridView" pc="268442904" symbol="drawMoon"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="58" lineNum="515" parent="globals/RetroGridView" pc="268442926" symbol="drawMoon"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="58" lineNum="516" parent="globals/RetroGridView" pc="268442934" symbol="drawMoon"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="58" lineNum="519" parent="globals/RetroGridView" pc="268442977" symbol="drawMoon"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="59" lineNum="81" parent="globals/RetroGridView" pc="268442994" symbol="onExitSleep"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="59" lineNum="82" parent="globals/RetroGridView" pc="268442996" symbol="onExitSleep"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="59" lineNum="83" parent="globals/RetroGridView" pc="268443004" symbol="onExitSleep"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="439" parent="globals/RetroGridView" pc="268443016" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="440" parent="globals/RetroGridView" pc="268443019" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="441" parent="globals/RetroGridView" pc="268443023" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="442" parent="globals/RetroGridView" pc="268443026" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="443" parent="globals/RetroGridView" pc="268443030" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="444" parent="globals/RetroGridView" pc="268443045" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="445" parent="globals/RetroGridView" pc="268443057" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="446" parent="globals/RetroGridView" pc="268443063" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="447" parent="globals/RetroGridView" pc="268443072" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="448" parent="globals/RetroGridView" pc="268443081" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="451" parent="globals/RetroGridView" pc="268443096" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="452" parent="globals/RetroGridView" pc="268443119" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="453" parent="globals/RetroGridView" pc="268443142" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="454" parent="globals/RetroGridView" pc="268443152" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="456" parent="globals/RetroGridView" pc="268443162" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="457" parent="globals/RetroGridView" pc="268443180" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="458" parent="globals/RetroGridView" pc="268443194" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="460" parent="globals/RetroGridView" pc="268443202" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="461" parent="globals/RetroGridView" pc="268443210" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="462" parent="globals/RetroGridView" pc="268443220" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="464" parent="globals/RetroGridView" pc="268443258" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="465" parent="globals/RetroGridView" pc="268443269" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="466" parent="globals/RetroGridView" pc="268443304" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="467" parent="globals/RetroGridView" pc="268443314" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="468" parent="globals/RetroGridView" pc="268443338" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="469" parent="globals/RetroGridView" pc="268443365" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="470" parent="globals/RetroGridView" pc="268443392" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="471" parent="globals/RetroGridView" pc="268443420" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="472" parent="globals/RetroGridView" pc="268443448" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="473" parent="globals/RetroGridView" pc="268443456" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="474" parent="globals/RetroGridView" pc="268443476" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="476" parent="globals/RetroGridView" pc="268443480" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="477" parent="globals/RetroGridView" pc="268443514" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="479" parent="globals/RetroGridView" pc="268443562" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="60" lineNum="480" parent="globals/RetroGridView" pc="268443570" symbol="drawCircle"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="61" lineNum="222" parent="globals/RetroGridView" pc="268443591" symbol="drawCell"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="61" lineNum="223" parent="globals/RetroGridView" pc="268443594" symbol="drawCell"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="61" lineNum="224" parent="globals/RetroGridView" pc="268443615" symbol="drawCell"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="61" lineNum="225" parent="globals/RetroGridView" pc="268443631" symbol="drawCell"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="61" lineNum="227" parent="globals/RetroGridView" pc="268443635" symbol="drawCell"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="61" lineNum="228" parent="globals/RetroGridView" pc="268443673" symbol="drawCell"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="61" lineNum="229" parent="globals/RetroGridView" pc="268443707" symbol="drawCell"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="61" lineNum="230" parent="globals/RetroGridView" pc="268443750" symbol="drawCell"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="61" lineNum="231" parent="globals/RetroGridView" pc="268443804" symbol="drawCell"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="61" lineNum="232" parent="globals/RetroGridView" pc="268443809" symbol="drawCell"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="61" lineNum="233" parent="globals/RetroGridView" pc="268443833" symbol="drawCell"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="61" lineNum="234" parent="globals/RetroGridView" pc="268443838" symbol="drawCell"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="62" lineNum="179" parent="globals/RetroGridView" pc="268443868" symbol="drawRow"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="62" lineNum="180" parent="globals/RetroGridView" pc="268443871" symbol="drawRow"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="62" lineNum="181" parent="globals/RetroGridView" pc="268443892" symbol="drawRow"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="62" lineNum="182" parent="globals/RetroGridView" pc="268443908" symbol="drawRow"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="62" lineNum="184" parent="globals/RetroGridView" pc="268443912" symbol="drawRow"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="62" lineNum="185" parent="globals/RetroGridView" pc="268443920" symbol="drawRow"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="62" lineNum="187" parent="globals/RetroGridView" pc="268443952" symbol="drawRow"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="62" lineNum="188" parent="globals/RetroGridView" pc="268443976" symbol="drawRow"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="62" lineNum="190" parent="globals/RetroGridView" pc="268444002" symbol="drawRow"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="62" lineNum="192" parent="globals/RetroGridView" pc="268444032" symbol="drawRow"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="62" lineNum="193" parent="globals/RetroGridView" pc="268444053" symbol="drawRow"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="62" lineNum="195" parent="globals/RetroGridView" pc="268444076" symbol="drawRow"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="62" lineNum="197" parent="globals/RetroGridView" pc="268444109" symbol="drawRow"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="62" lineNum="198" parent="globals/RetroGridView" pc="268444135" symbol="drawRow"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="62" lineNum="199" parent="globals/RetroGridView" pc="268444159" symbol="drawRow"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="62" lineNum="200" parent="globals/RetroGridView" pc="268444170" symbol="drawRow"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="63" lineNum="114" parent="globals/RetroGridView" pc="268444203" symbol="drawTop"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="63" lineNum="115" parent="globals/RetroGridView" pc="268444206" symbol="drawTop"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="63" lineNum="116" parent="globals/RetroGridView" pc="268444236" symbol="drawTop"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="63" lineNum="117" parent="globals/RetroGridView" pc="268444243" symbol="drawTop"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="63" lineNum="118" parent="globals/RetroGridView" pc="268444250" symbol="drawTop"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="63" lineNum="119" parent="globals/RetroGridView" pc="268444261" symbol="drawTop"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="63" lineNum="120" parent="globals/RetroGridView" pc="268444288" symbol="drawTop"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="63" lineNum="121" parent="globals/RetroGridView" pc="268444295" symbol="drawTop"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="63" lineNum="122" parent="globals/RetroGridView" pc="268444302" symbol="drawTop"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="63" lineNum="123" parent="globals/RetroGridView" pc="268444314" symbol="drawTop"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="63" lineNum="125" parent="globals/RetroGridView" pc="268444320" symbol="drawTop"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="63" lineNum="127" parent="globals/RetroGridView" pc="268444350" symbol="drawTop"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="63" lineNum="128" parent="globals/RetroGridView" pc="268444366" symbol="drawTop"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="63" lineNum="129" parent="globals/RetroGridView" pc="268444394" symbol="drawTop"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="63" lineNum="132" parent="globals/RetroGridView" pc="268444404" symbol="drawTop"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="63" lineNum="133" parent="globals/RetroGridView" pc="268444447" symbol="drawTop"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="63" lineNum="134" parent="globals/RetroGridView" pc="268444462" symbol="drawTop"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="63" lineNum="135" parent="globals/RetroGridView" pc="268444472" symbol="drawTop"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="63" lineNum="136" parent="globals/RetroGridView" pc="268444484" symbol="drawTop"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="63" lineNum="137" parent="globals/RetroGridView" pc="268444491" symbol="drawTop"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="63" lineNum="139" parent="globals/RetroGridView" pc="268444522" symbol="drawTop"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="344" parent="globals/RetroGridView" pc="268444561" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="345" parent="globals/RetroGridView" pc="268444564" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="346" parent="globals/RetroGridView" pc="268444585" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="347" parent="globals/RetroGridView" pc="268444592" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="348" parent="globals/RetroGridView" pc="268444602" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="349" parent="globals/RetroGridView" pc="268444612" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="350" parent="globals/RetroGridView" pc="268444622" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="351" parent="globals/RetroGridView" pc="268444636" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="353" parent="globals/RetroGridView" pc="268444646" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="354" parent="globals/RetroGridView" pc="268444656" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="355" parent="globals/RetroGridView" pc="268444667" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="358" parent="globals/RetroGridView" pc="268444716" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="360" parent="globals/RetroGridView" pc="268444743" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="361" parent="globals/RetroGridView" pc="268444753" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="362" parent="globals/RetroGridView" pc="268444764" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="365" parent="globals/RetroGridView" pc="268444813" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="367" parent="globals/RetroGridView" pc="268444846" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="368" parent="globals/RetroGridView" pc="268444856" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="369" parent="globals/RetroGridView" pc="268444870" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="370" parent="globals/RetroGridView" pc="268444894" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="373" parent="globals/RetroGridView" pc="268444937" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="375" parent="globals/RetroGridView" pc="268444964" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="376" parent="globals/RetroGridView" pc="268444992" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="377" parent="globals/RetroGridView" pc="268445020" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="64" lineNum="378" parent="globals/RetroGridView" pc="268445048" symbol="drawDigit"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="65" lineNum="48" parent="globals/RetroGridView" pc="268445077" symbol="initialize"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="65" lineNum="49" parent="globals/RetroGridView" pc="268445079" symbol="initialize"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="65" lineNum="50" parent="globals/RetroGridView" pc="268445091" symbol="initialize"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="144" parent="globals/RetroGridView" pc="268445099" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="145" parent="globals/RetroGridView" pc="268445101" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="146" parent="globals/RetroGridView" pc="268445112" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="147" parent="globals/RetroGridView" pc="268445120" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="149" parent="globals/RetroGridView" pc="268445141" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="150" parent="globals/RetroGridView" pc="268445165" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="151" parent="globals/RetroGridView" pc="268445194" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="152" parent="globals/RetroGridView" pc="268445205" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="153" parent="globals/RetroGridView" pc="268445213" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="154" parent="globals/RetroGridView" pc="268445232" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="156" parent="globals/RetroGridView" pc="268445254" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="157" parent="globals/RetroGridView" pc="268445282" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="158" parent="globals/RetroGridView" pc="268445311" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="159" parent="globals/RetroGridView" pc="268445343" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="160" parent="globals/RetroGridView" pc="268445354" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="161" parent="globals/RetroGridView" pc="268445362" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="163" parent="globals/RetroGridView" pc="268445384" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="164" parent="globals/RetroGridView" pc="268445412" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="165" parent="globals/RetroGridView" pc="268445444" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="166" parent="globals/RetroGridView" pc="268445455" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="168" parent="globals/RetroGridView" pc="268445476" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="169" parent="globals/RetroGridView" pc="268445484" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="170" parent="globals/RetroGridView" pc="268445502" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="172" parent="globals/RetroGridView" pc="268445523" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="173" parent="globals/RetroGridView" pc="268445547" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="66" lineNum="174" parent="globals/RetroGridView" pc="268445572" symbol="drawBottom"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="67" lineNum="98" parent="globals/RetroGridView" pc="268445600" symbol="onUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="67" lineNum="99" parent="globals/RetroGridView" pc="268445602" symbol="onUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="67" lineNum="100" parent="globals/RetroGridView" pc="268445610" symbol="onUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="67" lineNum="101" parent="globals/RetroGridView" pc="268445630" symbol="onUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="67" lineNum="103" parent="globals/RetroGridView" pc="268445638" symbol="onUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="67" lineNum="104" parent="globals/RetroGridView" pc="268445646" symbol="onUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="67" lineNum="105" parent="globals/RetroGridView" pc="268445664" symbol="onUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="67" lineNum="108" parent="globals/RetroGridView" pc="268445685" symbol="onUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="67" lineNum="109" parent="globals/RetroGridView" pc="268445696" symbol="onUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="67" lineNum="110" parent="globals/RetroGridView" pc="268445707" symbol="onUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/RetroGridView.mc" id="67" lineNum="111" parent="globals/RetroGridView" pc="268445718" symbol="onUpdate"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="68" lineNum="20" parent="globals/Settings" pc="268445730" symbol="all"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="68" lineNum="21" parent="globals/Settings" pc="268445740" symbol="all"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="69" lineNum="9" parent="globals/Settings" pc="268446353" symbol="get"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="69" lineNum="10" parent="globals/Settings" pc="268446364" symbol="get"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="69" lineNum="12" parent="globals/Settings" pc="268446367" symbol="get"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="69" lineNum="13" parent="globals/Settings" pc="268446389" symbol="get"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="69" lineNum="14" parent="globals/Settings" pc="268446393" symbol="get"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="69" lineNum="16" parent="globals/Settings" pc="268446408" symbol="get"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="70" lineNum="44" parent="globals/Settings" pc="268446428" symbol="options"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="70" lineNum="45" parent="globals/Settings" pc="268446438" symbol="options"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="70" lineNum="46" parent="globals/Settings" pc="268446445" symbol="options"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="70" lineNum="55" parent="globals/Settings" pc="268447025" symbol="options"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="70" lineNum="56" parent="globals/Settings" pc="268447033" symbol="options"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="70" lineNum="58" parent="globals/Settings" pc="268447173" symbol="options"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="70" lineNum="59" parent="globals/Settings" pc="268447181" symbol="options"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="70" lineNum="60" parent="globals/Settings" pc="268447255" symbol="options"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="70" lineNum="61" parent="globals/Settings" pc="268447263" symbol="options"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="70" lineNum="62" parent="globals/Settings" pc="268447337" symbol="options"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="70" lineNum="63" parent="globals/Settings" pc="268447345" symbol="options"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="70" lineNum="64" parent="globals/Settings" pc="268447397" symbol="options"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="70" lineNum="65" parent="globals/Settings" pc="268447405" symbol="options"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="70" lineNum="66" parent="globals/Settings" pc="268447457" symbol="options"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="70" lineNum="67" parent="globals/Settings" pc="268447465" symbol="options"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="70" lineNum="68" parent="globals/Settings" pc="268447517" symbol="options"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="70" lineNum="69" parent="globals/Settings" pc="268447525" symbol="options"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="70" lineNum="70" parent="globals/Settings" pc="268447599" symbol="options"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="70" lineNum="71" parent="globals/Settings" pc="268447607" symbol="options"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="70" lineNum="74" parent="globals/Settings" pc="268447725" symbol="options"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="71" lineNum="77" parent="globals/Settings" pc="268447774" symbol="optionName"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="71" lineNum="78" parent="globals/Settings" pc="268447785" symbol="optionName"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="71" lineNum="79" parent="globals/Settings" pc="268447797" symbol="optionName"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="71" lineNum="80" parent="globals/Settings" pc="268447817" symbol="optionName"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="71" lineNum="82" parent="globals/Settings" pc="268447823" symbol="optionName"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="72" lineNum="85" parent="globals/Settings" pc="268447841" symbol="buildMain"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="72" lineNum="86" parent="globals/Settings" pc="268447852" symbol="buildMain"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="72" lineNum="87" parent="globals/Settings" pc="268447906" symbol="buildMain"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="72" lineNum="88" parent="globals/Settings" pc="268447914" symbol="buildMain"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="72" lineNum="89" parent="globals/Settings" pc="268447930" symbol="buildMain"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="72" lineNum="90" parent="globals/Settings" pc="268447937" symbol="buildMain"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="72" lineNum="93" parent="globals/Settings" pc="268448025" symbol="buildMain"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="73" lineNum="136" parent="globals/SettingsOptionDelegate" pc="268448028" symbol="onBack"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="73" lineNum="137" parent="globals/SettingsOptionDelegate" pc="268448030" symbol="onBack"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="74" lineNum="122" parent="globals/SettingsOptionDelegate" pc="268448046" symbol="initialize"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="74" lineNum="123" parent="globals/SettingsOptionDelegate" pc="268448048" symbol="initialize"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="74" lineNum="124" parent="globals/SettingsOptionDelegate" pc="268448060" symbol="initialize"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="74" lineNum="125" parent="globals/SettingsOptionDelegate" pc="268448069" symbol="initialize"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="75" lineNum="128" parent="globals/SettingsOptionDelegate" pc="268448079" symbol="onSelect"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="75" lineNum="129" parent="globals/SettingsOptionDelegate" pc="268448082" symbol="onSelect"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="75" lineNum="130" parent="globals/SettingsOptionDelegate" pc="268448091" symbol="onSelect"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="75" lineNum="131" parent="globals/SettingsOptionDelegate" pc="268448113" symbol="onSelect"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="75" lineNum="132" parent="globals/SettingsOptionDelegate" pc="268448149" symbol="onSelect"/>
+        <entry filename="/Users/daniel-morohoschi/Developer/RetroGrid/source/Settings.mc" id="75" lineNum="133" parent="globals/SettingsOptionDelegate" pc="268448166" symbol="onSelect"/>
+    </pcToLineNum>
+    <symbolTable>
+        <entry id="8388639" module="true" symbol="Graphics"/>
+        <entry field="true" id="8389346" method="true" symbol="text"/>
+        <entry id="76" method="true" symbol="ringValue"/>
+        <entry id="32" method="true" symbol="weatherIcon"/>
+        <entry id="8388632" method="true" symbol="&lt;init&gt;"/>
+        <entry field="true" id="102" symbol="CircleTheme"/>
+        <entry id="30" method="true" symbol="temp"/>
+        <entry id="19" symbol="MONTHS_RO"/>
+        <entry id="8389683" method="true" symbol="onSettingsChanged"/>
+        <entry id="8390098" method="true" symbol="onPowerBudgetExceeded"/>
+        <entry field="true" id="70" symbol="mSecShown"/>
+        <entry field="true" id="72" symbol="mSwapCircle"/>
+        <entry field="true" id="162" symbol="Zero"/>
+        <entry id="18" symbol="MONTHS_EN"/>
+        <entry field="true" id="100" symbol="Cell3"/>
+        <entry field="true" id="99" symbol="Cell2"/>
+        <entry field="true" id="98" symbol="Cell1"/>
+        <entry id="80" method="true" symbol="buildMain"/>
+        <entry id="45" method="true" symbol="drawSeconds"/>
+        <entry id="13" object="true" symbol="SettingsOptionDelegate"/>
+        <entry field="true" id="84" symbol="mSetting"/>
+        <entry field="true" id="8391500" symbol="solarIntensity"/>
+        <entry id="8391839" method="true" symbol="getBodyBatteryHistory"/>
+        <entry id="56" symbol="mCells"/>
+        <entry field="true" id="8388611" module="true" symbol="Toybox"/>
+        <entry id="8390436" symbol="focus"/>
+        <entry id="23" method="true" symbol="isLeap"/>
+        <entry id="33" method="true" symbol="weekNumber"/>
+        <entry id="21" method="true" symbol="bodyBattery"/>
+        <entry field="true" id="14" symbol="mView"/>
+        <entry field="true" id="8388962" method="true" symbol="temperature"/>
+        <entry id="42" method="true" symbol="drawMoon"/>
+        <entry id="46" method="true" symbol="drawTime"/>
+        <entry field="true" id="95" symbol="AppName"/>
+        <entry id="79" method="true" symbol="all"/>
+        <entry id="8388633" module="true" symbol="ActivityMonitor"/>
+        <entry field="true" id="8388963" method="true" symbol="altitude"/>
+        <entry id="38" method="true" symbol="drawBig"/>
+        <entry id="6" module="true" symbol="globals/Rez/Strings"/>
+        <entry id="8388772" module="true" object="true" symbol="Fonts"/>
+        <entry field="true" id="89" symbol="FontX"/>
+        <entry field="true" id="88" symbol="FontS"/>
+        <entry field="true" id="87" symbol="FontM"/>
+        <entry field="true" id="86" symbol="FontL"/>
+        <entry id="8388631" module="true" symbol="Activity"/>
+        <entry id="37" method="true" symbol="drawBar"/>
+        <entry id="8388648" module="true" symbol="WatchUi"/>
+        <entry id="8389081" method="true" symbol="onBack"/>
+        <entry id="8390097" method="true" symbol="onPartialUpdate"/>
+        <entry field="true" id="54" symbol="mAwake"/>
+        <entry id="35" symbol="SEGS"/>
+        <entry id="52" method="true" symbol="labelFont"/>
+        <entry id="40" method="true" symbol="drawCell"/>
+        <entry id="3" module="true" symbol="globals/Rez"/>
+        <entry field="true" id="149" symbol="Ring"/>
+        <entry field="true" id="63" symbol="mFontX"/>
+        <entry field="true" id="62" symbol="mFontS"/>
+        <entry field="true" id="61" symbol="mFontM"/>
+        <entry field="true" id="60" symbol="mFontL"/>
+        <entry id="78" method="true" symbol="stopPartial"/>
+        <entry id="8388789" method="true" symbol="get"/>
+        <entry id="8389124" method="true" symbol="onUpdate"/>
+        <entry field="true" id="157" symbol="Thick"/>
+        <entry id="8389178" method="true" symbol="drawCircle"/>
+        <entry id="8391489" module="true" symbol="Weather"/>
+        <entry field="true" id="75" symbol="mZero"/>
+        <entry id="29" method="true" symbol="sun"/>
+        <entry id="8388771" module="true" object="true" symbol="Drawables"/>
+        <entry id="2" module="true" symbol="globals/Fields"/>
+        <entry id="47" method="true" symbol="drawTop"/>
+        <entry field="true" id="83" symbol="mParent"/>
+        <entry field="true" id="67" symbol="mPartialOk"/>
+        <entry field="true" id="71" symbol="mSeconds"/>
+        <entry field="true" id="141" symbol="Lines"/>
+        <entry id="39" method="true" symbol="drawBottom"/>
+        <entry id="8389122" method="true" symbol="onLayout"/>
+        <entry field="true" id="73" symbol="mThick"/>
+        <entry id="8389376" method="true" symbol="onEnterSleep"/>
+        <entry id="26" method="true" symbol="ratio"/>
+        <entry field="true" id="58" symbol="mDetails"/>
+        <entry id="24" method="true" symbol="last"/>
+        <entry field="true" id="140" symbol="Layout"/>
+        <entry field="true" id="101" symbol="Circle"/>
+        <entry id="48" method="true" symbol="fit"/>
+        <entry field="true" id="153" symbol="Seconds"/>
+        <entry field="true" id="66" symbol="mLines"/>
+        <entry id="8389802" method="true" symbol="getElevationHistory"/>
+        <entry field="true" id="69" symbol="mRo"/>
+        <entry id="20" method="true" symbol="activity"/>
+        <entry id="41" method="true" symbol="drawDigit"/>
+        <entry field="true" id="134" symbol="Hours"/>
+        <entry id="9" object="true" symbol="RetroGridApp"/>
+        <entry field="true" id="8391854" symbol="batteryInDays"/>
+        <entry id="4" module="true" symbol="globals/Rez/Drawables"/>
+        <entry field="true" id="161" symbol="Yes"/>
+        <entry field="true" id="155" symbol="T1"/>
+        <entry field="true" id="154" symbol="T0"/>
+        <entry field="true" id="152" symbol="S2"/>
+        <entry field="true" id="151" symbol="S1"/>
+        <entry field="true" id="150" symbol="S0"/>
+        <entry field="true" id="148" symbol="R5"/>
+        <entry field="true" id="147" symbol="R4"/>
+        <entry field="true" id="146" symbol="R3"/>
+        <entry field="true" id="145" symbol="R2"/>
+        <entry field="true" id="144" symbol="R1"/>
+        <entry field="true" id="59" symbol="mFg"/>
+        <entry field="true" id="143" symbol="R0"/>
+        <entry field="true" id="142" symbol="No"/>
+        <entry field="true" id="68" symbol="mRing"/>
+        <entry field="true" id="65" symbol="mHours"/>
+        <entry field="true" id="55" symbol="mBg"/>
+        <entry id="8392335" module="true" object="true" symbol="Settings"/>
+        <entry field="true" id="139" symbol="L1"/>
+        <entry field="true" id="138" symbol="L0"/>
+        <entry field="true" id="137" symbol="K2"/>
+        <entry field="true" id="136" symbol="K1"/>
+        <entry field="true" id="135" symbol="K0"/>
+        <entry id="36" method="true" symbol="dotSize"/>
+        <entry id="8391802" method="true" symbol="getSubscreen"/>
+        <entry id="8389377" method="true" symbol="onExitSleep"/>
+        <entry id="8388644" module="true" symbol="System"/>
+        <entry id="11" object="true" symbol="RetroGridView"/>
+        <entry field="true" id="133" symbol="H2"/>
+        <entry field="true" id="132" symbol="H1"/>
+        <entry field="true" id="131" symbol="H0"/>
+        <entry id="8389619" method="true" symbol="onSelect"/>
+        <entry field="true" id="129" symbol="F9"/>
+        <entry field="true" id="128" symbol="F8"/>
+        <entry field="true" id="127" symbol="F7"/>
+        <entry field="true" id="126" symbol="F6"/>
+        <entry field="true" id="125" symbol="F5"/>
+        <entry field="true" id="124" symbol="F4"/>
+        <entry field="true" id="123" symbol="F3"/>
+        <entry field="true" id="116" symbol="F2"/>
+        <entry field="true" id="105" symbol="F1"/>
+        <entry id="34" method="true" symbol="weeksIn"/>
+        <entry field="true" id="104" symbol="F0"/>
+        <entry id="8388645" module="true" symbol="Time"/>
+        <entry id="8388769" module="true" object="true" symbol="Rez"/>
+        <entry field="true" id="97" symbol="C1"/>
+        <entry field="true" id="96" symbol="C0"/>
+        <entry field="true" id="94" symbol="A4"/>
+        <entry field="true" id="93" symbol="A3"/>
+        <entry field="true" id="92" symbol="A2"/>
+        <entry field="true" id="91" symbol="A1"/>
+        <entry field="true" id="90" symbol="A0"/>
+        <entry id="74" symbol="mTop"/>
+        <entry field="true" id="8389120" symbol="mLayout"/>
+        <entry field="true" id="8388640" module="true" symbol="Lang"/>
+        <entry field="true" id="57" symbol="mCircle"/>
+        <entry id="22" method="true" symbol="calendar"/>
+        <entry field="true" id="160" symbol="Top3"/>
+        <entry field="true" id="159" symbol="Top2"/>
+        <entry field="true" id="158" symbol="Top1"/>
+        <entry id="17" symbol="DAYS_RO"/>
+        <entry field="true" id="85" symbol="LauncherIcon"/>
+        <entry id="8388610" symbol="statics"/>
+        <entry id="7" module="true" symbol="globals/Settings"/>
+        <entry id="8391847" method="true" symbol="getStressHistory"/>
+        <entry id="44" method="true" symbol="drawRow"/>
+        <entry id="8389350" module="true" symbol="globals"/>
+        <entry field="true" id="130" symbol="Ghost"/>
+        <entry id="81" method="true" symbol="optionName"/>
+        <entry id="8388770" module="true" object="true" symbol="Strings"/>
+        <entry field="true" id="8388960" method="true" symbol="heartRate"/>
+        <entry field="true" id="103" symbol="Details"/>
+        <entry id="16" symbol="DAYS_EN"/>
+        <entry id="8388702" method="true" symbol="initialize"/>
+        <entry field="true" id="122" symbol="F25"/>
+        <entry field="true" id="121" symbol="F24"/>
+        <entry id="15" method="true" symbol="refresh"/>
+        <entry field="true" id="120" symbol="F23"/>
+        <entry field="true" id="119" symbol="F22"/>
+        <entry field="true" id="118" symbol="F21"/>
+        <entry field="true" id="117" symbol="F20"/>
+        <entry field="true" id="115" symbol="F19"/>
+        <entry field="true" id="114" symbol="F18"/>
+        <entry field="true" id="8388961" method="true" symbol="power"/>
+        <entry field="true" id="113" symbol="F17"/>
+        <entry field="true" id="112" symbol="F16"/>
+        <entry field="true" id="111" symbol="F15"/>
+        <entry field="true" id="110" symbol="F14"/>
+        <entry field="true" id="109" symbol="F13"/>
+        <entry field="true" id="108" symbol="F12"/>
+        <entry field="true" id="107" symbol="F11"/>
+        <entry field="true" id="106" symbol="F10"/>
+        <entry id="8" module="true" symbol="Fields"/>
+        <entry id="8389808" symbol="period"/>
+        <entry id="8388641" module="true" symbol="Math"/>
+        <entry field="true" id="64" symbol="mGhost"/>
+        <entry id="10" object="true" symbol="RetroGridDelegate"/>
+        <entry id="51" method="true" symbol="ghostV"/>
+        <entry id="8391703" method="true" symbol="getSettingsView"/>
+        <entry id="50" method="true" symbol="ghostH"/>
+        <entry id="8389190" method="true" symbol="drawText"/>
+        <entry id="8389280" method="true" symbol="getInitialView"/>
+        <entry id="27" method="true" symbol="read"/>
+        <entry id="25" method="true" symbol="moonPhase"/>
+        <entry id="8389781" module="true" symbol="SensorHistory"/>
+        <entry id="8389317" method="true" symbol="degrees"/>
+        <entry id="53" method="true" symbol="loadSettings"/>
+        <entry id="31" method="true" symbol="weather"/>
+        <entry id="82" method="true" symbol="options"/>
+        <entry id="5" module="true" symbol="globals/Rez/Fonts"/>
+        <entry id="12" object="true" symbol="SettingsMainDelegate"/>
+        <entry id="43" method="true" symbol="drawRing"/>
+        <entry id="49" method="true" symbol="ghost"/>
+        <entry field="true" id="156" symbol="Theme"/>
+        <entry id="77" method="true" symbol="segV"/>
+        <entry id="8388635" module="true" symbol="Application"/>
+        <entry field="true" id="8389642" symbol="title"/>
+        <entry id="28" method="true" symbol="stress"/>
+    </symbolTable>
+    <localVars>
+        <entry endPc="268435913" name="alt" stackId="1" startPc="268435721"/>
+        <entry endPc="268435913" name="info" stackId="2" startPc="268435721"/>
+        <entry endPc="268435913" name="feet" stackId="3" startPc="268435721"/>
+        <entry arg="true" endPc="268436577" name="id" stackId="1" startPc="268435993"/>
+        <entry arg="true" endPc="268436577" name="ro" stackId="2" startPc="268435993"/>
+        <entry endPc="268436577" name="a" stackId="3" startPc="268436004"/>
+        <entry endPc="268436239" name="pct" stackId="4" startPc="268436103"/>
+        <entry endPc="268436372" name="miles" stackId="5" startPc="268436251"/>
+        <entry endPc="268436372" name="d" stackId="6" startPc="268436251"/>
+        <entry endPc="268436577" name="w" stackId="7" startPc="268436004"/>
+        <entry endPc="268436577" name="m" stackId="8" startPc="268436004"/>
+        <entry arg="true" endPc="268436636" name="condition" stackId="1" startPc="268436578"/>
+        <entry endPc="268436636" name="map" stackId="2" startPc="268436589"/>
+        <entry arg="true" endPc="268437044" name="ro" stackId="1" startPc="268436637"/>
+        <entry endPc="268437044" name="c" stackId="2" startPc="268436648"/>
+        <entry endPc="268437044" name="pos" stackId="3" startPc="268436648"/>
+        <entry endPc="268437044" name="now" stackId="4" startPc="268436648"/>
+        <entry endPc="268437044" name="rise" stackId="5" startPc="268436648"/>
+        <entry endPc="268437044" name="set" stackId="6" startPc="268436648"/>
+        <entry endPc="268437044" name="up" stackId="7" startPc="268436648"/>
+        <entry endPc="268437044" name="at" stackId="8" startPc="268436648"/>
+        <entry endPc="268437044" name="g" stackId="9" startPc="268436648"/>
+        <entry endPc="268437044" name="label" stackId="10" startPc="268436648"/>
+        <entry arg="true" endPc="268437085" name="t" stackId="1" startPc="268437045"/>
+        <entry arg="true" endPc="268437145" name="id" stackId="1" startPc="268437086"/>
+        <entry arg="true" endPc="268437145" name="ro" stackId="2" startPc="268437086"/>
+        <entry endPc="268437139" name="e" stackId="3" startPc="268437119"/>
+        <entry arg="true" endPc="268437190" name="y" stackId="1" startPc="268437146"/>
+        <entry endPc="268437249" name="c" stackId="1" startPc="268437202"/>
+        <entry arg="true" endPc="268437474" name="id" stackId="1" startPc="268437250"/>
+        <entry endPc="268437474" name="c" stackId="2" startPc="268437261"/>
+        <entry endPc="268437474" name="range" stackId="3" startPc="268437261"/>
+        <entry endPc="268437438" name="icon" stackId="4" startPc="268437358"/>
+        <entry arg="true" endPc="268437513" name="v" stackId="1" startPc="268437475"/>
+        <entry arg="true" endPc="268437852" name="id" stackId="1" startPc="268437514"/>
+        <entry arg="true" endPc="268437852" name="ro" stackId="2" startPc="268437514"/>
+        <entry endPc="268437852" name="s" stackId="3" startPc="268437525"/>
+        <entry endPc="268437852" name="days" stackId="4" startPc="268437525"/>
+        <entry endPc="268437852" name="daysText" stackId="5" startPc="268437525"/>
+        <entry endPc="268437852" name="sol" stackId="6" startPc="268437525"/>
+        <entry endPc="268437901" name="secs" stackId="1" startPc="268437864"/>
+        <entry arg="true" endPc="268438182" name="id" stackId="1" startPc="268437902"/>
+        <entry arg="true" endPc="268438182" name="ro" stackId="2" startPc="268437902"/>
+        <entry endPc="268438182" name="now" stackId="3" startPc="268437913"/>
+        <entry endPc="268438182" name="day" stackId="4" startPc="268437913"/>
+        <entry endPc="268438182" name="month" stackId="5" startPc="268437913"/>
+        <entry arg="true" endPc="268438325" name="t" stackId="1" startPc="268438262"/>
+        <entry arg="true" endPc="268439002" name="id" stackId="1" startPc="268438326"/>
+        <entry arg="true" endPc="268439002" name="ro" stackId="2" startPc="268438326"/>
+        <entry endPc="268438726" name="bb" stackId="3" startPc="268438677"/>
+        <entry endPc="268438813" name="st" stackId="4" startPc="268438738"/>
+        <entry endPc="268438931" name="p" stackId="5" startPc="268438825"/>
+        <entry endPc="268438931" name="lit" stackId="6" startPc="268438825"/>
+        <entry endPc="268439002" name="on" stackId="7" startPc="268438337"/>
+        <entry arg="true" endPc="268439096" name="y" stackId="1" startPc="268439003"/>
+        <entry endPc="268439096" name="p" stackId="2" startPc="268439014"/>
+        <entry endPc="268439096" name="q" stackId="3" startPc="268439014"/>
+        <entry arg="true" endPc="268439145" name="it" stackId="1" startPc="268439097"/>
+        <entry endPc="268439145" name="s" stackId="2" startPc="268439108"/>
+        <entry arg="true" endPc="268439307" name="now" stackId="1" startPc="268439146"/>
+        <entry endPc="268439307" name="before" stackId="2" startPc="268439157"/>
+        <entry endPc="268439307" name="y" stackId="3" startPc="268439157"/>
+        <entry endPc="268439307" name="doy" stackId="4" startPc="268439157"/>
+        <entry endPc="268439307" name="wd" stackId="5" startPc="268439157"/>
+        <entry endPc="268439307" name="w" stackId="6" startPc="268439157"/>
+        <entry endPc="268439428" name="info" stackId="1" startPc="268439319"/>
+        <entry endPc="268439428" name="it" stackId="2" startPc="268439319"/>
+        <entry endPc="268439428" name="s" stackId="3" startPc="268439319"/>
+        <entry arg="true" endPc="268439494" name="a" stackId="1" startPc="268439429"/>
+        <entry arg="true" endPc="268439494" name="b" stackId="2" startPc="268439429"/>
+        <entry endPc="268439494" name="r" stackId="3" startPc="268439440"/>
+        <entry arg="true" endPc="268439755" name="item" stackId="1" startPc="268439528"/>
+        <entry endPc="268439754" name="s" stackId="2" startPc="268439531"/>
+        <entry endPc="268439754" name="current" stackId="3" startPc="268439531"/>
+        <entry endPc="268439754" name="opts" stackId="4" startPc="268439531"/>
+        <entry endPc="268439754" name="menu" stackId="5" startPc="268439531"/>
+        <entry endPc="268439715" name="i" stackId="6" startPc="268439653"/>
+        <entry arg="true" endPc="268439779" name="view" stackId="1" startPc="268439756"/>
+        <entry arg="true" endPc="268439794" name="info" stackId="1" startPc="268439780"/>
+        <entry arg="true" endPc="268440366" name="dc" stackId="1" startPc="268439795"/>
+        <entry endPc="268440365" name="clock" stackId="2" startPc="268439798"/>
+        <entry endPc="268440365" name="h24" stackId="3" startPc="268439798"/>
+        <entry endPc="268440365" name="h" stackId="4" startPc="268439798"/>
+        <entry endPc="268440365" name="side" stackId="5" startPc="268439798"/>
+        <entry endPc="268440365" name="w" stackId="6" startPc="268439798"/>
+        <entry endPc="268440365" name="gap" stackId="7" startPc="268439798"/>
+        <entry endPc="268440365" name="x" stackId="8" startPc="268439798"/>
+        <entry endPc="268440365" name="y" stackId="9" startPc="268439798"/>
+        <entry endPc="268440365" name="hh" stackId="10" startPc="268439798"/>
+        <entry endPc="268440365" name="t" stackId="11" startPc="268439798"/>
+        <entry endPc="268440365" name="tens" stackId="12" startPc="268439798"/>
+        <entry arg="true" endPc="268440410" name="w" stackId="1" startPc="268440367"/>
+        <entry arg="true" endPc="268440410" name="t" stackId="2" startPc="268440367"/>
+        <entry endPc="268440410" name="size" stackId="3" startPc="268440370"/>
+        <entry arg="true" endPc="268440527" name="dc" stackId="1" startPc="268440411"/>
+        <entry arg="true" endPc="268440527" name="s" stackId="2" startPc="268440411"/>
+        <entry arg="true" endPc="268440527" name="font" stackId="3" startPc="268440411"/>
+        <entry arg="true" endPc="268440527" name="width" stackId="4" startPc="268440411"/>
+        <entry arg="true" endPc="268440718" name="dc" stackId="1" startPc="268440528"/>
+        <entry arg="true" endPc="268440718" name="x" stackId="2" startPc="268440528"/>
+        <entry arg="true" endPc="268440718" name="dir" stackId="3" startPc="268440528"/>
+        <entry arg="true" endPc="268440718" name="edge" stackId="4" startPc="268440528"/>
+        <entry arg="true" endPc="268440718" name="mid" stackId="5" startPc="268440528"/>
+        <entry arg="true" endPc="268440718" name="t" stackId="6" startPc="268440528"/>
+        <entry arg="true" endPc="268440718" name="dot" stackId="7" startPc="268440528"/>
+        <entry arg="true" endPc="268440718" name="on" stackId="8" startPc="268440528"/>
+        <entry endPc="268440717" name="r" stackId="9" startPc="268440531"/>
+        <entry endPc="268440717" name="up" stackId="10" startPc="268440531"/>
+        <entry endPc="268440717" name="i" stackId="11" startPc="268440596"/>
+        <entry endPc="268440707" name="cut" stackId="12" startPc="268440596"/>
+        <entry endPc="268440707" name="y1" stackId="13" startPc="268440596"/>
+        <entry endPc="268440707" name="y2" stackId="14" startPc="268440596"/>
+        <entry arg="true" endPc="268440851" name="dc" stackId="1" startPc="268440719"/>
+        <entry arg="true" endPc="268440851" name="x" stackId="2" startPc="268440719"/>
+        <entry arg="true" endPc="268440851" name="dir" stackId="3" startPc="268440719"/>
+        <entry arg="true" endPc="268440851" name="edge" stackId="4" startPc="268440719"/>
+        <entry arg="true" endPc="268440851" name="mid" stackId="5" startPc="268440719"/>
+        <entry arg="true" endPc="268440851" name="r" stackId="6" startPc="268440719"/>
+        <entry arg="true" endPc="268440851" name="dot" stackId="7" startPc="268440719"/>
+        <entry endPc="268440850" name="off" stackId="8" startPc="268440722"/>
+        <entry endPc="268440850" name="from" stackId="9" startPc="268440722"/>
+        <entry endPc="268440850" name="end" stackId="10" startPc="268440722"/>
+        <entry endPc="268440850" name="y1" stackId="11" startPc="268440722"/>
+        <entry endPc="268440850" name="y2" stackId="12" startPc="268440722"/>
+        <entry arg="true" endPc="268441127" name="dc" stackId="1" startPc="268440852"/>
+        <entry arg="true" endPc="268441127" name="id" stackId="2" startPc="268440852"/>
+        <entry endPc="268441126" name="f" stackId="3" startPc="268440855"/>
+        <entry endPc="268441126" name="bar" stackId="4" startPc="268440855"/>
+        <entry endPc="268441126" name="low" stackId="5" startPc="268440855"/>
+        <entry arg="true" endPc="268441246" name="dc" stackId="1" startPc="268441128"/>
+        <entry arg="true" endPc="268441246" name="cx" stackId="2" startPc="268441128"/>
+        <entry arg="true" endPc="268441246" name="cy" stackId="3" startPc="268441128"/>
+        <entry arg="true" endPc="268441246" name="r" stackId="4" startPc="268441128"/>
+        <entry arg="true" endPc="268441246" name="value" stackId="5" startPc="268441128"/>
+        <entry endPc="268441245" name="full" stackId="6" startPc="268441131"/>
+        <entry endPc="268441233" name="i" stackId="7" startPc="268441161"/>
+        <entry endPc="268441223" name="from" stackId="8" startPc="268441161"/>
+        <entry arg="true" endPc="268441294" name="s" stackId="1" startPc="268441247"/>
+        <entry arg="true" endPc="268441449" name="dc" stackId="1" startPc="268441295"/>
+        <entry arg="true" endPc="268441472" name="dc" stackId="1" startPc="268441450"/>
+        <entry arg="true" endPc="268441472" name="cx" stackId="2" startPc="268441450"/>
+        <entry arg="true" endPc="268441472" name="cy" stackId="3" startPc="268441450"/>
+        <entry arg="true" endPc="268441472" name="font" stackId="4" startPc="268441450"/>
+        <entry arg="true" endPc="268441472" name="s" stackId="5" startPc="268441450"/>
+        <entry arg="true" endPc="268441518" name="dc" stackId="1" startPc="268441473"/>
+        <entry arg="true" endPc="268441518" name="x" stackId="2" startPc="268441473"/>
+        <entry arg="true" endPc="268441518" name="w" stackId="3" startPc="268441473"/>
+        <entry arg="true" endPc="268441518" name="y" stackId="4" startPc="268441473"/>
+        <entry arg="true" endPc="268441518" name="r" stackId="5" startPc="268441473"/>
+        <entry arg="true" endPc="268441518" name="dot" stackId="6" startPc="268441473"/>
+        <entry endPc="268441517" name="from" stackId="7" startPc="268441476"/>
+        <entry arg="true" endPc="268441634" name="dc" stackId="1" startPc="268441519"/>
+        <entry arg="true" endPc="268441634" name="cx" stackId="2" startPc="268441519"/>
+        <entry arg="true" endPc="268441634" name="cy" stackId="3" startPc="268441519"/>
+        <entry arg="true" endPc="268441634" name="value" stackId="4" startPc="268441519"/>
+        <entry endPc="268441633" name="x" stackId="5" startPc="268441522"/>
+        <entry endPc="268441633" name="full" stackId="6" startPc="268441522"/>
+        <entry endPc="268441633" name="i" stackId="7" startPc="268441559"/>
+        <entry endPc="268442187" name="dark" stackId="1" startPc="268441638"/>
+        <entry arg="true" endPc="268442377" name="dc" stackId="1" startPc="268442189"/>
+        <entry endPc="268442376" name="sec" stackId="2" startPc="268442192"/>
+        <entry endPc="268442376" name="both" stackId="3" startPc="268442192"/>
+        <entry endPc="268442376" name="x" stackId="4" startPc="268442192"/>
+        <entry endPc="268442491" name="ids" stackId="1" startPc="268442425"/>
+        <entry arg="true" endPc="268442548" name="dc" stackId="1" startPc="268442492"/>
+        <entry arg="true" endPc="268442548" name="sec" stackId="2" startPc="268442492"/>
+        <entry arg="true" endPc="268442690" name="dc" stackId="1" startPc="268442549"/>
+        <entry arg="true" endPc="268442690" name="x" stackId="2" startPc="268442549"/>
+        <entry arg="true" endPc="268442690" name="y" stackId="3" startPc="268442549"/>
+        <entry arg="true" endPc="268442690" name="len" stackId="4" startPc="268442549"/>
+        <entry arg="true" endPc="268442690" name="horizontal" stackId="5" startPc="268442549"/>
+        <entry arg="true" endPc="268442690" name="dot" stackId="6" startPc="268442549"/>
+        <entry endPc="268442689" name="gap" stackId="7" startPc="268442552"/>
+        <entry endPc="268442689" name="step" stackId="8" startPc="268442552"/>
+        <entry endPc="268442689" name="n" stackId="9" startPc="268442552"/>
+        <entry endPc="268442689" name="start" stackId="10" startPc="268442552"/>
+        <entry endPc="268442689" name="i" stackId="11" startPc="268442626"/>
+        <entry endPc="268442679" name="d" stackId="12" startPc="268442626"/>
+        <entry arg="true" endPc="268442993" name="dc" stackId="1" startPc="268442691"/>
+        <entry arg="true" endPc="268442993" name="cx" stackId="2" startPc="268442691"/>
+        <entry arg="true" endPc="268442993" name="cy" stackId="3" startPc="268442691"/>
+        <entry arg="true" endPc="268442993" name="r" stackId="4" startPc="268442691"/>
+        <entry endPc="268442992" name="p" stackId="5" startPc="268442694"/>
+        <entry endPc="268442992" name="c" stackId="6" startPc="268442694"/>
+        <entry endPc="268442976" name="y" stackId="7" startPc="268442807"/>
+        <entry endPc="268442966" name="half" stackId="8" startPc="268442807"/>
+        <entry endPc="268442966" name="a" stackId="9" startPc="268442807"/>
+        <entry endPc="268442966" name="b" stackId="10" startPc="268442807"/>
+        <entry endPc="268442966" name="x1" stackId="11" startPc="268442807"/>
+        <entry endPc="268442966" name="x2" stackId="12" startPc="268442807"/>
+        <entry arg="true" endPc="268443590" name="dc" stackId="1" startPc="268443016"/>
+        <entry endPc="268443589" name="bx" stackId="2" startPc="268443019"/>
+        <entry endPc="268443589" name="by" stackId="3" startPc="268443019"/>
+        <entry endPc="268443589" name="size" stackId="4" startPc="268443019"/>
+        <entry endPc="268443092" name="s" stackId="5" startPc="268443045"/>
+        <entry endPc="268443589" name="fg" stackId="6" startPc="268443019"/>
+        <entry endPc="268443589" name="bg" stackId="7" startPc="268443019"/>
+        <entry endPc="268443589" name="cx" stackId="8" startPc="268443019"/>
+        <entry endPc="268443589" name="cy" stackId="9" startPc="268443019"/>
+        <entry endPc="268443589" name="ring" stackId="10" startPc="268443019"/>
+        <entry endPc="268443558" name="f" stackId="11" startPc="268443314"/>
+        <entry arg="true" endPc="268443867" name="dc" stackId="1" startPc="268443591"/>
+        <entry arg="true" endPc="268443867" name="id" stackId="2" startPc="268443591"/>
+        <entry arg="true" endPc="268443867" name="cx" stackId="3" startPc="268443591"/>
+        <entry arg="true" endPc="268443867" name="cxLow" stackId="4" startPc="268443591"/>
+        <entry arg="true" endPc="268443867" name="width" stackId="5" startPc="268443591"/>
+        <entry endPc="268443866" name="f" stackId="6" startPc="268443594"/>
+        <entry endPc="268443866" name="bar" stackId="7" startPc="268443594"/>
+        <entry endPc="268443866" name="low" stackId="8" startPc="268443594"/>
+        <entry arg="true" endPc="268444202" name="dc" stackId="1" startPc="268443868"/>
+        <entry arg="true" endPc="268444202" name="id" stackId="2" startPc="268443868"/>
+        <entry arg="true" endPc="268444202" name="cy" stackId="3" startPc="268443868"/>
+        <entry arg="true" endPc="268444202" name="left" stackId="4" startPc="268443868"/>
+        <entry arg="true" endPc="268444202" name="font" stackId="5" startPc="268443868"/>
+        <entry endPc="268444201" name="f" stackId="6" startPc="268443871"/>
+        <entry endPc="268444201" name="right" stackId="7" startPc="268443871"/>
+        <entry endPc="268444201" name="used" stackId="8" startPc="268443871"/>
+        <entry endPc="268444198" name="from" stackId="9" startPc="268444109"/>
+        <entry endPc="268444198" name="to" stackId="10" startPc="268444109"/>
+        <entry arg="true" endPc="268444560" name="dc" stackId="1" startPc="268444203"/>
+        <entry endPc="268444559" name="fonts" stackId="2" startPc="268444206"/>
+        <entry endPc="268444559" name="ys" stackId="3" startPc="268444206"/>
+        <entry endPc="268444559" name="widths" stackId="4" startPc="268444206"/>
+        <entry endPc="268444559" name="i" stackId="5" startPc="268444261"/>
+        <entry endPc="268444549" name="f" stackId="6" startPc="268444261"/>
+        <entry endPc="268444549" name="icon" stackId="7" startPc="268444261"/>
+        <entry endPc="268444549" name="value" stackId="8" startPc="268444261"/>
+        <entry endPc="268444400" name="full" stackId="9" startPc="268444350"/>
+        <entry endPc="268444549" name="font" stackId="10" startPc="268444261"/>
+        <entry endPc="268444549" name="w" stackId="11" startPc="268444261"/>
+        <entry endPc="268444549" name="x" stackId="12" startPc="268444261"/>
+        <entry arg="true" endPc="268445076" name="dc" stackId="1" startPc="268444561"/>
+        <entry arg="true" endPc="268445076" name="x" stackId="2" startPc="268444561"/>
+        <entry arg="true" endPc="268445076" name="y" stackId="3" startPc="268444561"/>
+        <entry arg="true" endPc="268445076" name="w" stackId="4" startPc="268444561"/>
+        <entry arg="true" endPc="268445076" name="h" stackId="5" startPc="268444561"/>
+        <entry arg="true" endPc="268445076" name="t" stackId="6" startPc="268444561"/>
+        <entry arg="true" endPc="268445076" name="n" stackId="7" startPc="268444561"/>
+        <entry endPc="268445075" name="bits" stackId="8" startPc="268444564"/>
+        <entry endPc="268445075" name="r" stackId="9" startPc="268444564"/>
+        <entry endPc="268445075" name="mid" stackId="10" startPc="268444564"/>
+        <entry endPc="268445075" name="right" stackId="11" startPc="268444564"/>
+        <entry endPc="268445075" name="bot" stackId="12" startPc="268444564"/>
+        <entry endPc="268445075" name="dot" stackId="13" startPc="268444564"/>
+        <entry endPc="268445075" name="off" stackId="14" startPc="268444564"/>
+        <entry endPc="268444712" name="i" stackId="15" startPc="268444667"/>
+        <entry endPc="268444809" name="i" stackId="16" startPc="268444764"/>
+        <entry endPc="268444933" name="k" stackId="17" startPc="268444870"/>
+        <entry endPc="268444923" name="a" stackId="18" startPc="268444870"/>
+        <entry arg="true" endPc="268445599" name="dc" stackId="1" startPc="268445099"/>
+        <entry arg="true" endPc="268445729" name="dc" stackId="1" startPc="268445600"/>
+        <entry arg="true" endPc="268446427" name="key" stackId="1" startPc="268446353"/>
+        <entry arg="true" endPc="268446427" name="fallback" stackId="2" startPc="268446353"/>
+        <entry endPc="268446427" name="v" stackId="3" startPc="268446364"/>
+        <entry endPc="268446402" name="e" stackId="4" startPc="268446389"/>
+        <entry arg="true" endPc="268447773" name="group" stackId="1" startPc="268446428"/>
+        <entry arg="true" endPc="268447840" name="group" stackId="1" startPc="268447774"/>
+        <entry arg="true" endPc="268447840" name="value" stackId="2" startPc="268447774"/>
+        <entry endPc="268447840" name="opts" stackId="3" startPc="268447785"/>
+        <entry endPc="268448027" name="menu" stackId="1" startPc="268447852"/>
+        <entry endPc="268448027" name="list" stackId="2" startPc="268447852"/>
+        <entry endPc="268448024" name="i" stackId="3" startPc="268447930"/>
+        <entry endPc="268448014" name="s" stackId="4" startPc="268447930"/>
+        <entry arg="true" endPc="268448078" name="setting" stackId="1" startPc="268448046"/>
+        <entry arg="true" endPc="268448078" name="parent" stackId="2" startPc="268448046"/>
+        <entry arg="true" endPc="268448181" name="item" stackId="1" startPc="268448079"/>
+        <entry endPc="268448180" name="value" stackId="2" startPc="268448082"/>
+    </localVars>
+    <deviceInfo deviceVersion="583ca83efb3b3375c6889ae6a3a5d0fb76951a77" partNumber="006-B4585-00"/>
+    <annotations>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="FontS"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F2"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F1"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F4"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F3"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F6"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F5"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F8"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Zero"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="FontX"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F7"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="R5"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="FontM"/>
+        <annotationEntry annotation="initialized" class="Fonts" module="globals/Rez" symbol="FontL"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F0"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Yes"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="S1"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="S0"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="S2"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Theme"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F9"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="C1"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="C0"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Lines"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F19"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="K1"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F18"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="K0"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="K2"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F13"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="T0"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F12"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F11"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Ring"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F10"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="T1"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Details"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F17"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F16"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F15"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F14"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="No"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Cell2"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Thick"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Cell1"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Layout"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Cell3"/>
+        <annotationEntry annotation="initialized" class="Drawables" module="globals/Rez" symbol="LauncherIcon"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Seconds"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="L0"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="L1"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="AppName"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="H0"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="H2"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="H1"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F24"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F23"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F22"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F21"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F25"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Top1"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Top2"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Top3"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="F20"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="CircleTheme"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Circle"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="A1"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="A0"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="A3"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="A2"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Hours"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Ghost"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="R0"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="R2"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="R1"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="Lang"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="R4"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="R3"/>
+        <annotationEntry annotation="initialized" class="Strings" module="globals/Rez" symbol="A4"/>
+    </annotations>
+    <dataEntryOffsetMappings>
+        <dataEntry label="globals" offset="76" parentId="" symbolId="globals" type="module"/>
+        <dataEntry label="globals/RetroGridApp" offset="179" parentId="globals" symbolId="RetroGridApp" type="class"/>
+        <dataEntry label="globals/Fields" offset="268" parentId="globals" symbolId="Fields" type="module"/>
+        <dataEntry label="globals/SettingsMainDelegate" offset="528" parentId="globals" symbolId="SettingsMainDelegate" type="class"/>
+        <dataEntry label="globals/RetroGridDelegate" offset="590" parentId="globals" symbolId="RetroGridDelegate" type="class"/>
+        <dataEntry label="globals/Rez" offset="652" parentId="globals" symbolId="Rez" type="module"/>
+        <dataEntry label="globals/RetroGridView" offset="705" parentId="globals" symbolId="RetroGridView" type="class"/>
+        <dataEntry label="globals/Settings" offset="1217" parentId="globals" symbolId="Settings" type="module"/>
+        <dataEntry label="globals/SettingsOptionDelegate" offset="1288" parentId="globals" symbolId="SettingsOptionDelegate" type="class"/>
+        <dataEntry label="globals/Rez/Drawables" offset="1368" parentId="Rez" symbolId="Drawables" type="module"/>
+        <dataEntry label="globals/Rez/Fonts" offset="1403" parentId="Rez" symbolId="Fonts" type="module"/>
+        <dataEntry label="globals/Rez/Strings" offset="1465" parentId="Rez" symbolId="Strings" type="module"/>
+    </dataEntryOffsetMappings>
+    <functions>
+        <functionEntry accessMode="public" endPc="268435471" name="&lt;init&gt;" parent="RetroGridApp" startPc="268435460">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Fields">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435483" name="&lt;init&gt;" parent="SettingsMainDelegate" startPc="268435472">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435495" name="&lt;init&gt;" parent="RetroGridDelegate" startPc="268435484">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435515" name="&lt;init&gt;" parent="Rez" startPc="268435496">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435527" name="&lt;init&gt;" parent="RetroGridView" startPc="268435516">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Settings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435539" name="&lt;init&gt;" parent="SettingsOptionDelegate" startPc="268435528">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435580" name="getSettingsView" parent="RetroGridApp" startPc="268435540">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435590" name="onSettingsChanged" parent="RetroGridApp" startPc="268435581">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435656" name="getInitialView" parent="RetroGridApp" startPc="268435591">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435694" name="refresh" parent="RetroGridApp" startPc="268435657">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435709" name="initialize" parent="RetroGridApp" startPc="268435695">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435913" name="altitude" parent="Fields" startPc="268435710">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268435992" name="bodyBattery" parent="Fields" startPc="268435914">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436577" name="activity" parent="Fields" startPc="268435993">
+            <param id="id"/>
+            <param id="ro"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268436636" name="weatherIcon" parent="Fields" startPc="268436578">
+            <param id="condition"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437044" name="sun" parent="Fields" startPc="268436637">
+            <param id="ro"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437085" name="degrees" parent="Fields" startPc="268437045">
+            <param id="t"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437145" name="get" parent="Fields" startPc="268437086">
+            <param id="id"/>
+            <param id="ro"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437190" name="isLeap" parent="Fields" startPc="268437146">
+            <param id="y"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437249" name="temperature" parent="Fields" startPc="268437191">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437474" name="weather" parent="Fields" startPc="268437250">
+            <param id="id"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437513" name="text" parent="Fields" startPc="268437475">
+            <param id="v"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437852" name="power" parent="Fields" startPc="268437514">
+            <param id="id"/>
+            <param id="ro"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268437901" name="moonPhase" parent="Fields" startPc="268437853">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438182" name="calendar" parent="Fields" startPc="268437902">
+            <param id="id"/>
+            <param id="ro"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438261" name="stress" parent="Fields" startPc="268438183">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268438325" name="temp" parent="Fields" startPc="268438262">
+            <param id="t"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439002" name="read" parent="Fields" startPc="268438326">
+            <param id="id"/>
+            <param id="ro"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439096" name="weeksIn" parent="Fields" startPc="268439003">
+            <param id="y"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439145" name="last" parent="Fields" startPc="268439097">
+            <param id="it"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439307" name="weekNumber" parent="Fields" startPc="268439146">
+            <param id="now"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439428" name="heartRate" parent="Fields" startPc="268439308">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439494" name="ratio" parent="Fields" startPc="268439429">
+            <param id="a"/>
+            <param id="b"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439512" name="onBack" parent="SettingsMainDelegate" startPc="268439495">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439527" name="initialize" parent="SettingsMainDelegate" startPc="268439513">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439755" name="onSelect" parent="SettingsMainDelegate" startPc="268439528">
+            <param id="item"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439779" name="initialize" parent="RetroGridDelegate" startPc="268439756">
+            <param id="view"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268439794" name="onPowerBudgetExceeded" parent="RetroGridDelegate" startPc="268439780">
+            <param id="info"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Drawables">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Fonts">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" name="&lt;init&gt;" parent="Strings">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440366" name="drawTime" parent="RetroGridView" startPc="268439795">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440410" name="dotSize" parent="RetroGridView" startPc="268440367">
+            <param id="w"/>
+            <param id="t"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440527" name="fit" parent="RetroGridView" startPc="268440411">
+            <param id="dc"/>
+            <param id="s"/>
+            <param id="font"/>
+            <param id="width"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440718" name="segV" parent="RetroGridView" startPc="268440528">
+            <param id="dc"/>
+            <param id="x"/>
+            <param id="dir"/>
+            <param id="edge"/>
+            <param id="mid"/>
+            <param id="t"/>
+            <param id="dot"/>
+            <param id="on"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268440851" name="ghostV" parent="RetroGridView" startPc="268440719">
+            <param id="dc"/>
+            <param id="x"/>
+            <param id="dir"/>
+            <param id="edge"/>
+            <param id="mid"/>
+            <param id="r"/>
+            <param id="dot"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441127" name="drawBig" parent="RetroGridView" startPc="268440852">
+            <param id="dc"/>
+            <param id="id"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441246" name="drawRing" parent="RetroGridView" startPc="268441128">
+            <param id="dc"/>
+            <param id="cx"/>
+            <param id="cy"/>
+            <param id="r"/>
+            <param id="value"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441294" name="labelFont" parent="RetroGridView" startPc="268441247">
+            <param id="s"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441449" name="onLayout" parent="RetroGridView" startPc="268441295">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441472" name="drawText" parent="RetroGridView" startPc="268441450">
+            <param id="dc"/>
+            <param id="cx"/>
+            <param id="cy"/>
+            <param id="font"/>
+            <param id="s"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441518" name="ghostH" parent="RetroGridView" startPc="268441473">
+            <param id="dc"/>
+            <param id="x"/>
+            <param id="w"/>
+            <param id="y"/>
+            <param id="r"/>
+            <param id="dot"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268441634" name="drawBar" parent="RetroGridView" startPc="268441519">
+            <param id="dc"/>
+            <param id="cx"/>
+            <param id="cy"/>
+            <param id="value"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442188" name="loadSettings" parent="RetroGridView" startPc="268441635">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442377" name="onPartialUpdate" parent="RetroGridView" startPc="268442189">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442399" name="onEnterSleep" parent="RetroGridView" startPc="268442378">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442421" name="stopPartial" parent="RetroGridView" startPc="268442400">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442491" name="ringValue" parent="RetroGridView" startPc="268442422">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442548" name="drawSeconds" parent="RetroGridView" startPc="268442492">
+            <param id="dc"/>
+            <param id="sec"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442690" name="ghost" parent="RetroGridView" startPc="268442549">
+            <param id="dc"/>
+            <param id="x"/>
+            <param id="y"/>
+            <param id="len"/>
+            <param id="horizontal"/>
+            <param id="dot"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268442993" name="drawMoon" parent="RetroGridView" startPc="268442691">
+            <param id="dc"/>
+            <param id="cx"/>
+            <param id="cy"/>
+            <param id="r"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443015" name="onExitSleep" parent="RetroGridView" startPc="268442994">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443590" name="drawCircle" parent="RetroGridView" startPc="268443016">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268443867" name="drawCell" parent="RetroGridView" startPc="268443591">
+            <param id="dc"/>
+            <param id="id"/>
+            <param id="cx"/>
+            <param id="cxLow"/>
+            <param id="width"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268444202" name="drawRow" parent="RetroGridView" startPc="268443868">
+            <param id="dc"/>
+            <param id="id"/>
+            <param id="cy"/>
+            <param id="left"/>
+            <param id="font"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268444560" name="drawTop" parent="RetroGridView" startPc="268444203">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268445076" name="drawDigit" parent="RetroGridView" startPc="268444561">
+            <param id="dc"/>
+            <param id="x"/>
+            <param id="y"/>
+            <param id="w"/>
+            <param id="h"/>
+            <param id="t"/>
+            <param id="n"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268445098" name="initialize" parent="RetroGridView" startPc="268445077">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268445599" name="drawBottom" parent="RetroGridView" startPc="268445099">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268445729" name="onUpdate" parent="RetroGridView" startPc="268445600">
+            <param id="dc"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268446352" name="all" parent="Settings" startPc="268445730">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268446427" name="get" parent="Settings" startPc="268446353">
+            <param id="key"/>
+            <param id="fallback"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268447773" name="options" parent="Settings" startPc="268446428">
+            <param id="group"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268447840" name="optionName" parent="Settings" startPc="268447774">
+            <param id="group"/>
+            <param id="value"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268448027" name="buildMain" parent="Settings" startPc="268447841">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268448045" name="onBack" parent="SettingsOptionDelegate" startPc="268448028">
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268448078" name="initialize" parent="SettingsOptionDelegate" startPc="268448046">
+            <param id="setting"/>
+            <param id="parent"/>
+            <documentation/>
+        </functionEntry>
+        <functionEntry accessMode="public" endPc="268448181" name="onSelect" parent="SettingsOptionDelegate" startPc="268448079">
+            <param id="item"/>
+            <documentation/>
+        </functionEntry>
+    </functions>
+</debugInfo>

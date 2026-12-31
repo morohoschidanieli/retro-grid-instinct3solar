@@ -1,0 +1,621 @@
+<resources>
+    <properties>
+        <property id="Top1" type="number">1</property>
+        <property id="Top2" type="number">2</property>
+        <property id="Top3" type="number">15</property>
+        <property id="Circle" type="number">22</property>
+        <property id="Ring" type="number">1</property>
+        <property id="Layout" type="number">0</property>
+        <property id="Cell1" type="number">6</property>
+        <property id="Cell2" type="number">5</property>
+        <property id="Cell3" type="number">12</property>
+        <property id="Seconds" type="number">0</property>
+        <property id="Eco" type="number">1</property>
+        <property id="Hours" type="number">0</property>
+        <property id="Zone" type="number">12</property>
+        <property id="Zero" type="number">1</property>
+        <property id="Theme" type="number">0</property>
+        <property id="CircleTheme" type="number">0</property>
+        <property id="Thick" type="number">1</property>
+        <property id="Ghost" type="number">1</property>
+        <property id="Lines" type="number">1</property>
+        <property id="Details" type="number">1</property>
+        <property id="Labels" type="number">0</property>
+        <property id="Lang" type="number">0</property>
+    </properties>
+    <settings>
+        <setting propertyKey="@Properties.Top1" title="@Strings.Top1">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.F0</listEntry>
+                <listEntry value="1">@Strings.F1</listEntry>
+                <listEntry value="2">@Strings.F2</listEntry>
+                <listEntry value="3">@Strings.F3</listEntry>
+                <listEntry value="4">@Strings.F4</listEntry>
+                <listEntry value="5">@Strings.F5</listEntry>
+                <listEntry value="6">@Strings.F6</listEntry>
+                <listEntry value="7">@Strings.F7</listEntry>
+                <listEntry value="8">@Strings.F8</listEntry>
+                <listEntry value="9">@Strings.F9</listEntry>
+                <listEntry value="10">@Strings.F10</listEntry>
+                <listEntry value="11">@Strings.F11</listEntry>
+                <listEntry value="12">@Strings.F12</listEntry>
+                <listEntry value="13">@Strings.F13</listEntry>
+                <listEntry value="14">@Strings.F14</listEntry>
+                <listEntry value="15">@Strings.F15</listEntry>
+                <listEntry value="16">@Strings.F16</listEntry>
+                <listEntry value="17">@Strings.F17</listEntry>
+                <listEntry value="18">@Strings.F18</listEntry>
+                <listEntry value="19">@Strings.F19</listEntry>
+                <listEntry value="20">@Strings.F20</listEntry>
+                <listEntry value="21">@Strings.F21</listEntry>
+                <listEntry value="22">@Strings.F22</listEntry>
+                <listEntry value="23">@Strings.F23</listEntry>
+                <listEntry value="24">@Strings.F24</listEntry>
+                <listEntry value="25">@Strings.F25</listEntry>
+                <listEntry value="26">@Strings.F26</listEntry>
+                <listEntry value="27">@Strings.F27</listEntry>
+                <listEntry value="28">@Strings.F28</listEntry>
+                <listEntry value="29">@Strings.F29</listEntry>
+                <listEntry value="30">@Strings.F30</listEntry>
+                <listEntry value="31">@Strings.F31</listEntry>
+                <listEntry value="32">@Strings.F32</listEntry>
+                <listEntry value="33">@Strings.F33</listEntry>
+                <listEntry value="34">@Strings.F34</listEntry>
+                <listEntry value="35">@Strings.F35</listEntry>
+                <listEntry value="36">@Strings.F36</listEntry>
+                <listEntry value="37">@Strings.F37</listEntry>
+                <listEntry value="38">@Strings.F38</listEntry>
+                <listEntry value="39">@Strings.F39</listEntry>
+                <listEntry value="40">@Strings.F40</listEntry>
+                <listEntry value="41">@Strings.F41</listEntry>
+                <listEntry value="42">@Strings.F42</listEntry>
+                <listEntry value="43">@Strings.F43</listEntry>
+                <listEntry value="44">@Strings.F44</listEntry>
+                <listEntry value="45">@Strings.F45</listEntry>
+                <listEntry value="46">@Strings.F46</listEntry>
+                <listEntry value="47">@Strings.F47</listEntry>
+                <listEntry value="48">@Strings.F48</listEntry>
+                <listEntry value="49">@Strings.F49</listEntry>
+                <listEntry value="50">@Strings.F50</listEntry>
+                <listEntry value="51">@Strings.F51</listEntry>
+                <listEntry value="52">@Strings.F52</listEntry>
+                <listEntry value="53">@Strings.F53</listEntry>
+                <listEntry value="54">@Strings.F54</listEntry>
+                <listEntry value="55">@Strings.F55</listEntry>
+                <listEntry value="56">@Strings.F56</listEntry>
+                <listEntry value="57">@Strings.F57</listEntry>
+                <listEntry value="58">@Strings.F58</listEntry>
+                <listEntry value="59">@Strings.F59</listEntry>
+                <listEntry value="60">@Strings.F60</listEntry>
+                <listEntry value="61">@Strings.F61</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Top2" title="@Strings.Top2">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.F0</listEntry>
+                <listEntry value="1">@Strings.F1</listEntry>
+                <listEntry value="2">@Strings.F2</listEntry>
+                <listEntry value="3">@Strings.F3</listEntry>
+                <listEntry value="4">@Strings.F4</listEntry>
+                <listEntry value="5">@Strings.F5</listEntry>
+                <listEntry value="6">@Strings.F6</listEntry>
+                <listEntry value="7">@Strings.F7</listEntry>
+                <listEntry value="8">@Strings.F8</listEntry>
+                <listEntry value="9">@Strings.F9</listEntry>
+                <listEntry value="10">@Strings.F10</listEntry>
+                <listEntry value="11">@Strings.F11</listEntry>
+                <listEntry value="12">@Strings.F12</listEntry>
+                <listEntry value="13">@Strings.F13</listEntry>
+                <listEntry value="14">@Strings.F14</listEntry>
+                <listEntry value="15">@Strings.F15</listEntry>
+                <listEntry value="16">@Strings.F16</listEntry>
+                <listEntry value="17">@Strings.F17</listEntry>
+                <listEntry value="18">@Strings.F18</listEntry>
+                <listEntry value="19">@Strings.F19</listEntry>
+                <listEntry value="20">@Strings.F20</listEntry>
+                <listEntry value="21">@Strings.F21</listEntry>
+                <listEntry value="22">@Strings.F22</listEntry>
+                <listEntry value="23">@Strings.F23</listEntry>
+                <listEntry value="24">@Strings.F24</listEntry>
+                <listEntry value="25">@Strings.F25</listEntry>
+                <listEntry value="26">@Strings.F26</listEntry>
+                <listEntry value="27">@Strings.F27</listEntry>
+                <listEntry value="28">@Strings.F28</listEntry>
+                <listEntry value="29">@Strings.F29</listEntry>
+                <listEntry value="30">@Strings.F30</listEntry>
+                <listEntry value="31">@Strings.F31</listEntry>
+                <listEntry value="32">@Strings.F32</listEntry>
+                <listEntry value="33">@Strings.F33</listEntry>
+                <listEntry value="34">@Strings.F34</listEntry>
+                <listEntry value="35">@Strings.F35</listEntry>
+                <listEntry value="36">@Strings.F36</listEntry>
+                <listEntry value="37">@Strings.F37</listEntry>
+                <listEntry value="38">@Strings.F38</listEntry>
+                <listEntry value="39">@Strings.F39</listEntry>
+                <listEntry value="40">@Strings.F40</listEntry>
+                <listEntry value="41">@Strings.F41</listEntry>
+                <listEntry value="42">@Strings.F42</listEntry>
+                <listEntry value="43">@Strings.F43</listEntry>
+                <listEntry value="44">@Strings.F44</listEntry>
+                <listEntry value="45">@Strings.F45</listEntry>
+                <listEntry value="46">@Strings.F46</listEntry>
+                <listEntry value="47">@Strings.F47</listEntry>
+                <listEntry value="48">@Strings.F48</listEntry>
+                <listEntry value="49">@Strings.F49</listEntry>
+                <listEntry value="50">@Strings.F50</listEntry>
+                <listEntry value="51">@Strings.F51</listEntry>
+                <listEntry value="52">@Strings.F52</listEntry>
+                <listEntry value="53">@Strings.F53</listEntry>
+                <listEntry value="54">@Strings.F54</listEntry>
+                <listEntry value="55">@Strings.F55</listEntry>
+                <listEntry value="56">@Strings.F56</listEntry>
+                <listEntry value="57">@Strings.F57</listEntry>
+                <listEntry value="58">@Strings.F58</listEntry>
+                <listEntry value="59">@Strings.F59</listEntry>
+                <listEntry value="60">@Strings.F60</listEntry>
+                <listEntry value="61">@Strings.F61</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Top3" title="@Strings.Top3">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.F0</listEntry>
+                <listEntry value="1">@Strings.F1</listEntry>
+                <listEntry value="2">@Strings.F2</listEntry>
+                <listEntry value="3">@Strings.F3</listEntry>
+                <listEntry value="4">@Strings.F4</listEntry>
+                <listEntry value="5">@Strings.F5</listEntry>
+                <listEntry value="6">@Strings.F6</listEntry>
+                <listEntry value="7">@Strings.F7</listEntry>
+                <listEntry value="8">@Strings.F8</listEntry>
+                <listEntry value="9">@Strings.F9</listEntry>
+                <listEntry value="10">@Strings.F10</listEntry>
+                <listEntry value="11">@Strings.F11</listEntry>
+                <listEntry value="12">@Strings.F12</listEntry>
+                <listEntry value="13">@Strings.F13</listEntry>
+                <listEntry value="14">@Strings.F14</listEntry>
+                <listEntry value="15">@Strings.F15</listEntry>
+                <listEntry value="16">@Strings.F16</listEntry>
+                <listEntry value="17">@Strings.F17</listEntry>
+                <listEntry value="18">@Strings.F18</listEntry>
+                <listEntry value="19">@Strings.F19</listEntry>
+                <listEntry value="20">@Strings.F20</listEntry>
+                <listEntry value="21">@Strings.F21</listEntry>
+                <listEntry value="22">@Strings.F22</listEntry>
+                <listEntry value="23">@Strings.F23</listEntry>
+                <listEntry value="24">@Strings.F24</listEntry>
+                <listEntry value="25">@Strings.F25</listEntry>
+                <listEntry value="26">@Strings.F26</listEntry>
+                <listEntry value="27">@Strings.F27</listEntry>
+                <listEntry value="28">@Strings.F28</listEntry>
+                <listEntry value="29">@Strings.F29</listEntry>
+                <listEntry value="30">@Strings.F30</listEntry>
+                <listEntry value="31">@Strings.F31</listEntry>
+                <listEntry value="32">@Strings.F32</listEntry>
+                <listEntry value="33">@Strings.F33</listEntry>
+                <listEntry value="34">@Strings.F34</listEntry>
+                <listEntry value="35">@Strings.F35</listEntry>
+                <listEntry value="36">@Strings.F36</listEntry>
+                <listEntry value="37">@Strings.F37</listEntry>
+                <listEntry value="38">@Strings.F38</listEntry>
+                <listEntry value="39">@Strings.F39</listEntry>
+                <listEntry value="40">@Strings.F40</listEntry>
+                <listEntry value="41">@Strings.F41</listEntry>
+                <listEntry value="42">@Strings.F42</listEntry>
+                <listEntry value="43">@Strings.F43</listEntry>
+                <listEntry value="44">@Strings.F44</listEntry>
+                <listEntry value="45">@Strings.F45</listEntry>
+                <listEntry value="46">@Strings.F46</listEntry>
+                <listEntry value="47">@Strings.F47</listEntry>
+                <listEntry value="48">@Strings.F48</listEntry>
+                <listEntry value="49">@Strings.F49</listEntry>
+                <listEntry value="50">@Strings.F50</listEntry>
+                <listEntry value="51">@Strings.F51</listEntry>
+                <listEntry value="52">@Strings.F52</listEntry>
+                <listEntry value="53">@Strings.F53</listEntry>
+                <listEntry value="54">@Strings.F54</listEntry>
+                <listEntry value="55">@Strings.F55</listEntry>
+                <listEntry value="56">@Strings.F56</listEntry>
+                <listEntry value="57">@Strings.F57</listEntry>
+                <listEntry value="58">@Strings.F58</listEntry>
+                <listEntry value="59">@Strings.F59</listEntry>
+                <listEntry value="60">@Strings.F60</listEntry>
+                <listEntry value="61">@Strings.F61</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Circle" title="@Strings.Circle">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.F0</listEntry>
+                <listEntry value="1">@Strings.F1</listEntry>
+                <listEntry value="2">@Strings.F2</listEntry>
+                <listEntry value="3">@Strings.F3</listEntry>
+                <listEntry value="4">@Strings.F4</listEntry>
+                <listEntry value="5">@Strings.F5</listEntry>
+                <listEntry value="6">@Strings.F6</listEntry>
+                <listEntry value="7">@Strings.F7</listEntry>
+                <listEntry value="8">@Strings.F8</listEntry>
+                <listEntry value="9">@Strings.F9</listEntry>
+                <listEntry value="10">@Strings.F10</listEntry>
+                <listEntry value="11">@Strings.F11</listEntry>
+                <listEntry value="12">@Strings.F12</listEntry>
+                <listEntry value="13">@Strings.F13</listEntry>
+                <listEntry value="14">@Strings.F14</listEntry>
+                <listEntry value="15">@Strings.F15</listEntry>
+                <listEntry value="16">@Strings.F16</listEntry>
+                <listEntry value="17">@Strings.F17</listEntry>
+                <listEntry value="18">@Strings.F18</listEntry>
+                <listEntry value="19">@Strings.F19</listEntry>
+                <listEntry value="20">@Strings.F20</listEntry>
+                <listEntry value="21">@Strings.F21</listEntry>
+                <listEntry value="22">@Strings.F22</listEntry>
+                <listEntry value="23">@Strings.F23</listEntry>
+                <listEntry value="24">@Strings.F24</listEntry>
+                <listEntry value="25">@Strings.F25</listEntry>
+                <listEntry value="26">@Strings.F26</listEntry>
+                <listEntry value="27">@Strings.F27</listEntry>
+                <listEntry value="28">@Strings.F28</listEntry>
+                <listEntry value="29">@Strings.F29</listEntry>
+                <listEntry value="30">@Strings.F30</listEntry>
+                <listEntry value="31">@Strings.F31</listEntry>
+                <listEntry value="32">@Strings.F32</listEntry>
+                <listEntry value="33">@Strings.F33</listEntry>
+                <listEntry value="34">@Strings.F34</listEntry>
+                <listEntry value="35">@Strings.F35</listEntry>
+                <listEntry value="36">@Strings.F36</listEntry>
+                <listEntry value="37">@Strings.F37</listEntry>
+                <listEntry value="38">@Strings.F38</listEntry>
+                <listEntry value="39">@Strings.F39</listEntry>
+                <listEntry value="40">@Strings.F40</listEntry>
+                <listEntry value="41">@Strings.F41</listEntry>
+                <listEntry value="42">@Strings.F42</listEntry>
+                <listEntry value="43">@Strings.F43</listEntry>
+                <listEntry value="44">@Strings.F44</listEntry>
+                <listEntry value="45">@Strings.F45</listEntry>
+                <listEntry value="46">@Strings.F46</listEntry>
+                <listEntry value="47">@Strings.F47</listEntry>
+                <listEntry value="48">@Strings.F48</listEntry>
+                <listEntry value="49">@Strings.F49</listEntry>
+                <listEntry value="50">@Strings.F50</listEntry>
+                <listEntry value="51">@Strings.F51</listEntry>
+                <listEntry value="52">@Strings.F52</listEntry>
+                <listEntry value="53">@Strings.F53</listEntry>
+                <listEntry value="54">@Strings.F54</listEntry>
+                <listEntry value="55">@Strings.F55</listEntry>
+                <listEntry value="56">@Strings.F56</listEntry>
+                <listEntry value="57">@Strings.F57</listEntry>
+                <listEntry value="58">@Strings.F58</listEntry>
+                <listEntry value="59">@Strings.F59</listEntry>
+                <listEntry value="60">@Strings.F60</listEntry>
+                <listEntry value="61">@Strings.F61</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Ring" title="@Strings.Ring">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.R0</listEntry>
+                <listEntry value="1">@Strings.R1</listEntry>
+                <listEntry value="2">@Strings.R2</listEntry>
+                <listEntry value="3">@Strings.R3</listEntry>
+                <listEntry value="4">@Strings.R4</listEntry>
+                <listEntry value="5">@Strings.R5</listEntry>
+                <listEntry value="6">@Strings.R6</listEntry>
+                <listEntry value="7">@Strings.R7</listEntry>
+                <listEntry value="8">@Strings.R8</listEntry>
+                <listEntry value="9">@Strings.R9</listEntry>
+                <listEntry value="10">@Strings.R10</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Layout" title="@Strings.Layout">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.A0</listEntry>
+                <listEntry value="1">@Strings.A1</listEntry>
+                <listEntry value="2">@Strings.A2</listEntry>
+                <listEntry value="3">@Strings.A3</listEntry>
+                <listEntry value="4">@Strings.A4</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Cell1" title="@Strings.Cell1">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.F0</listEntry>
+                <listEntry value="1">@Strings.F1</listEntry>
+                <listEntry value="2">@Strings.F2</listEntry>
+                <listEntry value="3">@Strings.F3</listEntry>
+                <listEntry value="4">@Strings.F4</listEntry>
+                <listEntry value="5">@Strings.F5</listEntry>
+                <listEntry value="6">@Strings.F6</listEntry>
+                <listEntry value="7">@Strings.F7</listEntry>
+                <listEntry value="8">@Strings.F8</listEntry>
+                <listEntry value="9">@Strings.F9</listEntry>
+                <listEntry value="10">@Strings.F10</listEntry>
+                <listEntry value="11">@Strings.F11</listEntry>
+                <listEntry value="12">@Strings.F12</listEntry>
+                <listEntry value="13">@Strings.F13</listEntry>
+                <listEntry value="14">@Strings.F14</listEntry>
+                <listEntry value="15">@Strings.F15</listEntry>
+                <listEntry value="16">@Strings.F16</listEntry>
+                <listEntry value="17">@Strings.F17</listEntry>
+                <listEntry value="18">@Strings.F18</listEntry>
+                <listEntry value="19">@Strings.F19</listEntry>
+                <listEntry value="20">@Strings.F20</listEntry>
+                <listEntry value="21">@Strings.F21</listEntry>
+                <listEntry value="22">@Strings.F22</listEntry>
+                <listEntry value="23">@Strings.F23</listEntry>
+                <listEntry value="24">@Strings.F24</listEntry>
+                <listEntry value="25">@Strings.F25</listEntry>
+                <listEntry value="26">@Strings.F26</listEntry>
+                <listEntry value="27">@Strings.F27</listEntry>
+                <listEntry value="28">@Strings.F28</listEntry>
+                <listEntry value="29">@Strings.F29</listEntry>
+                <listEntry value="30">@Strings.F30</listEntry>
+                <listEntry value="31">@Strings.F31</listEntry>
+                <listEntry value="32">@Strings.F32</listEntry>
+                <listEntry value="33">@Strings.F33</listEntry>
+                <listEntry value="34">@Strings.F34</listEntry>
+                <listEntry value="35">@Strings.F35</listEntry>
+                <listEntry value="36">@Strings.F36</listEntry>
+                <listEntry value="37">@Strings.F37</listEntry>
+                <listEntry value="38">@Strings.F38</listEntry>
+                <listEntry value="39">@Strings.F39</listEntry>
+                <listEntry value="40">@Strings.F40</listEntry>
+                <listEntry value="41">@Strings.F41</listEntry>
+                <listEntry value="42">@Strings.F42</listEntry>
+                <listEntry value="43">@Strings.F43</listEntry>
+                <listEntry value="44">@Strings.F44</listEntry>
+                <listEntry value="45">@Strings.F45</listEntry>
+                <listEntry value="46">@Strings.F46</listEntry>
+                <listEntry value="47">@Strings.F47</listEntry>
+                <listEntry value="48">@Strings.F48</listEntry>
+                <listEntry value="49">@Strings.F49</listEntry>
+                <listEntry value="50">@Strings.F50</listEntry>
+                <listEntry value="51">@Strings.F51</listEntry>
+                <listEntry value="52">@Strings.F52</listEntry>
+                <listEntry value="53">@Strings.F53</listEntry>
+                <listEntry value="54">@Strings.F54</listEntry>
+                <listEntry value="55">@Strings.F55</listEntry>
+                <listEntry value="56">@Strings.F56</listEntry>
+                <listEntry value="57">@Strings.F57</listEntry>
+                <listEntry value="58">@Strings.F58</listEntry>
+                <listEntry value="59">@Strings.F59</listEntry>
+                <listEntry value="60">@Strings.F60</listEntry>
+                <listEntry value="61">@Strings.F61</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Cell2" title="@Strings.Cell2">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.F0</listEntry>
+                <listEntry value="1">@Strings.F1</listEntry>
+                <listEntry value="2">@Strings.F2</listEntry>
+                <listEntry value="3">@Strings.F3</listEntry>
+                <listEntry value="4">@Strings.F4</listEntry>
+                <listEntry value="5">@Strings.F5</listEntry>
+                <listEntry value="6">@Strings.F6</listEntry>
+                <listEntry value="7">@Strings.F7</listEntry>
+                <listEntry value="8">@Strings.F8</listEntry>
+                <listEntry value="9">@Strings.F9</listEntry>
+                <listEntry value="10">@Strings.F10</listEntry>
+                <listEntry value="11">@Strings.F11</listEntry>
+                <listEntry value="12">@Strings.F12</listEntry>
+                <listEntry value="13">@Strings.F13</listEntry>
+                <listEntry value="14">@Strings.F14</listEntry>
+                <listEntry value="15">@Strings.F15</listEntry>
+                <listEntry value="16">@Strings.F16</listEntry>
+                <listEntry value="17">@Strings.F17</listEntry>
+                <listEntry value="18">@Strings.F18</listEntry>
+                <listEntry value="19">@Strings.F19</listEntry>
+                <listEntry value="20">@Strings.F20</listEntry>
+                <listEntry value="21">@Strings.F21</listEntry>
+                <listEntry value="22">@Strings.F22</listEntry>
+                <listEntry value="23">@Strings.F23</listEntry>
+                <listEntry value="24">@Strings.F24</listEntry>
+                <listEntry value="25">@Strings.F25</listEntry>
+                <listEntry value="26">@Strings.F26</listEntry>
+                <listEntry value="27">@Strings.F27</listEntry>
+                <listEntry value="28">@Strings.F28</listEntry>
+                <listEntry value="29">@Strings.F29</listEntry>
+                <listEntry value="30">@Strings.F30</listEntry>
+                <listEntry value="31">@Strings.F31</listEntry>
+                <listEntry value="32">@Strings.F32</listEntry>
+                <listEntry value="33">@Strings.F33</listEntry>
+                <listEntry value="34">@Strings.F34</listEntry>
+                <listEntry value="35">@Strings.F35</listEntry>
+                <listEntry value="36">@Strings.F36</listEntry>
+                <listEntry value="37">@Strings.F37</listEntry>
+                <listEntry value="38">@Strings.F38</listEntry>
+                <listEntry value="39">@Strings.F39</listEntry>
+                <listEntry value="40">@Strings.F40</listEntry>
+                <listEntry value="41">@Strings.F41</listEntry>
+                <listEntry value="42">@Strings.F42</listEntry>
+                <listEntry value="43">@Strings.F43</listEntry>
+                <listEntry value="44">@Strings.F44</listEntry>
+                <listEntry value="45">@Strings.F45</listEntry>
+                <listEntry value="46">@Strings.F46</listEntry>
+                <listEntry value="47">@Strings.F47</listEntry>
+                <listEntry value="48">@Strings.F48</listEntry>
+                <listEntry value="49">@Strings.F49</listEntry>
+                <listEntry value="50">@Strings.F50</listEntry>
+                <listEntry value="51">@Strings.F51</listEntry>
+                <listEntry value="52">@Strings.F52</listEntry>
+                <listEntry value="53">@Strings.F53</listEntry>
+                <listEntry value="54">@Strings.F54</listEntry>
+                <listEntry value="55">@Strings.F55</listEntry>
+                <listEntry value="56">@Strings.F56</listEntry>
+                <listEntry value="57">@Strings.F57</listEntry>
+                <listEntry value="58">@Strings.F58</listEntry>
+                <listEntry value="59">@Strings.F59</listEntry>
+                <listEntry value="60">@Strings.F60</listEntry>
+                <listEntry value="61">@Strings.F61</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Cell3" title="@Strings.Cell3">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.F0</listEntry>
+                <listEntry value="1">@Strings.F1</listEntry>
+                <listEntry value="2">@Strings.F2</listEntry>
+                <listEntry value="3">@Strings.F3</listEntry>
+                <listEntry value="4">@Strings.F4</listEntry>
+                <listEntry value="5">@Strings.F5</listEntry>
+                <listEntry value="6">@Strings.F6</listEntry>
+                <listEntry value="7">@Strings.F7</listEntry>
+                <listEntry value="8">@Strings.F8</listEntry>
+                <listEntry value="9">@Strings.F9</listEntry>
+                <listEntry value="10">@Strings.F10</listEntry>
+                <listEntry value="11">@Strings.F11</listEntry>
+                <listEntry value="12">@Strings.F12</listEntry>
+                <listEntry value="13">@Strings.F13</listEntry>
+                <listEntry value="14">@Strings.F14</listEntry>
+                <listEntry value="15">@Strings.F15</listEntry>
+                <listEntry value="16">@Strings.F16</listEntry>
+                <listEntry value="17">@Strings.F17</listEntry>
+                <listEntry value="18">@Strings.F18</listEntry>
+                <listEntry value="19">@Strings.F19</listEntry>
+                <listEntry value="20">@Strings.F20</listEntry>
+                <listEntry value="21">@Strings.F21</listEntry>
+                <listEntry value="22">@Strings.F22</listEntry>
+                <listEntry value="23">@Strings.F23</listEntry>
+                <listEntry value="24">@Strings.F24</listEntry>
+                <listEntry value="25">@Strings.F25</listEntry>
+                <listEntry value="26">@Strings.F26</listEntry>
+                <listEntry value="27">@Strings.F27</listEntry>
+                <listEntry value="28">@Strings.F28</listEntry>
+                <listEntry value="29">@Strings.F29</listEntry>
+                <listEntry value="30">@Strings.F30</listEntry>
+                <listEntry value="31">@Strings.F31</listEntry>
+                <listEntry value="32">@Strings.F32</listEntry>
+                <listEntry value="33">@Strings.F33</listEntry>
+                <listEntry value="34">@Strings.F34</listEntry>
+                <listEntry value="35">@Strings.F35</listEntry>
+                <listEntry value="36">@Strings.F36</listEntry>
+                <listEntry value="37">@Strings.F37</listEntry>
+                <listEntry value="38">@Strings.F38</listEntry>
+                <listEntry value="39">@Strings.F39</listEntry>
+                <listEntry value="40">@Strings.F40</listEntry>
+                <listEntry value="41">@Strings.F41</listEntry>
+                <listEntry value="42">@Strings.F42</listEntry>
+                <listEntry value="43">@Strings.F43</listEntry>
+                <listEntry value="44">@Strings.F44</listEntry>
+                <listEntry value="45">@Strings.F45</listEntry>
+                <listEntry value="46">@Strings.F46</listEntry>
+                <listEntry value="47">@Strings.F47</listEntry>
+                <listEntry value="48">@Strings.F48</listEntry>
+                <listEntry value="49">@Strings.F49</listEntry>
+                <listEntry value="50">@Strings.F50</listEntry>
+                <listEntry value="51">@Strings.F51</listEntry>
+                <listEntry value="52">@Strings.F52</listEntry>
+                <listEntry value="53">@Strings.F53</listEntry>
+                <listEntry value="54">@Strings.F54</listEntry>
+                <listEntry value="55">@Strings.F55</listEntry>
+                <listEntry value="56">@Strings.F56</listEntry>
+                <listEntry value="57">@Strings.F57</listEntry>
+                <listEntry value="58">@Strings.F58</listEntry>
+                <listEntry value="59">@Strings.F59</listEntry>
+                <listEntry value="60">@Strings.F60</listEntry>
+                <listEntry value="61">@Strings.F61</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Seconds" title="@Strings.Seconds">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.S0</listEntry>
+                <listEntry value="1">@Strings.S1</listEntry>
+                <listEntry value="2">@Strings.S2</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Eco" title="@Strings.Eco">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.E0</listEntry>
+                <listEntry value="1">@Strings.E1</listEntry>
+                <listEntry value="2">@Strings.E2</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Hours" title="@Strings.Hours">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.H0</listEntry>
+                <listEntry value="1">@Strings.H1</listEntry>
+                <listEntry value="2">@Strings.H2</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Zone" title="@Strings.Zone">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.Z0</listEntry>
+                <listEntry value="1">@Strings.Z1</listEntry>
+                <listEntry value="2">@Strings.Z2</listEntry>
+                <listEntry value="3">@Strings.Z3</listEntry>
+                <listEntry value="4">@Strings.Z4</listEntry>
+                <listEntry value="5">@Strings.Z5</listEntry>
+                <listEntry value="6">@Strings.Z6</listEntry>
+                <listEntry value="7">@Strings.Z7</listEntry>
+                <listEntry value="8">@Strings.Z8</listEntry>
+                <listEntry value="9">@Strings.Z9</listEntry>
+                <listEntry value="10">@Strings.Z10</listEntry>
+                <listEntry value="11">@Strings.Z11</listEntry>
+                <listEntry value="12">@Strings.Z12</listEntry>
+                <listEntry value="13">@Strings.Z13</listEntry>
+                <listEntry value="14">@Strings.Z14</listEntry>
+                <listEntry value="15">@Strings.Z15</listEntry>
+                <listEntry value="16">@Strings.Z16</listEntry>
+                <listEntry value="17">@Strings.Z17</listEntry>
+                <listEntry value="18">@Strings.Z18</listEntry>
+                <listEntry value="19">@Strings.Z19</listEntry>
+                <listEntry value="20">@Strings.Z20</listEntry>
+                <listEntry value="21">@Strings.Z21</listEntry>
+                <listEntry value="22">@Strings.Z22</listEntry>
+                <listEntry value="23">@Strings.Z23</listEntry>
+                <listEntry value="24">@Strings.Z24</listEntry>
+                <listEntry value="25">@Strings.Z25</listEntry>
+                <listEntry value="26">@Strings.Z26</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Zero" title="@Strings.Zero">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.No</listEntry>
+                <listEntry value="1">@Strings.Yes</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Theme" title="@Strings.Theme">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.T0</listEntry>
+                <listEntry value="1">@Strings.T1</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.CircleTheme" title="@Strings.CircleTheme">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.C0</listEntry>
+                <listEntry value="1">@Strings.C1</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Thick" title="@Strings.Thick">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.K0</listEntry>
+                <listEntry value="1">@Strings.K1</listEntry>
+                <listEntry value="2">@Strings.K2</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Ghost" title="@Strings.Ghost">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.No</listEntry>
+                <listEntry value="1">@Strings.Yes</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Lines" title="@Strings.Lines">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.No</listEntry>
+                <listEntry value="1">@Strings.Yes</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Details" title="@Strings.Details">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.No</listEntry>
+                <listEntry value="1">@Strings.Yes</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Labels" title="@Strings.Labels">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.I0</listEntry>
+                <listEntry value="1">@Strings.I1</listEntry>
+            </settingConfig>
+        </setting>
+        <setting propertyKey="@Properties.Lang" title="@Strings.Lang">
+            <settingConfig type="list">
+                <listEntry value="0">@Strings.L0</listEntry>
+                <listEntry value="1">@Strings.L1</listEntry>
+            </settingConfig>
+        </setting>
+    </settings>
+</resources>
